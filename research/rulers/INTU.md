@@ -5,13 +5,13 @@ verdict: WATCH
 confidence: 3
 entry: [211, 192, 145]
 trim: 494
-updated: 2026-10-31
-price_at_update: 341.09
+updated: 2026-11-07
+price_at_update: 341.5
 summary: "Cash-rich software franchise down 50% on AI-disruption fear, but the screen's 15% windage is too high and the price is still above a 10%-growth Sticker; the open question is whether TurboTax's moat has changed."
 ---
 # INTU · Intuit Inc.
 
-> **Verdict: WATCH** (confidence 3/5) · price $341.09 on 2026-10-30 · tranches $211 / $192 / $145 · trim above $494
+> **Verdict: WATCH** (confidence 3/5) · price $341.50 on 2026-11-06 · tranches $211 / $192 / $145 · trim above $494
 > Intuit has the numbers of a wonderful business (9 of 10 markers, 40% FCF margin, under 1 year of FCF in debt) and a 50% drawdown. But the screen's BUY* rests on 15% windage, while management guides FY27 revenue growth to 9-10% and TurboTax units to 2-3%. On the lower-of-two growth rule (10%) the Sticker is about $211, not $494, and the price is 62% above it. After deducting stock pay (~$2.0B a year), Payback is about $192 and the Ten Cap about $282, so tranche 1 now sits at the Sticker, $211. The fall is AI-disruption fear, which could be a temporary event or a changed story (event check 6). Not investment advice. Watch until the next report (~2026-11-18) shows whether TurboTax and QuickBooks customer adds hold.
 
 ## R · Radar
@@ -106,5 +106,6 @@ No deep-dive model exists for INTU. My Sticker arithmetic: EPS $16.46 × 1.10^10
 5. [SEC EDGAR filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=896878&type=10-K). The 10-K and proxy were **not read** this week.
 
 ## Changelog
+- 2026-11-07: refreshed. Price $341.50 (flat from $341.09). Street unchanged (31 analysts, mean $407.76, rating 2.06). No Radar items and no new filings or company news found; the Q1 FY27 report is still ahead (~2026-11-18; my search found no preview). Sticker and MOS remain blank on the screen ('rebase needed'), consistent with my 10% case ($211). Screen Payback $250 and Ten Cap $354 still add back stock pay; my after-stock-pay figures ($192 / $282) stand. On the Professor's growth point: street EPS is -1.9% this year and +13.2% next, revenue guide +9-10%; I keep 10% as the lower-of-two reading. Still unread: the FY26 10-K (SBC line) and proxy. Verdict stays WATCH (confidence 3); tranches unchanged. Next test: the ~11-18 report (QuickBooks adds, TurboTax funnel, FY27 guide).
 - 2026-10-31: refreshed to fix the Professor's major issues. (1) Tranche 1 is now $211, the 10% Sticker, not the $300 optimistic case. (2) Stock pay sized at ~$2.0B a year (secondary sources); Payback falls to ~$192 and Ten Cap to ~$282, so the earlier claim of two methods agreeing at $300 is withdrawn. Ladder now $211 / $192 / $145. (3) The 10-K is still not read directly (link added). Price $341.09 (was $343.39). The screen now blanks Sticker and MOS ('rebase needed', Street EPS −2%). Street unchanged. FY26 buybacks were $5.5B (+96%), so the flat share count was bought well above today's price. Verdict stays WATCH (confidence 3). Next: Q1 FY27 report ~2026-11-18.
 - 2026-10-24: created. Screen BUY* not accepted: windage cut from 15% to 10% (Sticker ~$211), tranches re-anchored ($300 / $250 / $211), verdict WATCH pending TurboTax/QuickBooks evidence at the ~2026-11-18 report. Filings were not read directly; web summaries only.

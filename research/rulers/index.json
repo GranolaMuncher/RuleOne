@@ -5,14 +5,14 @@
   "verdict": "WATCH",
   "confidence": 4.0,
   "entry": [
-   70.0,
    58.0,
-   49.0
+   48.0,
+   41.0
   ],
-  "trim": 130.0,
-  "updated": "2026-10-31",
-  "price_at_update": 106.36,
-  "summary": "A first-rate specialty insurer and reinsurer, but the screen's $133 Sticker grows peak-cycle EPS at 15%; on about $10.5 of normalised EPS and Street-capped growth the rule Sticker is ~$70, well under the $106 price, and there is no event.",
+  "trim": 70.0,
+  "updated": "2026-11-07",
+  "price_at_update": 107.28,
+  "summary": "A first-rate specialty insurer and reinsurer, but the screen's $128 Sticker grows peak-cycle EPS at 15%; on about $10.5 of normalised EPS the Sticker is $48 at Street-level 6% growth and $58-70 at 8-10%, well under the $107 price, and there is no event.",
   "markers_missing": []
  },
  {
@@ -26,8 +26,8 @@
    145.0
   ],
   "trim": 330.0,
-  "updated": "2026-10-31",
-  "price_at_update": 250.23,
+  "updated": "2026-11-07",
+  "price_at_update": 239.3,
   "summary": "A high-ROIC software franchise at ~11x non-GAAP earnings, but generative-AI disruption, a CEO handover (1 Dec) and an interim CFO leave the story unproven; on the lower growth rate the Sticker is ~$189 (~$230 at 10%), below the $264 price.",
   "markers_missing": []
  },
@@ -42,9 +42,9 @@
    45.0
   ],
   "trim": 103.0,
-  "updated": "2026-10-31",
-  "price_at_update": 90.38,
-  "summary": "A fast-growing, efficient digital bank earning ~15.7% on equity, but at $90 (1.56x book, 10.3x earnings) it sits above the rule Sticker of ~$72, and a Q1 charge-off spike in commercial loans needs to be understood first.",
+  "updated": "2026-11-07",
+  "price_at_update": 92.67,
+  "summary": "A fast-growing, efficient digital bank earning ~15.7% on equity, but at $92.67 (1.6x book, 10.5x earnings) it is 29% above tranche 1 ($72), and the commercial-loan charge-offs and C&I tables are still unread.",
   "markers_missing": []
  },
  {
@@ -90,8 +90,8 @@
    38.0
   ],
   "trim": 118.0,
-  "updated": "2026-10-31",
-  "price_at_update": 81.99,
+  "updated": "2026-11-07",
+  "price_at_update": 86.71,
   "summary": "Debt-free brand company (HOKA, UGG) with 40% ROIC and $1.2B net cash, but the sales guide was cut to ~4% growth and tariff refunds flatter EPS; at 6-8% growth the Sticker is $38-60, so wait for $73 or proof the brands last.",
   "markers_missing": []
  },
@@ -122,8 +122,8 @@
    145.0
   ],
   "trim": 494.0,
-  "updated": "2026-10-31",
-  "price_at_update": 341.09,
+  "updated": "2026-11-07",
+  "price_at_update": 341.5,
   "summary": "Cash-rich software franchise down 50% on AI-disruption fear, but the screen's 15% windage is too high and the price is still above a 10%-growth Sticker; the open question is whether TurboTax's moat has changed.",
   "markers_missing": []
  },
@@ -138,8 +138,8 @@
    155.0
   ],
   "trim": 285.0,
-  "updated": "2026-10-31",
-  "price_at_update": 365.71,
+  "updated": "2026-11-07",
+  "price_at_update": 383.73,
   "summary": "An exceptional specialty insurer (Q3 combined ratio 75.4%, ROIC 23%), but premiums are shrinking and the price is well above every earnings-based value (~$155\u2013$285); wait for a lower price.",
   "markers_missing": []
  },
@@ -154,9 +154,25 @@
    50.0
   ],
   "trim": 125.0,
-  "updated": "2026-10-31",
-  "price_at_update": 107.24,
+  "updated": "2026-11-07",
+  "price_at_update": 110.79,
   "summary": "A high-ROIC brand with net cash and a new CEO, but US sales are shrinking, street EPS falls again next year and TTM EPS is flattered by a tariff refund; wait for $90 or proof that the product fix works.",
+  "markers_missing": []
+ },
+ {
+  "ticker": "NMIH",
+  "name": "NMI Holdings, Inc.",
+  "verdict": "WATCH",
+  "confidence": 3.0,
+  "entry": [
+   31.0,
+   24.0,
+   19.0
+  ],
+  "trim": 49.0,
+  "updated": "2026-11-07",
+  "price_at_update": 39.03,
+  "summary": "A profitable, buyback-heavy US private mortgage insurer (ROE ~14%, book value per share up 14%), but at $39 it is 26% above my $31 tranche 1, the Street grows earnings only 4-7%, and the regulatory worry behind the BofA downgrade is unconfirmed.",
   "markers_missing": []
  },
  {
@@ -165,14 +181,14 @@
   "verdict": "WATCH",
   "confidence": 3.0,
   "entry": [
-   105.0,
-   95.0,
-   64.0
+   100.0,
+   92.0,
+   65.0
   ],
   "trim": 150.0,
-  "updated": "2026-10-31",
-  "price_at_update": 113.64,
-  "summary": "A cash-rich, debt-free Chinese games company with 70% gross margin and ~$25B of net cash, but the price is above my zero-growth Payback ($104) and the 15% windage Sticker is too high; wait for $105, and understand the China/ADR risks first.",
+  "updated": "2026-11-07",
+  "price_at_update": 129.45,
+  "summary": "A cash-rich, debt-free Chinese games company with ~70% gross margin and ~$25B of net cash, but at $129.45 (up 14% in a week) it is 29% above tranche 1 ($100); the rule Sticker at the lower growth rate is ~$65, and the 20-F and China risks are still unread.",
   "markers_missing": []
  },
  {
@@ -181,14 +197,14 @@
   "verdict": "WATCH",
   "confidence": 4.0,
   "entry": [
-   135.0,
-   115.0,
-   87.0
+   110.0,
+   95.0,
+   57.0
   ],
-  "trim": 175.0,
-  "updated": "2026-10-31",
-  "price_at_update": 231.28,
-  "summary": "A best-in-class auto insurer earning near the top of the cycle (nine-month combined ratio 87.5); on normalised EPS of ~$13.5 the stock is ~17x, and every method puts fair value at $115-175, so wait.",
+  "trim": 145.0,
+  "updated": "2026-11-07",
+  "price_at_update": 227.77,
+  "summary": "A best-in-class auto insurer earning near the top of the cycle (nine-month net income $8.7B, $1.5B of favorable reserve release); on normalised EPS of ~$13.4 the stock is ~17x and fair value is $95-115, so wait.",
   "markers_missing": []
  },
  {
@@ -202,8 +218,8 @@
    5.5
   ],
   "trim": 17.0,
-  "updated": "2026-10-31",
-  "price_at_update": 12.29,
+  "updated": "2026-11-07",
+  "price_at_update": 12.93,
   "summary": "A high-margin ad-buying platform with $1.1B+ net cash, but revenue growth has stalled (Q3 guided down ~12%), stock pay of ~$490M a year erases much of the screen's cash flow, and it is unclear whether the loss of ad spend to Amazon is an event or a changed story; wait for a price near $8.50 or proof that revenue stabilises.",
   "markers_missing": []
  },
@@ -218,9 +234,9 @@
    7.61
   ],
   "trim": 21.74,
-  "updated": "2026-10-31",
-  "price_at_update": 32.95,
-  "summary": "AI-server assembler with thin, swinging margins, deeply negative cash flow funded by about $8.7B of debt, and open integrity questions (ineffective controls, CFO exit, co-founder indictment); the price is now 1.5x the rebased Sticker and the quality tests fail.",
+  "updated": "2026-11-07",
+  "price_at_update": 28.76,
+  "summary": "AI-server assembler with thin, swinging margins, deeply negative cash flow funded by about $8.7B of debt, and open integrity questions (ineffective controls, CFO exit, co-founder indictment); the price is 1.3x the rebased Sticker and the quality tests fail.",
   "markers_missing": []
  },
  {

@@ -3,20 +3,20 @@ ticker: ACGL
 name: "Arch Capital Group Ltd."
 verdict: WATCH
 confidence: 4
-entry: [70, 58, 49]
-trim: 130
-updated: 2026-10-31
-price_at_update: 106.36
-summary: "A first-rate specialty insurer and reinsurer, but the screen's $133 Sticker grows peak-cycle EPS at 15%; on about $10.5 of normalised EPS and Street-capped growth the rule Sticker is ~$70, well under the $106 price, and there is no event."
+entry: [58, 48, 41]
+trim: 70
+updated: 2026-11-07
+price_at_update: 107.28
+summary: "A first-rate specialty insurer and reinsurer, but the screen's $128 Sticker grows peak-cycle EPS at 15%; on about $10.5 of normalised EPS the Sticker is $48 at Street-level 6% growth and $58-70 at 8-10%, well under the $107 price, and there is no event."
 ---
 # ACGL · Arch Capital Group Ltd.
 
-> **Verdict: WATCH** (confidence 4/5 in the business) · price $106.36 on 2026-10-30 · tranches $70 / $58 / $49 · trim above $130
+> **Verdict: WATCH** (confidence 4/5 in the business) · price $107.28 on 2026-11-06 · tranches $58 / $48 / $41 · trim above $70
 > Arch is a wonderful, disciplined underwriter: no dilution, ROE of 16-18%, book value per share up from $48 (2023) to $67.90. But the BUY* on the screen rests on 15% windage applied to $12.78 of TTM EPS while Street EPS growth is +3.9% this year and -3.3% next, the combined ratio (82.5) is far better than the long-run norm, premiums are shrinking (-3% in Q3) and the stock is 0.7% below its 52-week high. At $106 it is 1.57x book and about 10x normalised earnings: fair, not cheap. Wait for a price near $70 or a real event. Not investment advice.
 
 ## R · Radar
-On the list as BUY*, tier A, rank 4.527, 2 of 3 methods agree on the screen (Payback $270, Ten Cap $191; price is above the $66.69 MOS and below the $133.37 Sticker). Flags: financial (OCF tests less meaningful) and **cheap without an event (drawdown only -0.7%)**, a value-trap check (METHOD 7). Radar 2026-10-31 was WATCH (8-K on new debt and an officer change, which I trace to the June 2026 bond issue, below); on 2026-10-28 it called the Q3 beat NOISE and on 2026-10-14 the Morgan Stanley downgrade NOISE. No 13F guru holders in the data and no InvestED episode notes. No deep-dive model.
-**Street:** 18 analysts, rating 2.3/5 (1 strong buy / 7 buy / 10 hold / 1 sell), targets $95 / $110 / $140 (2026-10-30). Recent: Citigroup Buy, $122 to $125; Morgan Stanley Equal-Weight, $100 to $103 (both 2026-10-29). Signal `mixed`. The mean target is 3.8% above the price and 17% below the screen Sticker, so even the optimists do not see the screen's $133. What the Street sees and the screen does not: slowing growth in EPS. I do not raise any price because of targets (METHOD 6).
+On the list as BUY*, tier A, rank 4.527, 2 of 3 methods agree on the screen (Payback $270, Ten Cap $191; price is above the $66.69 MOS and below the $133.37 Sticker). Flags: financial (OCF tests less meaningful) and **cheap without an event (drawdown only -0.7%)**, a value-trap check (METHOD 7). Radar 2026-10-31 and 11-03 was WATCH (8-K on new debt and an officer change / board resignation, which I trace to the June 2026 bond issue, below; **the 2026-11-05 8-K is read: Item 8.01 only, a $3.0B increase of the buyback authorization ($3.6B remaining) plus preferred dividends; no officer or director change** [5]); on 2026-10-28 it called the Q3 beat NOISE and on 2026-10-14 the Morgan Stanley downgrade NOISE. No 13F guru holders in the data and no InvestED episode notes. No deep-dive model.
+**Street:** 19 analysts, rating 2.3/5 (2 strong buy / 7 buy / 10 hold / 1 sell), targets $97 / $114 / $140 (2026-11-07; the mean was $110 three weeks ago). Recent: UBS Buy $120→$125, Wells Fargo Overweight $107→$119, Cantor Neutral $105→$111, KBW Market Perform $95→$106. Signal `mixed`. The mean target is 5.9% above the price and 11% below the screen Sticker ($128), so even the optimists do not see the screen's $133. What the Street sees and the screen does not: EPS growth of +4.0% this year and -2.5% next. I do not raise any price because of targets (METHOD 6).
 
 ## U · Understand
 - **The business in one sentence:** Arch writes specialty insurance, property-casualty reinsurance and mortgage insurance, and invests the float.
@@ -44,17 +44,19 @@ On the list as BUY*, tier A, rank 4.527, 2 of 3 methods agree on the screen (Pay
 ## R · Reduce basis (tranches only, no options)
 | Tranche | Price | Basis | Status |
 |---|---|---|---|
-| 1 | $70 | Rule Sticker on normalised EPS $10.5, growth 10%, P/E 10.4: $70 (see Numbers). Below the 8-year earnings payback (~$84) and a 10x earnings "Ten Cap" (~$105), so three views agree | Not triggered (price $106) |
-| 2 | $58 | Sticker at 8% growth (a softer cycle): $58 | Not triggered |
-| 3 | $49 | ~0.72x book and ~4.7x normalised earnings; for a deeper fall | Not triggered |
-Equal dollar tranches, set in advance; keep dry powder for a further ~50% fall. **Stop buying above $70.** **Trim above $130** (the screen's 15% Sticker is $133; the rule Sticker is lower, but I have no position, so this is only a reference for any later holding). The screen's tranche 1 ($133) fails the lesson of 2026-10-24: it is the 15% case, above my corrected 10% rule Sticker.
+| 1 | $58 | Sticker at 8% growth on normalised EPS $10.5, P/E 10.4 ($58). Book value per share grew 14.7% a year, which supports more than the Street's ~4%. It is also below 8x normalised earnings (~$84), so two views agree | Not triggered (price $107) |
+| 2 | $48 | Sticker at 6% growth, the lower-of-two with the Street (METHOD 6): $48 | Not triggered |
+| 3 | $41 | ~0.6x book ($67.90) and ~3.9x normalised earnings; for a deeper fall | Not triggered |
+**Response to the 2026-11-07 review (major):** (1) The 10-31 ladder started at the 10% Sticker ($70), which broke the lower-of-two rule against Street EPS +4.0% / -2.5%. Tranche 1 is now the 8% case ($58) and tranche 2 the 6% case ($48). The review's "$52 at 6%" used a different EPS; on $10.5 I get $48 (arithmetic in Numbers). The earlier "three views" counted P/E multiples; the basis column now names the methods. (2) The officer-change 8-K is read (above): there is none. The 10-K is still unread.
+
+Equal dollar tranches, set in advance; keep dry powder for a further ~50% fall. **Stop buying above $58.** **Trim above $70** (the 10% Sticker; I have no position, so this is a reference for any later holding). The screen's tranche 1 ($128) is the 15% case and fails the lesson of 2026-10-24.
 
 ## S · Story
 - **Thesis:** Arch is a cycle-disciplined underwriter that compounds book value at about 15% by underwriting well and buying back stock; at around $70 the market would be paying roughly 6.7x normalised earnings and 1.0x book for that.
 - **Three things that must stay true:**
   1. Combined ratio stays below ~92 through the cycle (it is 82.5 now) with no reserve shortfall.
   2. Operating ROE stays above 12%.
-  3. Buybacks happen below ~1.5x book, and debt to capital stays below ~20%.
+  3. Buybacks (a new $3.0B authorization on 2026-11-05) happen below ~1.5x book, and debt to capital stays below ~20%.
 - **Inversion:** the bear case is that the market is soft, 2023-25 earnings were peak earnings, reserves for 2019-23 accident years develop adversely, and the mortgage insurer's low loss ratio reverts (the mortgage combined ratio was 25.5, of which 15 points were favourable reserve release). *Rebuttal/concession:* partly conceded; that is why I use $10.5 and not $12.78, and a wider mortgage loss ratio would take the normalised figure lower (to ~$9.5-10).
 - **Sell triggers:** combined ratio above 95 for four quarters; operating ROE below 10% for two years; debt to capital above 25%; a reserve charge of more than 3% of reserves; or a new CEO plus a change in underwriting discipline.
 
@@ -74,11 +76,11 @@ Marker score on the screen: 0.89. Insurers fit these poorly; I lean on ROE (16-1
 ## Numbers
 | | Screen | My figure |
 |---|---|---|
-| Sticker | $133.37 (15% windage, EPS $12.78) | **$70** (10%, EPS $10.5, P/E 10.4). $58 at 8%; $52 at 6% |
+| Sticker | $127.63 (15% windage, EPS $12.23) | **$48** at 6% (EPS $10.5 × 1.06^10 = $18.8 × P/E 10.4 = $196 ÷ 4.046); $58 at 8%; $70 at 10% |
 | MOS | $66.69 | $35 on my Sticker (too severe for a business of this quality; I use $58 and $49 as tranches) |
 | Payback | $269.86 (8 years of FCF grown at 15%) | n/a: insurer FCF includes float; on 8x normalised earnings ~$84 |
 | Ten Cap | $190.98 (owner earnings $6.76B, net cash $1.1B) | n/a; 10x normalised earnings ~$105. Net cash is also wrong: debt is $4.3B and cash is mostly policyholder funds |
-| Windage growth | 15% | 10% maximum; Street EPS growth +3.9% (this year), -3.3% (next), so Street is below even my 10%. I keep 10% because book value per share grew 14.7% a year, but a case at 6% gives $52 |
+| Windage growth | 15% | 6-8%; Street EPS growth +4.0% (this year), -2.5% (next). I allow up to 8% because book value per share grew 14.7% a year; 10% is the optimistic bound |
 | P/E | TTM 8.3; 10-year median 10.4 | TTM 8.3 uses peak EPS; ~10x on $10.5 |
 | Owner earnings | $6.76B (conversion 130%) | Not meaningful: float and reserve growth |
 | Net debt | -$1.1B | Debt $4.29B; net debt not meaningful |
@@ -102,6 +104,8 @@ Normalised EPS $10.5: Q3 operating EPS $2.67 annualised is $10.7 and the Q3 2025
 2. [Arch 10-Q for the quarter ended 30 June 2026](https://www.sec.gov/Archives/edgar/data/0000947484/000094748426000124/acgl-20260630.htm)
 3. [Arch pricing release for the $2.0B senior notes (June 2026)](https://www.sec.gov/Archives/edgar/data/0000947484/000094748426000090/ex991pressreleasepricing.htm)
 4. [Arch 8-K, 9 June 2026 (closing of the notes)](https://www.sec.gov/Archives/edgar/data/0000947484/000094748426000111/acgl-20260609.htm)
+5. [Arch 8-K, 5 November 2026 (buyback increase, preferred dividends)](https://www.sec.gov/Archives/edgar/data/0000947484/000094748426000159/acgl-20261105.htm)
 
 ## Changelog
+- 2026-11-07: updated. Price $107.28 (was $106.36); screen Sticker $127.63 (TTM EPS $12.23). Fixed the review: Sticker bound cut to the lower-of-two (6% = $48, 8% = $58), tranches now $58 / $48 / $41 (was $70 / $58 / $49), trim $70 (was $130). Read the 2026-11-05 8-K: a $3.0B buyback increase, no officer change. Street mean up to $114. Verdict unchanged (WATCH). 10-K still unread.
 - 2026-10-31: created. Screen's debt of 0 corrected to $4.29B; Sticker rebased from $133 to ~$70 on normalised EPS and Street-capped growth; verdict WATCH (no event, near the high). The 8-K "officer change" that Radar flagged was not verified.

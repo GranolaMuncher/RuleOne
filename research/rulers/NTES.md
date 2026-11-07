@@ -3,20 +3,20 @@ ticker: NTES
 name: "NetEase, Inc."
 verdict: WATCH
 confidence: 3
-entry: [105, 95, 64]
+entry: [100, 92, 65]
 trim: 150
-updated: 2026-10-31
-price_at_update: 113.64
-summary: "A cash-rich, debt-free Chinese games company with 70% gross margin and ~$25B of net cash, but the price is above my zero-growth Payback ($104) and the 15% windage Sticker is too high; wait for $105, and understand the China/ADR risks first."
+updated: 2026-11-07
+price_at_update: 129.45
+summary: "A cash-rich, debt-free Chinese games company with ~70% gross margin and ~$25B of net cash, but at $129.45 (up 14% in a week) it is 29% above tranche 1 ($100); the rule Sticker at the lower growth rate is ~$65, and the 20-F and China risks are still unread."
 ---
 # NTES · NetEase, Inc.
 
-> **Verdict: WATCH** (confidence 3/5) · price $113.64 on 2026-10-30 · tranches $105 / $95 / $64 · trim above $150
-> NetEase runs long-lived online games (Fantasy Westward Journey, Justice Online, Where Winds Meet) plus Youdao and Cloud Music. It has almost no debt, RMB167.5B of net cash by its own definition (~$25B), a 44% FCF margin and 10-year ROIC of 14-19%. Revenue grows ~8% and gross margin is up to ~70%. The screen's 15% windage is above what the business and the Street's current year (+6%) support; at 10% growth the Sticker is ~$95 and at 8% ~$65. Price is 8% above tranche 1. The stock is down 24% from its high on what Radar calls macro/China selling, with no company news I could find. Circle of competence is low (2/5). Not investment advice.
+> **Verdict: WATCH** (confidence 3/5) · price $129.45 on 2026-11-06 · tranches $100 / $92 / $65 · trim above $150
+> NetEase runs long-lived online games (Fantasy Westward Journey, Justice Online, Where Winds Meet) plus Youdao and Cloud Music. It has almost no debt, RMB167.5B of net cash by its own definition (~$25B), a 44% FCF margin and 10-year ROIC of 14-19%. Revenue grows ~8% and gross margin is up to ~70%. The screen's 15% windage is above what the business and the Street's current year (+6%) support; the rule Sticker at the lower of history and Street growth (8%) is ~$65, and the 10% case (~$95) is the optimistic one. Price is 29% above tranche 1. The stock bounced 14% in a week from $113.64 (Radar called the prior fall macro/China noise) and is now 13% off its high, with no company news I could find either way. Circle of competence is low (2/5). Not investment advice.
 
 ## R · Radar
-On the list as BUY*, tier A, rank 4.74, 2 of 3 methods agree (Payback $183, Ten Cap $130; both screen figures look inconsistent with its own share count, see Numbers). Drawdown -24% from the 52-week high. Flags: reports in CNY (converted at 6.645); ADR (1 ADS = 5 shares); EPS from Yahoo TTM to 2026-06-30. Radar on 10-24 and 10-30: NOISE (-5%, then -9% in 5 days, no business news). No guru holders in the data; no InvestED notes on this company. First dossier; no earlier review.
-**Street:** 33 analysts, rating 1.24/5 (6 strong buy / 26 buy / 1 hold), targets $134 / $164 / $201 (2026-10-31, stable all month). EPS growth +6.0% this year, +16.9% next. Signal `agree`: the Street is nearly unanimous, so it adds little information. The mean target is 44% above the price and 10% above the screen Sticker; I don't use targets as value, and a 97% buy rating means good news is already assumed (crowded in sentiment if not in price). My MOS and Sticker are below the targets.
+On the list as BUY*, tier A, rank 4.74, 2 of 3 methods agree (Payback $183, Ten Cap $130; both screen figures look inconsistent with its own share count, see Numbers). Drawdown -13% from the 52-week high (it was -24% last week; price $129.45 vs $113.64). Flags: reports in CNY (converted at 6.665); ADR (1 ADS = 5 shares); EPS from Yahoo TTM to 2026-06-30. Radar on 10-24 and 10-30: NOISE (-5%, then -9% in 5 days, no business news). No guru holders in the data; no InvestED notes on this company. The Professor's last review (minor): growth 10% above revenue and Street, with the lower-of-two case only at tranche 3; Payback and Ten Cap don't reproduce; 20-F unread. Addressed below.
+**Street:** 33 analysts, rating 1.24/5 (6 strong buy / 26 buy / 1 hold), targets $133 / $163 / $200 (2026-11-07, stable all month). EPS growth +6.0% this year, +16.9% next. Signal `agree`: the Street is nearly unanimous, so it adds little information. The mean target is 26% above the price and 10% above the screen Sticker; I don't use targets as value, and a 97% buy rating means good news is already assumed (crowded in sentiment if not in price). My MOS and Sticker are below the targets.
 
 ## U · Understand
 - **The business in one sentence:** NetEase develops and operates online games (mostly PC and mobile, in China and increasingly abroad), plus a language-learning business (Youdao) and a music streaming service (Cloud Music).
@@ -31,7 +31,7 @@ On the list as BUY*, tier A, rank 4.74, 2 of 3 methods agree (Payback $183, Ten 
 - **Would I buy the whole company at this price?** At a $73B market cap against ~$25B of net cash and ~$8.4B owner earnings, it's about 6x owner earnings ex-cash. Yes in principle, if the cash is really accessible and the games last; I can't yet answer the China and cash questions, so the answer is "not yet".
 
 ## E · Event
-- **What happened:** The stock is 24% off its high, down ~9% in the last five days to 10-30. Radar saw no company news and called it a China-wide sell-off. I found no specific October 2026 catalyst: my search for a regulation story returned only 2017, 2021 and 2023 episodes. The Q2 report (8-20) showed rising operating income, but a RMB3B investment loss [1]. Next report ~2026-12-23 (screen estimate).
+- **What happened:** The stock fell to $113.64 on 10-30 (Radar: NOISE, China-wide sell-off) and rebounded to $129.45 by 11-06 (+14%), again with no company news I could find. Both swings look like China-sentiment moves, not changes in value (METHOD 7, system-wide events). I found no specific October 2026 catalyst: my search for a regulation story returned only 2017, 2021 and 2023 episodes. The Q2 report (8-20) showed rising operating income, but a RMB3B investment loss [1]. Next report: the screen estimates ~2026-12-23, but one search result gave 2026-11-19 (unconfirmed; last year's Q3 came in mid-November). Q3 is the next test of games growth and the investment losses.
 - Six checks (METHOD 7):
   1. Known — ✘ there is no identified event, only price weakness.
   2. Easy to find — ✘ n/a.
@@ -44,11 +44,12 @@ On the list as BUY*, tier A, rank 4.74, 2 of 3 methods agree (Payback $183, Ten 
 ## R · Reduce basis (tranches only, no options)
 | Tranche | Price | Basis | Status |
 |---|---|---|---|
-| 1 | $105 | Zero-growth Payback using the screen's net cash only: (8 × FCF $7.48B + $7.0B) ÷ 0.644B ADS ≈ $104 | Not triggered (price $113.64) |
-| 2 | $95 | Sticker at 10% growth: EPS $7.58 × 2.594 × P/E 19.6 ÷ 4.046 ≈ $95 | Not triggered |
-| 3 | $64 | Sticker at 8% growth, P/E 16 (≈ $65). The MOS of the 10% case is $48 | Not triggered |
+| 1 | $100 | Payback, zero growth, on the screen's net cash only: (8 × FCF $7.45B + $7.0B) ÷ 0.6436B ADS ≈ $103.5. Ten Cap, my arithmetic: (10 × $8.36B + $7.0B) ÷ 0.6436B ≈ $141. Two methods stand above $100. The Sticker does not (see below), which is why the tranche is not higher | Not triggered (price $129.45) |
+| 2 | $92 | Payback with no credit for any net cash: 8 × $7.45B ÷ 0.6436B = $92.6 | Not triggered |
+| 3 | $65 | Rule Sticker at 8% growth (the lower of revenue +8%, Street +6% this year, and history): $7.55 × 2.159 × P/E 16 ÷ 4.046 = $64.5 | Not triggered |
 
-The screen's ladder ($149 / $130 / $74) is not used: tranche 1 is its 15%-growth Sticker, above my numbers and above analyst current-year growth (+6%). I deliberately exclude the extra cash (RMB102B of time deposits that the screen's net cash leaves out) from tranche 1 because I haven't verified it is free of restrictions or minority claims; counting it all would lift the zero-growth Payback to ~$132. Equal dollars, set in advance; keep dry powder for a further ~50% fall (China regulatory shocks have done this before). **Stop buying above $105; trim above $150** (above even the 15%-growth Sticker, $149, and near the Street high).
+**Lower-of-two first (LESSONS 2026-10-31):** the rule Sticker is **$65** (8%). The 10% case, $7.55 × 2.594 × 19.6 ÷ 4.046 ≈ $95, is labelled *optimistic* and is not used to set a tranche. Tranche 1 therefore rests on cash-flow methods (Payback, Ten Cap), not on the Sticker, and I say so: it is a price for a net-cash, 44%-FCF-margin business, not a Sticker price. The screen's ladder ($148 / $130 / $74) is not used. I exclude the extra cash (RMB102B of time deposits that the screen's net cash leaves out) from tranche 1 because I haven't verified it is free of restrictions or minority claims; counting it all would lift the zero-growth Payback to ~$132. Stock pay is not sized (not found), so Payback and Ten Cap may be a few percent high.
+Equal dollars, set in advance; keep dry powder for a further ~50% fall (China regulatory shocks have done this before). **Stop buying above $100; trim above $150** (above even the 15%-growth Sticker, $149, and near the Street high).
 
 ## S · Story
 - **Thesis:** NetEase turns a portfolio of durable online games into ~44% FCF margins and returns cash to owners, with a net cash pile worth a third of its market value. If revenue keeps growing 8-10% and the cash is accessible, the business is worth ~$95-105 and the stock is a buy below that with a margin of safety.
@@ -71,13 +72,13 @@ The screen's ladder ($149 / $130 / $74) is not used: tranche 1 is its 15%-growth
 ## Numbers
 | Item | Screen | My view |
 |---|---|---|
-| Sticker | $148.86 (15% growth, future P/E 19.6) | ~$95 at 10% growth; ~$65 at 8%, P/E 16. TTM EPS $7.58 includes the Q2 investment loss (roughly $0.6-0.7 per ADS pre-tax by my estimate), so the base is slightly low; I left it unadjusted |
-| MOS | $74.43 | ~$48 (10% case); ~$32 (8% case) |
-| Payback | $183.35 | ~$104 (zero growth, screen net cash); ~$132 with the company-defined net cash. I could not reproduce $183 with 0.644B ADS (market cap $73.1B ÷ price $113.64) |
-| Ten Cap | $130.25 | 10 × $8.38B + $7.0B net cash = $90.9B ÷ 0.644B ADS ≈ $141; with all RMB167.5B net cash (~$25.2B) ≈ $169. I couldn't reproduce $130 either. I use the lower figures for tranche setting |
-| Windage | 15% | 10%: revenue +8% (5-year sales growth 8.9%), analysts +6% this year and +16.9% next (the next year is a rebound), EPS 5-year growth 23.8% includes investment gains and a 2019 spike |
-| P/E | TTM 15.0 | 10-year median 19.6 |
-| Owner earnings | $8.38B | FCF $7.48B (TTM) |
+| Sticker | $148.41 (15% growth, future P/E 19.6) | **~$65 at 8% (rule rate), P/E 16**; ~$95 at 10% (optimistic). TTM EPS $7.55 includes the Q2 investment loss (roughly $0.6-0.7 per ADS pre-tax by my estimate), so the base is slightly low; I left it unadjusted |
+| MOS | $74.21 | ~$32 (8% rule case); ~$48 (10% optimistic) |
+| Payback | $182.80 | ~$103.5 (zero growth, screen net cash); ~$132 with the company-defined net cash. I still cannot reproduce $183 with 0.6436B ADS (market cap $83.3B ÷ $129.45); I use my figure |
+| Ten Cap | $129.86 | 10 × $8.36B + $7.0B net cash = $90.6B ÷ 0.6436B ADS ≈ $141; with all RMB167.5B net cash (~$25.2B) ≈ $169. I couldn't reproduce $130 either (it may deduct something I can't see). I use the lower figures |
+| Windage | 15% | **8% (rule)**; 10% optimistic: revenue +8% (5-year sales growth 8.9%), analysts +6% this year and +16.9% next (the next year is a rebound), EPS 5-year growth 23.8% includes investment gains and a 2019 spike |
+| P/E | TTM 17.1 | 10-year median 19.6 |
+| Owner earnings | $8.36B | FCF $7.45B (TTM) |
 | Net debt | -$7.03B (screen) | -$25.2B using the company's definition (cash + short-term investments + time deposits - loans) [1] |
 | Cash conversion | 1.47 | |
 
@@ -105,4 +106,5 @@ Figures are converted from CNY by the screen. EPS is per ADS (5 shares). No deep
 4. [SEC EDGAR filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1110646&type=10-K). The 20-F and any proxy-equivalent were **not read** this week.
 
 ## Changelog
+- 2026-11-07: weekly update. Price $129.45 (was $113.64, +14% in a week, no company news found); BUY* with 2 methods agreeing, drawdown -13%. Verdict stays WATCH. Addressed the Professor's minor review: the rule Sticker is now led by the 8% case ($65), the 10% case ($95) is labelled optimistic, and tranches are re-set to $100 / $92 / $65 on Payback, Ten Cap and the 8% Sticker (was $105 / $95 / $64). Payback and Ten Cap still don't reproduce; my own figures are shown. 20-F still unread; Q3 report date unconfirmed (screen ~12-23, one result 11-19).
 - 2026-10-31: created. Screen BUY* not accepted at face value: windage cut from 15% to 10% (8% low case); tranches set on Payback and Sticker ($105 / $95 / $64) rather than the screen's $149 / $130 / $74; verdict WATCH (no identified event; competence 2/5). Data issues: the screen's net cash ($7.0B) is far below the company's ($25B); its Payback and Ten Cap don't reproduce. Next checks: why the stock fell 24% (a China-specific cause?), the 20-F (VIE structure, restricted cash, investments), and the title-by-title revenue mix.

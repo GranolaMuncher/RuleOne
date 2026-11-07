@@ -5,16 +5,17 @@ verdict: AVOID
 confidence: 2
 entry: [10.87, 9.24, 7.61]
 trim: 21.74
-updated: 2026-10-31
-price_at_update: 32.95
-summary: "AI-server assembler with thin, swinging margins, deeply negative cash flow funded by about $8.7B of debt, and open integrity questions (ineffective controls, CFO exit, co-founder indictment); the price is now 1.5x the rebased Sticker and the quality tests fail."
+updated: 2026-11-07
+price_at_update: 28.76
+summary: "AI-server assembler with thin, swinging margins, deeply negative cash flow funded by about $8.7B of debt, and open integrity questions (ineffective controls, CFO exit, co-founder indictment); the price is 1.3x the rebased Sticker and the quality tests fail."
 ---
 # SMCI · Super Micro Computer, Inc.
 
-> **Verdict: AVOID** (confidence 2/5) · price $32.95 on 2026-10-30 · tranches $10.87 / $9.24 / $7.61 (only if the owner overrides the AVOID) · trim above $21.74
+> **Verdict: AVOID** (confidence 2/5) · price $28.76 on 2026-11-06 · tranches $10.87 / $9.24 / $7.61 (only if the owner overrides the AVOID) · trim above $21.74
 > Revenue grew from $22B to $39B in a year, and the stock is 39% off its high at 10x trailing EPS. But operating cash flow was −$6.8B, the company carries about $8.7B of debt, gross margin was 10.8% for FY2026, and controls were reported not effective. The old $64.81 Sticker rested on peak EPS; the screen now normalises EPS to $1.71 and caps growth at 10%, giving a Sticker of $21.74 and MOS of $10.87. Until the cash converts and the integrity questions close, the Rule #1 answer is no. Research, not advice.
 
 ## R · Radar
+- **Update 2026-11-07:** Q1 FY27 reported 11-03 (unaudited, preliminary) [8]: net sales $19.9B, GAAP gross margin 12.7%, net income $1.59B, GAAP EPS $1.75, **operating cash flow -$434M**, cash $6.9B, bank debt and convertible notes $8.6B, inventory $15.1B, receivables $9.7B. Q2 guide: sales $19.5-21.5B, GAAP EPS $1.59-1.83; FY27 sales $72-82B. The release is silent on controls and the CFO. Radar flagged on 11-05 that the sell trigger 'debt above 3x FCF' tripped (FCF negative) and OCF has been negative for quarter 1 of 4. Price $28.76 is 1.3x the rebased Sticker ($21.74) and 2.6x MOS ($10.87); the stock fell about 16% in five days with the AI-hardware sell-off (METHOD 7: a price move, not a business fact). Street: 15 analysts, rating 2.94/5, targets $15 / $43.40 / $65 (as of 11-07); Rosenblatt Buy $57, BofA Underperform $39; signal 'both cautious'.
 - Screen 2026-10-31: ABOVE STICKER, Sticker $21.74, MOS $10.87, 'peak earnings' flag (TTM EPS 1.9x its 5-year average). Earlier: ON DECK in early October, BUY on 2026-10-17 (price $31.63 vs MOS $32.40). Tier A, rank 4.10, **0 methods agree** (Payback and Ten Cap are n/a because FCF and owner earnings are negative). Drawdown −39%. Flags: cash not real (owner earnings < 75% of net income), debt > 3 years of FCF. Marker score 0.22. No guru holders in the 13F data (13F lag ~4 months).
 - Radar (six items, 10-16 to 10-23) said WATCH every time: CFO Weigand out at once and Mark Long named; a contractor export-control plea on 10/8 (per Radar, not verified by me); the preliminary Q1 FY27 beat [1][4][5].
 - **Street:** 15 analysts, rating 2.94/5 (2 strong buy, 2 buy, 11 hold, 2 sell, 1 strong sell), targets $15 / $43.27 / $60 (as of 2026-10-22); Rosenblatt raised its target from $51 to $57 on 10-21. Signal: contrarian. The mean target is above my MOS and below the $64.81 Sticker, but I do not use targets for value. The street sees growth (EPS +28.6% this year, +19.7% next) yet mostly says hold: it fears margins and governance, which I share. The $15 low target is the sceptics' view.
@@ -109,9 +110,11 @@ Net income summed over these 11 years is about $5.8B, against cumulative FCF of 
 5. [CFO Dive: Super Micro's CFO out](https://www.cfodive.com/news/super-micros-cfo-out-change-accounting-leadership-ai/833213/)
 
 7. [247wallst: Dell sinks 11% on Intel's PC warning; Super Micro falls 7%](https://247wallst.com/investing/2026/10/30/dell-sinks-11-as-intels-warning-on-pc-slump-and-memory-shortage-hits-hardware-stocks-hp-tumbles-9-hewlett-packard-enterprise-and-super-micro-fall-7/)
+8. [Supermicro Q1 FY2027 results (8-K exhibit 99.1, 2026-11-03)](https://www.sec.gov/Archives/edgar/data/0001375365/000137536526000026/exhibit991_20260930.htm) (fetched; unaudited, preliminary)
 6. [TIKR: Super Micro names a new CFO after burning nearly $7B in free cash flow](https://www.tikr.com/blog/super-micro-named-a-new-cfo-after-burning-nearly-7-billion-in-free-cash-flow-heres-where-the-stock-could-go-by-2031) (search summary only; secondary)
 
 ## Changelog
+- 2026-11-07: refreshed after Q1 FY27 results [8]. Earnings are real (net income $1.59B in a quarter) but cash is not: OCF -$434M, inventory up to $15.1B and receivables $9.7B, debt $8.6B against cash $6.9B. The sell trigger 'debt above 3x FCF' has tripped, so AVOID is reinforced, not relaxed. Gross margin 12.7% is above the 9% trigger. Price $28.76; Sticker $21.74 and MOS $10.87 unchanged from the screen, and the ladder remains a reference only (one method prices this, 0 agree). Peak-earnings flag: TTM EPS $4.75 is 2.8x its five-year average, so the cheap-looking 6x P/E is not usable. The screen's debt of $3.98B differs from the $8.6B in the release; I use the release. Still unread: 10-K Item 9A, Note 15 and the Q1 10-Q. Verdict AVOID, confidence 2.
 - 2026-10-31: refreshed. Price $32.95. The screen rebuilt the Sticker on normalised EPS and 10% growth: Sticker $21.74, MOS $10.87, so the price is 1.5x Sticker. I replaced the placeholder ladder ($10.87 / $9.24 / $7.61, trim $21.74), as the Professor's review asked. Radar 10-31 (WATCH): -8% with Dell and HP after Intel's PC warning [7]; no sell trigger hit. Street unchanged (mean $43.27). Verdict stays AVOID. Not done: 10-K Item 9A and Note 15 still unread. Results expected ~11-03/04.
 - 2026-10-24: refreshed. Price $32.94; verdict stays AVOID. Screen status moved BUY → ON DECK as the price rose above MOS. New detail from a secondary source [6]: FY2026 free cash flow was about −$6.70B in the March quarter and +$719M in the June quarter, so the burn was concentrated in one quarter and may be working capital that reverses. An SVP said on 10 September the company aims to become "self-funded" and that capital returns will take a while. This softens the cash flag but does not remove it; confirm in the 10-K cash-flow statement and the Q1 FY27 10-Q (~3 Nov). No new filings found since 10-20.
 - 2026-10-23: created. AVOID: cash not real, debt about $8.7B (the screen's $134M is wrong), ineffective controls, CFO exit and an indicted co-founder. Revisit after the 2026-11-03 results if OCF turns positive and 10-K Items 9A and 15 have been read.

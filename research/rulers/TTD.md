@@ -5,20 +5,20 @@ verdict: WATCH
 confidence: 2
 entry: [8.5, 7.0, 5.5]
 trim: 17
-updated: 2026-10-31
-price_at_update: 12.29
+updated: 2026-11-07
+price_at_update: 12.93
 summary: "A high-margin ad-buying platform with $1.1B+ net cash, but revenue growth has stalled (Q3 guided down ~12%), stock pay of ~$490M a year erases much of the screen's cash flow, and it is unclear whether the loss of ad spend to Amazon is an event or a changed story; wait for a price near $8.50 or proof that revenue stabilises."
 ---
 # TTD · The Trade Desk, Inc.
 
-> **Verdict: WATCH** (confidence 2/5) · price $12.29 on 2026-10-30 · tranches $8.50 / $7.00 / $5.50 · trim above $17
-> The screen says BUY* (Sticker $25.20, Payback $28.78, Ten Cap $25.14) because it counts stock-based compensation (about $490M a year) as free cash and grows EPS at 15%. Street EPS is −34% this year and −13% next. Charging stock pay as a cost, Payback is about $8.70 and the Ten Cap about $17. The price is above the first and below the second. The open question is the moat: Amazon's cheaper buying tool and agency pushback may have changed the story. Research, not advice.
+> **Verdict: WATCH** (confidence 2/5) · price $12.93 on 2026-11-06 · tranches $8.50 / $7.00 / $5.50 · trim above $17
+> The screen says BUY* (old Sticker $25.20; screen Payback now $14.58, Ten Cap $25.14) because it counts stock-based compensation (about $490M a year) as free cash and grows EPS at 15%. Street EPS is −34% this year and −13% next. Charging stock pay as a cost, Payback is about $8.70 and the Ten Cap about $17. The price is above the first and below the second. The open question is the moat: Amazon's cheaper buying tool and agency pushback may have changed the story. Research, not advice.
 
 ## R · Radar
-- Screen (2026-10-31): Sticker and MOS now blank because the screen flags 'rebase needed' (Street EPS −35% this year, so the history-based 15% is not used). Status BUY*, tier C, Big Five 11/14, 76% below the 52-week high, two of three methods agree on its numbers (price/Sticker 0.52), marker score 0.8. No flags. A negative 8-K on 2026-09-04 (restructuring). Why selected: requested.
+- Screen (2026-11-07): price $12.93 (was $12.29); Sticker and MOS still blank ('rebase needed'). Older line, 2026-10-31: Sticker and MOS now blank because the screen flags 'rebase needed' (Street EPS −35% this year, so the history-based 15% is not used). Status BUY*, tier C, Big Five 11/14, 76% below the 52-week high, two of three methods agree on its numbers (price/Sticker 0.52), marker score 0.8. No flags. A negative 8-K on 2026-09-04 (restructuring). Why selected: requested.
 - Radar 2026-10-10 to 10-22: all WATCH. The value-trap question (LESSONS) is whether this is a moat breach or a solvable event. The 8-K items 5.02 and 5.07 of 10-21 look like annual-meeting housekeeping (unconfirmed).
 - Gurus: none in the 13F data (lag ~4 months). First dossier for this name.
-- **Street:** 30 analysts, rating 3.1/5 (1 strong buy, 4 buy, 23 hold, 5 sell, 3 strong sell), targets $9 / $13.53 / $20 (as of 2026-10-31; unchanged for four weeks). No recent up or downgrades in the data. The mean target is 10% above the price and 46% below the screen's Sticker, so the street does not accept the screen's growth. I agree: it sees falling EPS (−34% this year, −13% next), which the screen ignores. Signal: contrarian. The fear has a cause (see E).
+- **Street:** 30 analysts, rating 3.1/5 (1 strong buy, 4 buy, 23 hold, 5 sell, 3 strong sell), targets $9 / $13.53 / $20 (as of 2026-11-07; unchanged for five weeks). No recent up or downgrades in the data. The mean target is 10% above the price and 46% below the screen's Sticker, so the street does not accept the screen's growth. I agree: it sees falling EPS (−34% this year, −13% next), which the screen ignores. Signal: contrarian. The fear has a cause (see E).
 
 ## U · Understand
 - **The business in one sentence:** The Trade Desk runs the software that lets advertisers and their agencies buy digital ads (mainly connected TV, mobile and display) across the open internet, charging a percentage of the money that passes through.
@@ -46,9 +46,9 @@ summary: "A high-margin ad-buying platform with $1.1B+ net cash, but revenue gro
 ## R · Reduce basis (tranches only, no options)
 | Tranche | Price | Basis | Status |
 |---|---|---|---|
-| 1 | $8.50 | Payback after stock pay: 8 × ~$373M + $1.12B cash ≈ $4.1B ÷ ~473M shares ≈ $8.70 | Not triggered (price $13.00) |
-| 2 | $7.00 | Same, with FCF after stock pay 25% lower (revenue is falling) ≈ $7.10 | Not triggered |
-| 3 | $5.50 | Same, with FCF after stock pay 50% lower ≈ $5.50, about 2.3x net cash per share | Not triggered |
+| 1 | $8.50 | Method: Payback after stock pay: 8 × ~$373M + $1.12B cash ≈ $4.1B ÷ ~473M shares ≈ $8.70 | Not triggered (price $12.93) |
+| 2 | $7.00 | Stress case, not a separate method: same, with FCF after stock pay 25% lower (revenue is falling) ≈ $7.10 | Not triggered |
+| 3 | $5.50 | Stress case, not a separate method: same, with FCF after stock pay 50% lower ≈ $5.50, about 2.3x net cash per share | Not triggered |
 
 The screen's default plan was $25.20 / $25.14 / $12.60 (two triggered). I replaced it because (a) it counts ~$490M of stock pay as cash, (b) 15% growth contradicts the street's EPS of −34% and −13%, and (c) its tranches 1 and 2 are nearly the same price. Equal dollar tranches, set in advance; keep dry powder for a further ~50% fall. **Stop buying above $8.50. Trim above $17** (the Ten Cap after stock pay; the Sticker is not usable at current earnings).
 
@@ -109,6 +109,7 @@ Big Five (screen): ROIC 10y 14.4%, 5y 9.0%, 1y 16.0%; sales growth 5y 28.2%; EPS
 8. [EPIC: What's really happening to The Trade Desk stock](https://epic.uchicago.edu/news/whats-really-happening-to-the-trade-desk-stock/) (search summary only; secondary)
 
 ## Changelog
+- 2026-11-07: refreshed. Price $12.93 (was $12.29). **Q3 results are not out yet: the company reports after the close on Monday 2026-11-09** (search result; guide is revenue of at least $650M, adjusted EBITDA about $160M, consensus about $651M; the CFO said visibility is limited). Street unchanged (mean $13.53, EPS -35%/-13%, 30 analysts); Radar WATCH throughout. The 8-K item 5.02 of 2026-10-20 (director/officer change) remains unconfirmed. Fixed from the Professor's review: price and Payback figures in the header and tranche table now match the current screen ($14.58 screen Payback vs my $8.70 after stock pay), and tranches 2-3 are labelled as stress cases. Verdict stays WATCH (confidence 2); tranches unchanged. Next test: the 11-09 report (revenue vs $650M, take rate, retention). Not re-read this run: 10-K, proxy.
 - 2026-10-31: refreshed. Price $12.29 (was $13.00). The screen now blanks Sticker/MOS as 'rebase needed', agreeing with my rebasing; its Payback ($14.58) and Ten Cap ($25.14) still add back stock pay, so my $8.70 / $17.20 stand. Street unchanged (mean $13.53, EPS −35%/−13%). No new filings or company news found. Radar stayed WATCH (10-22: Skydance CTV deal). Verdict stays WATCH (confidence 2); tranches unchanged. Next test: Q3 results ~2026-11-05 (revenue vs the $650M floor, take rate, retention). A ~1% Amazon fee (secondary) sharpens the value-trap question, still unanswered.
 - 2026-10-24: refreshed. Price $13.00 unchanged since the last dossier; screen BUY* with 2 methods agreeing; street unchanged (30 analysts, mean $13.53, EPS −34%/−13%). A search found no new company news or Q3 preview since 10-23. Verdict stays WATCH (confidence 2). Next test: Q3 results ~2026-11-05 (revenue vs the $650M floor, take rate, retention).
 - 2026-10-23: created. Verdict WATCH (confidence 2). The screen's BUY* counts stock pay as cash and uses 15% growth against negative street EPS. After stock pay, Payback is ~$8.70 and Ten Cap ~$17. Next check: Q3 results ~2026-11-05 (revenue against the $650M floor, take rate, retention).
