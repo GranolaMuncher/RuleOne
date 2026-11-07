@@ -1,5 +1,5 @@
 {
- "date": "2026-10-31",
+ "date": "2026-11-07",
  "verdicts": {
   "ACGL": "WATCH",
   "ADBE": "WATCH",
@@ -11,6 +11,7 @@
   "INTU": "WATCH",
   "KNSL": "WATCH",
   "LULU": "WATCH",
+  "NMIH": "WATCH",
   "NTES": "WATCH",
   "PGR": "WATCH",
   "TTD": "WATCH",
@@ -18,5 +19,5 @@
   "OPFI": "TOO HARD",
   "QFIN": "TOO HARD"
  },
- "brief": "reports/weekly/2026-10-31_brief.md"
+ "brief": "reports/weekly/2026-11-07_brief.md"
 }

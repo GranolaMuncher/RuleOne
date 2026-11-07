@@ -1,18 +1,17 @@
 {
-  "date": "2026-10-31",
-  "summary": "Sixteen dossiers exist and none is a buy: CARG is under its $34 tranche 1 but stays WATCH until the 5 Nov print, and ACGL and PGR need their tranche 1 reset after Professor majors (both report 2-3 Nov). The screen narrowed to 3 BUY, 66 BUY* and 19 ON DECK as GOOGL, NVDA, MU and others left. The one Radar EVENT is GOOGL's AI-capex sell-off, still far above Sticker.",
+  "date": "2026-11-07",
+  "summary": "Sixteen dossiers exist and none is a buy; the Professor's one major is KNSL, whose tranche 1 rests on an annualised record quarter. CARG is under its $34 tranche 1 but its dossier predates the Nov 5 print, so it stays WATCH. Radar's PROBLEM (SMCI cash burn) confirms AVOID, and its EVENT (GOOGL -13%) is still above MOS.",
   "decisions": [
-    {"ticker": "CARG", "question": "Start tranche 1 at $34 before the 5 Nov print, or wait for it?", "why": "Price $32.18 is under $34, but $34 is above its own 12% Sticker (~$33.5) and stock pay is unresolved.", "link": "/rulers/CARG/"},
-    {"ticker": "DECK", "question": "Wait for $73, or is $82 close enough?", "why": "40% ROIC, $1.2B net cash, but a guide cut, tariff-flattered EPS and an unread officer-change 8-K.", "link": "/rulers/DECK/"},
-    {"ticker": "NTES", "question": "Are you willing to own China-based ADRs (NTES, FUTU, QFIN) at all?", "why": "Open since last week. If not, we close all three dossiers.", "link": "/rulers/NTES/"},
-    {"ticker": "KNSL", "question": "If you hold KNSL or PGR, hold above the trim levels ($285, $175) or trim?", "why": "Both are far above every earnings value; the method trims only with a better home for the cash.", "link": "/rulers/KNSL/"},
-    {"ticker": "GOOGL", "question": "Open a GOOGL dossier after the 14% drop, or pass while it is far above Sticker?", "why": "Radar EVENT on a tier A name; price ~$280 vs screen Sticker $89 and MOS $45.", "link": "/radar/"}
+    {"ticker": "KNSL", "question": "If you hold KNSL, keep holding until the analyst resets tranche 1 ($230)?", "why": "Professor major: tranche 1 uses Q3 x4 at a 75.4% combined ratio; peak-rebased Sticker is ~$90. Price $383.73.", "link": "/rulers/KNSL/"},
+    {"ticker": "CARG", "question": "Wait for the refreshed dossier before any tranche 1 at $34?", "why": "Price $33.74 is under tranche 1, but the dossier predates the Nov 5 report and tranche 1 exceeds its own Sticker.", "link": "/rulers/CARG/"},
+    {"ticker": "GOOGL", "question": "Commission a RULERS dossier on GOOGL after the 13% fall?", "why": "Tier A with two EVENTs in a week and no dossier; still above MOS, so not a buy yet.", "link": "/radar/"},
+    {"ticker": "PGR", "question": "If you hold PGR or ACGL, keep holding above the trim level until the Sticker is reset?", "why": "PGR $227.77 vs trim $145 and ACGL $107.28 vs $70; the method trims only above Sticker with a better home for cash.", "link": "/rulers/PGR/"}
   ],
   "actions": [
-    {"ticker": "CARG", "action": "hold", "reason": "At tranche 1 ($34) but WATCH; wait for the ~5 Nov print."},
-    {"ticker": "DECK", "action": "hold", "reason": "$81.99 vs tranche 1 $73; read the unread Item 5.02 8-K first."},
-    {"ticker": "NTES", "action": "hold", "reason": "$113.64 vs tranche 1 $105; China ADR risk to understand first."},
-    {"ticker": "ACGL", "action": "review story", "reason": "Tranche 1 $70 exceeds the ~$52 Street-capped Sticker; new debt 8-K; reports 3 Nov."},
-    {"ticker": "PGR", "action": "review story", "reason": "Tranche 1 $135 exceeds its own Sticker ($114) on one method; reports 2 Nov."}
+    {"ticker": "KNSL", "action": "review story", "reason": "Tranche 1 rests on one record quarter; price far above every earnings-based value."},
+    {"ticker": "CARG", "action": "review story", "reason": "Under tranche 1 but dossier predates the Nov 5 print; refresh first."},
+    {"ticker": "DECK", "action": "hold", "reason": "$86.71 vs tranche 1 $73; 8-K read, trigger not fired."},
+    {"ticker": "ADBE", "action": "hold", "reason": "$239.30 vs tranche 1 $210; Citi Sell is fear; wait for Q4 ARR."},
+    {"ticker": "TTD", "action": "hold", "reason": "$12.93 vs tranche 1 $8.50; revenue guided down, stock pay large."}
   ]
 }
