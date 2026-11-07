@@ -17,3 +17,6 @@ date,agent,ticker,verdict,price,spy,tranche1,note
 2026-10-31,rulers,NTES,WATCH,113.64,755.72,105.0,"A cash-rich, debt-free Chinese games company with 70% gross margin and ~$25B of net cash, but the price is above my zero-growth Payback ($104) and the 15% winda"
 2026-10-31,radar,GOOGL,EVENT,279.84,755.72,,-14% in a day on AI-capex fears; $320 vs MOS $274
 2026-10-30,radar,GOOGL,EVENT,279.84,755.72,,"-11% on AI-capex fears; Cloud +103%, Search growth slowed to 12%"
+2026-11-07,rulers,NMIH,WATCH,39.03,735.29,31.0,"A profitable, buyback-heavy US private mortgage insurer (ROE ~14%, book value per share up 14%), but at $39 it is 26% above my $31 tranche 1, the Street grows e"
+2026-11-03,radar,GOOGL,EVENT,284.78,735.29,,-13% in 5 days on AI-capex fears
+2026-11-05,radar,SMCI,PROBLEM,28.76,735.29,,"trigger: Q1 cash burn -$434M, debt $8.6B vs cash $6.9B"
