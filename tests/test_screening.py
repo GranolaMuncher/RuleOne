@@ -338,3 +338,22 @@ def test_peak_rule_spares_steady_compounders_but_catches_spikes_and_insurers():
     nvda = (7.91, [0.033, -0.001, -0.003, 0.011, 0.024, 0.022, 0.018, 0.028, 0.027, 0.064, 0.121, 0.166, 0.113,
                    0.173, 0.385, 0.17, 1.19, 2.94, 4.9])                       # history back to 2007
     assert peak_test(*nvda)[2] is True                                         # only the last eleven years count
+
+
+def test_street_rule_growth_takes_lower_of_history_and_street():
+    """InvestED METHOD proposal 2026-11-07: NMIH (+7.4%/+3.9%), DECK (+10.2%/+5.7%), NTES (+6.0%) grown at 14-15%."""
+    from ruleone.valuation import street_rule_growth
+    assert street_rule_growth(0.15, 0.074, 0.039, 8)[0] == 0.039
+    assert street_rule_growth(0.15, 0.102, 0.057, 12)[0] == 0.057
+    assert "Street EPS growth" in street_rule_growth(0.15, 0.102, 0.057, 12)[1]
+    assert street_rule_growth(0.15, 0.04, -0.025, 9) == (0.15, "")        # negative: street_capped_growth's job
+    assert street_rule_growth(0.15, 0.04, 0.03, 4) == (0.15, "")          # thin coverage
+    assert street_rule_growth(0.15, 0.04, 0.03, None) == (0.15, "")
+    assert street_rule_growth(0.05, 0.10, 0.08, 9) == (0.05, "")          # never raises growth
+    assert street_rule_growth(0.15, 0.06, None, 6)[0] == 0.06             # NTES: one year only
+    assert street_rule_growth(None, 0.06, 0.05, 6) == (None, "")
+
+
+def test_screener_wires_street_rule_growth():
+    import ruleone.screener as s
+    assert hasattr(s, "street_rule_growth") and "sticker_history" in s.COLUMNS

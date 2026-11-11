@@ -31,7 +31,7 @@ from .normalize import normalize
 from .prices import load_prices, price_near
 from .universe import load_universe
 from .valuation import (LENDER_FLAG, historical_pe, is_lender, methods_agree, payback_price, peak_rebase,
-                        peak_test, sbc_flag, sbc_share, sticker_price, street_capped_growth, ten_cap_price)
+                        peak_test, sbc_flag, sbc_share, sticker_price, street_capped_growth, street_rule_growth, ten_cap_price)
 
 
 def log(*a):
@@ -80,6 +80,14 @@ def _street_eps_growth(street: dict | None, ticker: str) -> float | None:
     return v if v == v else None
 
 
+def _street_num(street: dict | None, ticker: str, key: str) -> float | None:
+    try:
+        v = float((street or {}).get(ticker, {}).get(key))
+    except (TypeError, ValueError):
+        return None
+    return v if v == v else None
+
+
 def analyze(fetcher: Fetcher, listing, s1: dict | None, today: date, with_events: bool = True,
             street: dict | None = None) -> dict | None:
     cf = load_company(fetcher, listing.cik)
@@ -100,7 +108,11 @@ def analyze(fetcher: Fetcher, listing, s1: dict | None, today: date, with_events
     eps_by_end = nz["eps_by_end"]
     hpe = historical_pe(eps_by_end, lambda d: price_near(px["series"], d))
     g = windage_growth(b)
+    g_hist = g
     g, rebase = street_capped_growth(g, _street_eps_growth(street, listing.ticker))
+    g, street_rule = street_rule_growth(g, _street_num(street, listing.ticker, "eps_growth_cy"),
+                                        _street_num(street, listing.ticker, "eps_growth_ny"),
+                                        _street_num(street, listing.ticker, "n_analysts"))
     fcf_ttm = fcf(ttm)
     oe_ttm = owner_earnings(ttm)
     net_debt = (nz["debt"] or 0) - (nz["cash"] or 0)
@@ -110,6 +122,7 @@ def analyze(fetcher: Fetcher, listing, s1: dict | None, today: date, with_events
     peak_ratio, eps_avg5, is_peak = peak_test(eps, [nz["annual_usd"][y].get("eps") for y in sorted(nz["annual_usd"])], insurer)
     g, sticker_eps, peak = peak_rebase(g, eps, peak_ratio, eps_avg5, is_peak)
     st = sticker_price(sticker_eps, g, hpe["median"]) if g else None
+    st_hist = sticker_price(sticker_eps, g_hist, hpe["median"]) if g_hist and street_rule else None
     pb = payback_price(fcf_ttm, shares, g) if g is not None and not lender else None
     tc = ten_cap_price(oe_ttm, shares, net_debt) if not lender else None
     # After stock-based compensation: treat SBC as the cash cost it is (shares issued in lieu of pay)
@@ -148,7 +161,7 @@ def analyze(fetcher: Fetcher, listing, s1: dict | None, today: date, with_events
         "ticker": listing.ticker, "name": cf["name"] or listing.name, "exchange": listing.exchange,
         "cik": listing.cik, "sector": ev.get("sic"), "status": status, "tier": quality_tier(b),
         "price": price, "price_date": px["as_of"], "market_cap": mcap,
-        "sticker": sticker, "mos_price": mos, "payback_price": pb, "ten_cap_price": tc,
+        "sticker": sticker, "sticker_history": st_hist["sticker"] if st_hist else sticker, "mos_price": mos, "payback_price": pb, "ten_cap_price": tc,
         "payback_price_sbc": pb_sbc, "ten_cap_price_sbc": tc_sbc, "sbc_pct_ocf": sbc_pct,
         "price_to_sticker": price / sticker if sticker else None,
         "buy_signals": "+".join(buy_signals),
@@ -171,6 +184,7 @@ def analyze(fetcher: Fetcher, listing, s1: dict | None, today: date, with_events
                                                                    "Brokers", "Security"))),
             (LENDER_FLAG, lender),
             (rebase, bool(rebase)),
+            (street_rule, bool(street_rule)),
             (sbc_flag(sbc_pct), bool(sbc_flag(sbc_pct))),
             (peak, bool(peak)),
             ("; ".join(nz["notes"]), bool(nz["notes"])),
@@ -190,7 +204,7 @@ def analyze(fetcher: Fetcher, listing, s1: dict | None, today: date, with_events
 
 # ---------------------------------------------------------------- output
 COLUMNS = ["ticker", "name", "exchange", "sector", "industry", "status", "tier", "price", "price_date", "market_cap",
-           "sticker", "mos_price", "payback_price", "ten_cap_price", "payback_price_sbc", "ten_cap_price_sbc", "sbc_pct_ocf", "price_to_sticker", "buy_signals", "methods_agree", "marker_score", "markers",
+           "sticker", "sticker_history", "mos_price", "payback_price", "ten_cap_price", "payback_price_sbc", "ten_cap_price_sbc", "sbc_pct_ocf", "price_to_sticker", "buy_signals", "methods_agree", "marker_score", "markers",
            "windage_growth", "future_pe", "hist_pe_median", "pe_ttm", "eps_ttm", "eps_vs_5y_avg", "fcf_ttm", "fcf_yield",
            "ttm_end", "div_ttm", "div_yield", "div_growth_5y", "tr_5y", "tr_10y", "debt", "debt_payoff_years", "debt_years_total", "owner_earnings_ttm", "net_debt", "cash_conversion", "big5_score", "big5_tests", "roic10", "roic5", "roic1",
            "sales_g10", "sales_g5", "sales_g1", "eps_g10", "eps_g5", "eps_g1", "bvps_g10", "bvps_g5",

@@ -90,6 +90,26 @@ def street_capped_growth(g: float | None, street_eps_growth: float | None) -> tu
                                        f"history-based growth {g:.1%} not used")
 
 
+STREET_MIN_ANALYSTS = 5
+
+
+def street_rule_growth(g: float | None, eps_growth_cy: float | None, eps_growth_ny: float | None,
+                       n_analysts: float | None) -> tuple[float | None, str]:
+    """Windage as the lower of history and the Street's EPS growth, this year and next (InvestED METHOD proposal
+    2026-11-07: ACGL Street +4.0%/-2.5%, NMIH +7.4%/+3.9%, DECK +10.2%/+5.7% were still grown at 14-15%).
+    Needs STREET_MIN_ANALYSTS or more analysts; never raises growth. Negative Street growth is left to
+    street_capped_growth (it flags a rebase). Returns (growth, flag)."""
+    if g is None or not n_analysts or n_analysts < STREET_MIN_ANALYSTS:
+        return g, ""
+    street = [x for x in (eps_growth_cy, eps_growth_ny) if x is not None]
+    if not street or min(street) < 0:
+        return g, ""
+    low = min(street)
+    if low >= g:
+        return g, ""
+    return low, f"windage capped at Street EPS growth {low:.1%} (history {g:.1%}, {int(n_analysts)} analysts)"
+
+
 # Peak earnings (InvestED METHOD proposal 2026-10-24): PGR TTM EPS $19.9 was 2.1x its five-year average and KNSL 1.7x,
 # yet the screen grew both at 15%. A steady 15% compounder also sits near 1.5x its five-year average (MSFT 1.53x),
 # so outside insurance a name is a peak only if it is also well above its own earlier growth trend. Insurers keep the
