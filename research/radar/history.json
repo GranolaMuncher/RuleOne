@@ -275,6 +275,13 @@
  ],
  "ATLC": [
   {
+   "date": "2026-11-11",
+   "verdict": "WATCH",
+   "headline": "-13% in a day after record Q3; cause unconfirmed",
+   "why": "Check credit losses and funding (check 5). $91 vs MOS $47.",
+   "sources": []
+  },
+  {
    "date": "2026-11-10",
    "verdict": "WATCH",
    "headline": "-16% in a day after record Q3; cause unconfirmed",
@@ -475,6 +482,13 @@
   }
  ],
  "DECK": [
+  {
+   "date": "2026-11-11",
+   "verdict": "NOISE",
+   "headline": "Street mean target cut 20% in 30 days",
+   "why": "Dossier trigger (HOKA/UGG revenue falling two quarters) not tripped; target cuts are fear. $87 vs MOS $63.",
+   "sources": []
+  },
   {
    "date": "2026-11-10",
    "verdict": "NOISE",
@@ -724,6 +738,15 @@
  ],
  "HALO": [
   {
+   "date": "2026-11-11",
+   "verdict": "WATCH",
+   "headline": "-20% in 5 days despite record Q3 and raised guide; Leerink to Market Perform",
+   "why": "Q3 revenue +39% to $493M, guide raised; shares slid anyway. Cause unconfirmed (web search found none). Debt > 3 years of FCF flag: check check 5 (no new debt) and royalty/pricing-policy risk (moat).",
+   "sources": [
+    "https://stockstory.org/us/stocks/nasdaq/halo/news/earnings/halozyme-therapeutics-nasdaqhalo-surprises-with-q3-2026-sales-but-stock-drops"
+   ]
+  },
+  {
    "date": "2026-11-10",
    "verdict": "WATCH",
    "headline": "-16% in a day despite record Q3 and higher guide; Leerink to Market Perform",
@@ -732,6 +755,15 @@
   }
  ],
  "HRB": [
+  {
+   "date": "2026-11-11",
+   "verdict": "WATCH",
+   "headline": "Fiscal Q1 loss, revenue +10%, outlook reaffirmed; -3% on the day",
+   "why": "Q1 is seasonally a loss and the outlook is reaffirmed, so the story looks unchanged. Likely NOISE; Goldman holds Sell.",
+   "sources": [
+    "https://finance.yahoo.com/markets/stocks/articles/h-r-block-hrb-undervalued-160810363.html"
+   ]
+  },
   {
    "date": "2026-11-10",
    "verdict": "WATCH",
@@ -1023,6 +1055,15 @@
  ],
  "LRN": [
   {
+   "date": "2026-11-11",
+   "verdict": "WATCH",
+   "headline": "Activist 13D (Fivespan) pushes capital-structure review; insider bought $8.1M",
+   "why": "Activist wants a capital-structure review: check it does not mean new debt (event check 5). Insider buy is a lead, not a reason.",
+   "sources": [
+    "https://finance.yahoo.com/markets/stocks/articles/fivespan-partners-pushes-stride-lrn-1754"
+   ]
+  },
+  {
    "date": "2026-11-10",
    "verdict": "NOISE",
    "headline": "Insider bought $8.1M on 11-09",
@@ -1252,6 +1293,15 @@
  ],
  "MTDR": [
   {
+   "date": "2026-11-11",
+   "verdict": "NOISE",
+   "headline": "-18% in 5 days despite record Q3; insiders bought again",
+   "why": "Oil-driven price move; insider buys are context only. $50 vs MOS $23. Debt > 3 years of FCF flag still applies.",
+   "sources": [
+    "https://finance.yahoo.com/markets/stocks/articles/compared-estimates-matador-mtdr-q3-13300"
+   ]
+  },
+  {
    "date": "2026-11-10",
    "verdict": "NOISE",
    "headline": "-18% in 5 days despite record Q3; insiders bought again 11-09",
@@ -1297,6 +1347,13 @@
   }
  ],
  "MU": [
+  {
+   "date": "2026-11-11",
+   "verdict": "NOISE",
+   "headline": "-13% in 5 days in the AI-chip selloff; peak-earnings flag",
+   "why": "Market-wide moves change price, not value (METHOD 7). Price $690 vs MOS $75; the screen flags peak earnings. Not a buy on price.",
+   "sources": []
+  },
   {
    "date": "2026-11-07",
    "verdict": "NOISE",
@@ -1355,6 +1412,15 @@
  ],
  "NMIH": [
   {
+   "date": "2026-11-11",
+   "verdict": "WATCH",
+   "headline": "-12% in a day after Q3 on higher claims; $39 vs MOS $24.55",
+   "why": "No dossier trigger confirmed (default >2.5%, PMIERs excess <$0.5B). Check both in the 11-06 10-Q. Event check 6 (moat) open. JPM and Barclays stayed put, so the Street is not fleeing.",
+   "sources": [
+    "https://finance.yahoo.com/real-estate/articles/nmih-q3-2026-deep-dive-102936265.html"
+   ]
+  },
+  {
    "date": "2026-11-10",
    "verdict": "WATCH",
    "headline": "-12% in a day after Q3 miss on higher claims and costs; $39 vs MOS $24.55",
@@ -1381,6 +1447,15 @@
   }
  ],
  "NRDS": [
+  {
+   "date": "2026-11-11",
+   "verdict": "PROBLEM",
+   "headline": "-32% on Q3 revenue miss; auto insurance sharply lower; William Blair downgrade",
+   "why": "Revenue $239.6M under the $244-260M guide; the auto-insurance drop is a business hit, not just fear. Cyclical or share loss unknown; read the 10-Q before calling EVENT (checks 3-4). $7.89 vs MOS $11.",
+   "sources": [
+    "https://stockstory.org/us/stocks/nasdaq/nrds/news/why-up-down/why-nerdwallet-nrds-shares-are-plunging-today"
+   ]
+  },
   {
    "date": "2026-11-10",
    "verdict": "PROBLEM",
@@ -1444,6 +1519,15 @@
   }
  ],
  "NVDA": [
+  {
+   "date": "2026-11-11",
+   "verdict": "WATCH",
+   "headline": "-10% in a day; headlines on CEO Jensen Huang controversy and CPI",
+   "why": "Headlines (CBS, BeInCrypto) discuss a CEO controversy; details unconfirmed. Management integrity would be a PROBLEM if confirmed (METHOD 9). Far above sticker, so no buy either way.",
+   "sources": [
+    "https://www.cbsnews.com/news/jensen-huang-affair-nvidia-ceo-dilemma/"
+   ]
+  },
   {
    "date": "2026-11-10",
    "verdict": "NOISE",
@@ -1586,6 +1670,13 @@
  ],
  "PAYC": [
   {
+   "date": "2026-11-11",
+   "verdict": "NOISE",
+   "headline": "-10% in 5 days after the Q3 call",
+   "why": "No business news beyond the call. $237 vs MOS $157.",
+   "sources": []
+  },
+  {
    "date": "2026-11-10",
    "verdict": "NOISE",
    "headline": "-10% in 5 days after the Q3 call; $237 vs MOS $157",
@@ -1610,6 +1701,15 @@
   }
  ],
  "PDD": [
+  {
+   "date": "2026-11-11",
+   "verdict": "NOISE",
+   "headline": "Morgan Stanley to Equal-Weight, target $129 to $90",
+   "why": "A downgrade is fear, not a business change (METHOD 7). Watch whether the capital-return worry becomes a governance issue.",
+   "sources": [
+    "https://finance.yahoo.com/markets/stocks/articles/why-morgan-stanley-downgraded-pdd-223358"
+   ]
+  },
   {
    "date": "2026-11-10",
    "verdict": "NOISE",
@@ -1775,6 +1875,13 @@
  ],
  "SFM": [
   {
+   "date": "2026-11-11",
+   "verdict": "WATCH",
+   "headline": "Street mean target cut 39% in 30 days; cause unconfirmed",
+   "why": "A cut this large needs a story check on growth or margin. Read the latest 10-Q.",
+   "sources": []
+  },
+  {
    "date": "2026-11-10",
    "verdict": "WATCH",
    "headline": "Street mean target cut 39% in 30 days; cause unconfirmed",
@@ -1851,6 +1958,13 @@
   }
  ],
  "SMCI": [
+  {
+   "date": "2026-11-11",
+   "verdict": "PROBLEM",
+   "headline": "10-Q trigger stands (OCF negative, debt); -9% in 5 days",
+   "why": "AVOID-dossier trigger (OCF negative four quarters) not cured. Price far above MOS $10.87.",
+   "sources": []
+  },
   {
    "date": "2026-11-10",
    "verdict": "PROBLEM",
@@ -1943,18 +2057,16 @@
    "sources": [
     "https://www.ksl.com/article/51636757/super-micro-names-former-western-digital-executive-mark-long-as-new-cfo"
    ]
-  },
-  {
-   "date": "2026-10-17",
-   "verdict": "WATCH",
-   "headline": "CFO Weigand out at once; Mark Long named; stock -10% day",
-   "why": "Reason unconfirmed. Open integrity items (control weaknesses, co-founder indictment, investigation): METHOD 4. Reason or auditor language in the 8-K could make it a PROBLEM.",
-   "sources": [
-    "https://www.cfodive.com/news/super-micros-cfo-out-change-accounting-leadership-ai/833213/"
-   ]
   }
  ],
  "SMID": [
+  {
+   "date": "2026-11-11",
+   "verdict": "WATCH",
+   "headline": "-18% in a day; no news found",
+   "why": "No headlines or filings in the inputs; web search found nothing. Cause unconfirmed. Micro-cap; $26 vs MOS $21.8.",
+   "sources": []
+  },
   {
    "date": "2026-10-22",
    "verdict": "WATCH",
@@ -1971,6 +2083,13 @@
   }
  ],
  "STRL": [
+  {
+   "date": "2026-11-11",
+   "verdict": "WATCH",
+   "headline": "-14% in 5 days, targets cut 17%; business headlines strong",
+   "why": "Fear on AI-data-center capex names. Not cheap vs MOS $127.",
+   "sources": []
+  },
   {
    "date": "2026-11-10",
    "verdict": "WATCH",
@@ -2039,6 +2158,13 @@
   }
  ],
  "TPL": [
+  {
+   "date": "2026-11-11",
+   "verdict": "NOISE",
+   "headline": "-17% in 5 days; no news",
+   "why": "Price move without business news. Above sticker.",
+   "sources": []
+  },
   {
    "date": "2026-11-05",
    "verdict": "NOISE",
@@ -2109,6 +2235,15 @@
   }
  ],
  "TTD": [
+  {
+   "date": "2026-11-11",
+   "verdict": "WATCH",
+   "headline": "Q3 beat but margin strain; +17% in a day, $12.93 vs Ten Cap $25",
+   "why": "Dossier triggers (revenue down y/y, retention) not tripped by headlines. Headlines cite margin strain and competition (Wedbush). Check take rate and Q4 guide in the 10-Q. A bounce is not a reason.",
+   "sources": [
+    "https://finance.yahoo.com/markets/stocks/articles/trade-desk-ttd-stock-rallies-010849155.html"
+   ]
+  },
   {
    "date": "2026-11-10",
    "verdict": "WATCH",
