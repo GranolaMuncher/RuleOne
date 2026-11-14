@@ -5,21 +5,21 @@ verdict: WATCH
 confidence: 3
 entry: [90, 70, 50]
 trim: 125
-updated: 2026-11-07
-price_at_update: 110.79
+updated: 2026-11-14
+price_at_update: 105.65
 summary: "A high-ROIC brand with net cash and a new CEO, but US sales are shrinking, street EPS falls again next year and TTM EPS is flattered by a tariff refund; wait for $90 or proof that the product fix works."
 ---
 # LULU · lululemon athletica inc.
 
-> **Verdict: WATCH** (confidence 3/5) · price $110.79 on 2026-11-06 · tranches $90 / $70 / $50 · trim above $125
-> ROIC is 31–41% and the company has $1.39B net cash, but US comparable sales fell in Q2, the FY26 earnings guide was cut twice, and the street expects EPS to fall about 28% this year and a further 9% next year. The screen's TTM EPS of $12.15 overstates today's earnings: underlying is ~$8.75 after removing the tariff refund. At $107 the stock is ~12x that, fair at best, and 23% above tranche 1 ($90) after a further 3% rise this week (up 17% since 13 Oct). Nothing this week changes the call. Research, not advice.
+> **Verdict: WATCH** (confidence 3/5) · price $105.65 on 2026-11-13 · tranches $90 / $70 / $50 · trim above $125
+> ROIC is 31–41% and the company has $1.39B net cash, but US comparable sales fell in Q2, the FY26 earnings guide was cut twice, and the street expects EPS to fall about 28% this year and a further 9% next year. The screen's TTM EPS of $12.15 overstates today's earnings: underlying is ~$8.75 after removing the tariff refund. At $105.65 the stock is ~12x that, fair at best, and 17% above tranche 1 ($90) after a 5% fall this week. Nothing this week changes the call. Research, not advice.
 
 ## R · Radar
-- Screen: status BUY, tier B, Big Five 11/15, marker score 0.9, 51% below the 52-week high (price $110.79 on 2026-11-06). The screen has now withheld its Sticker (flag: rebase needed, Street EPS −28%) and shows only Payback $94.87 and Ten Cap $178 (1 method agrees); the Sticker and MOS are blank, matching my own rebase. 13D/A filings on 2026-08-03 and 2026-09-03 (founder Chip Wilson). 8-K 2026-10-22: officer/director change (Radar: a new board director, noise). Why selected: requested.
+- Screen: status BUY, tier B, Big Five 11/15, marker score 0.9, 53% below the 52-week high (price $105.65 on 2026-11-13). The screen has now withheld its Sticker (flag: rebase needed, Street EPS −28%) and shows only Payback $94.87 and Ten Cap $178 (1 method agrees); the Sticker and MOS are blank, matching my own rebase. 13D/A filings on 2026-08-03 and 2026-09-03 (founder Chip Wilson). 8-K 2026-10-22: Item 5.02 officer/director change plus Item 7.01 (Radar: a new board director, noise). I could not open the filing: the June cooperation agreement promised a third mutually agreed director by 1 October, so this is probably that appointment, but it is unconfirmed. Why selected: requested.
 - Radar since 9 Oct: leadership overhaul (WATCH), cuts to product lines, and the fabric team reorganised after product-quality complaints (WATCH, 15 Oct), then NOISE on 23 Oct. No dossier sell trigger has been hit; "further CEO turnover" is the one to watch.
-- Gurus: none in the 13F data (lag ~4 months). Elliott: a ~$1bn stake was reported earlier [3]; I found no current position or demands, so unconfirmed.
+- Gurus: none in the 13F data (lag ~4 months). Elliott: a ~$1bn stake and a push for a new CEO were reported in 2025 and early 2026 [3][9]; a search this week found no current stake size or demands, so its present position is unconfirmed.
 - Next report ~2026-12-03.
-- **Street:** 28 analysts, rating 3.25/5 (1 buy, 29 hold, 5 sell, 1 strong sell in the data), targets $44 / $103.66 / $255 (as of 2026-11-07, unchanged in a week). No new actions this week (earlier: Wolfe Underperform $75 on 22 Oct; Wells Fargo Equal-Weight, target $95→$90 on 19 Oct). The mean target is now 6% *below* the price. Street EPS growth is −28.4% this year and −8.9% next. Signal: contrarian. The street fears a longer reset than the screen assumes. My underlying EPS (~$8.75) already matches its path (~$9.5 this year, ~$8.65 next), so I do not see it as ahead of the street, only as agreeing with it on earnings and disagreeing on how long it lasts.
+- **Street:** 29 analysts, rating 3.24/5 (1 buy, 30 hold, 5 sell, 1 strong sell in the data), targets $44 / $104.40 / $255 (as of 2026-11-14). Cantor Fitzgerald initiated at Neutral, target $121 (10 Nov). Earlier: Wolfe Underperform $75 on 22 Oct; Wells Fargo Equal-Weight, target $95→$90 on 19 Oct). The mean target is now ~1% *below* the price. Street EPS growth is −28.7% this year and −8.8% next. Signal: contrarian. The street fears a longer reset than the screen assumes. My underlying EPS (~$8.75) already matches its path (~$9.5 this year, ~$8.65 next), so I do not see it as ahead of the street, only as agreeing with it on earnings and disagreeing on how long it lasts.
 
 ## U · Understand
 - **The business in one sentence:** lululemon designs and sells premium athletic apparel and footwear, mostly through its own stores and website.
@@ -47,7 +47,7 @@ summary: "A high-ROIC brand with net cash and a new CEO, but US sales are shrink
 ## R · Reduce basis (tranches only, no options)
 | Tranche | Price | Basis | Status |
 |---|---|---|---|
-| 1 | $90 | ≈ Payback on normalised FCF (~$86–89) and ~10x underlying EPS. The corrected Sticker is only ~$46 and the MOS ~$23, so this tranche rests on cash-flow Payback and a P/E, not on the Sticker; I accept that because the Sticker's 12x exit P/E is harsh for a net-cash 30% ROIC brand, but tranche 3 ($50) is the level where the Sticker agrees | Not yet (price $110.79) |
+| 1 | $90 | ≈ Payback on normalised FCF (~$86–89) and ~10x underlying EPS. The corrected Sticker is only ~$46 and the MOS ~$23, so this tranche rests on cash-flow Payback and a P/E, not on the Sticker; I accept that because the Sticker's 12x exit P/E is harsh for a net-cash 30% ROIC brand, but tranche 3 ($50) is the level where the Sticker agrees | Not yet (price $105.65) |
 | 2 | $70 | ≈ 8x underlying EPS of $8.75 | Not triggered |
 | 3 | $50 | ≈ corrected Sticker ($46) and ~4x underlying EPS ex $12 of net cash per share | Not triggered |
 
@@ -79,7 +79,7 @@ The screen's plan was $187 / $182 / $178 (all triggered) because it used TTM EPS
 | Payback | $187.21 | ~$86 on flat FCF of $1.1B (8 × 1.1 + $1.39B net cash ÷ 119M shares, the count management gives; the earlier 114M was too low); ~$102 on TTM FCF $1.35B |
 | Ten Cap | $178.01 | ~$104 on FCF $1.1B; ~$125 on TTM FCF $1.35B (119M shares); the screen uses owner earnings of $2.03B, which is above FCF |
 | Windage growth | 15% | 6%: revenue is falling; 5y sales growth 12%, OCF 3%; street EPS −28% and −9% |
-| P/E | 8.1 TTM vs 10-yr median 41.7 | ~11x underlying FY26 EPS |
+| P/E | 8.7 TTM vs 10-yr median 41.7 | ~11x underlying FY26 EPS |
 | Owner earnings / net debt / cash conversion | $2.03B / −$1.39B (net cash) / 1.02 | OE overstated vs FCF $1.35B TTM (fiscal-year FCF $0.92B) |
 
 Big Five (screen): ROIC 10y 30.7%, 5y 33.9%, 1y 31.4%; sales growth 10y 16.8%, 5y 12.2%; EPS 10y 19.6%, 5y 12.1%; BVPS 10y 15.5%, 5y 14.7%; OCF 10y 15.3%, 5y 2.9%. Data issues: fiscal-year labels 2018 and 2024 are missing and labels look shifted a year versus company years; treat the table as indicative.
@@ -108,8 +108,10 @@ No deep dive model exists for LULU.
 6. [Tikr: Lululemon stock hit a 7-year low (11 July 2026)](https://www.tikr.com/blog/lululemon-stock-hit-a-7-year-low-is-it-a-buy-or-a-trap) (Q1 margins, earlier guidance, rivals)
 7. InvestED notes: [105](/learn/105/) (Stock Evaluation, 2017), [210](/learn/210/) (Mistakes of Omission), [432](/learn/432/) (Perfect Competition)
 8. [SEC: Schedule 13D/A, September 2026 (Wilson group)](https://www.sec.gov/Archives/edgar/data/0001397187/000119312526382473/primary_doc.xml) and [tariff and CEO coverage, Retail Gazette](https://www.retailgazette.co.uk/blog/2026/03/lululemon-warns-of-softer-2026-outlook-as-demand-slows-and-board-tensions-rise/) (background only)
+9. [Elliott $1bn stake and CEO push (SGI Europe)](https://www.sgieurope.com/corporate/elliott-pushes-for-ceo-change-at-lululemon-with-1bn-stake/118704.article) (2025; current position not found)
 
 ## Changelog
+- 2026-11-14: refreshed. Verdict stays WATCH (3/5); tranches $90 / $70 / $50 and trim $125 unchanged. Price $105.65 (−5% in a week, 53% off the high), 17% above tranche 1. Street: 29 analysts, mean $104.40, EPS −29% / −9%; Cantor initiated Neutral at $121 (10 Nov). Searches found no new company news. Professor review: the 22 Oct 8-K (Items 5.02 and 7.01) is now in R, but I could not open it (probably the third director promised by 1 Oct; unconfirmed), and Elliott's current stake is still unconfirmed (only 2025-26 reports). Next check: Q3 results ~2026-12-03 (guide: revenue −10% to −11%, EPS $0.93–0.98).
 - 2026-11-07: refreshed. Verdict stays WATCH (3/5); tranches $90 / $70 / $50 and trim $125 unchanged. Price $110.79 (+3% in a week; screen shows BUY* with only 1 method agreeing). Street unchanged (28 analysts, mean $103.66, EPS −28% / −9%). A search found no company news after the October items (new CEO, C-suite, fabric reorganisation, new director); Q3 results ~3 Dec are the next test (guide: revenue −10% to −11%, EPS $0.93–0.98). Professor review: tranche 1's reliance on Payback and a P/E (not the $46 Sticker) is stated in the table; the fcf_margin line already shows ✘ on the latest year; Wilson's group now sourced to the 13D/A (9.57M shares, ~8.6%). Elliott's position is still unconfirmed.
 - 2026-10-31: refreshed. Verdict stays WATCH (3/5); tranches $90 / $70 / $50 unchanged. Price rose to $107.24 (+8% in a week); I did not search for company news this run and the Street data are unchanged, so tranche 1 is further away and the price is now above the Street mean ($103.66). The screen now blanks its Sticker for rebase, as I did. Professor review: share count corrected to 119M (Payback ~$86 flat FCF, Ten Cap ~$104–125); fcf_margin already shown as ✘ on the latest year (8.3%). Wilson's stake (4.3% vs ~8.6%) and Elliott's position are still unconfirmed. Next check: Q3 results ~2026-12-03.
 - 2026-10-24: rechecked, no change. Price ($99.01 on 2026-10-23) and Street (28 analysts, mean $103.66, EPS −28% / −9%) are the same as yesterday; Radar added only a new-director 8-K (noise). A search found no newer company news or guidance. Verdict stays WATCH; tranches $90 / $70 / $50 unchanged. Wilson stake and Elliott position are still unconfirmed.

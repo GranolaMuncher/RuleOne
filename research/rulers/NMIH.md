@@ -3,87 +3,86 @@ ticker: NMIH
 name: "NMI Holdings, Inc."
 verdict: WATCH
 confidence: 3
-entry: [31, 24, 19]
-trim: 49
-updated: 2026-11-07
-price_at_update: 39.03
-summary: "A profitable, buyback-heavy US private mortgage insurer (ROE ~14%, book value per share up 14%), but at $39 it is 26% above my $31 tranche 1, the Street grows earnings only 4-7%, and the regulatory worry behind the BofA downgrade is unconfirmed."
+entry: [24, 20, 17]
+trim: 40
+updated: 2026-11-14
+price_at_update: 38.65
+summary: "A profitable, buyback-heavy US mortgage insurer (ROE ~14%) whose 'regulatory overhang' is now identified (an October order to ease policy cancellations); at $38.65 it is far above my $24 tranche 1 with Street growth of only 3-5%."
 ---
 # NMIH · NMI Holdings, Inc.
 
-> **Verdict: WATCH** (confidence 3/5) · price $39.03 on 2026-11-06 · tranches $31 / $24 / $19 · trim above $49
-> NMI Holdings sells private mortgage insurance (PMI) on low-down-payment home loans. It earns ~14% on equity, trades at about 1.0x book and 7.7x trailing earnings, and has ~$1.6B of capital above the regulatory minimum. The screen's $49 Sticker uses 15% growth; the Street has +7.4% this year and +3.9% next, so the rule Sticker is ~$24 and a 10% case ~$31. Defaults are rising (1.05% to 1.23% of loans in a year) and ROE slipped from 15.9% to 13.8% in a quarter. The bigger unknown is regulation: Radar flagged a BofA cut on a "regulatory overhang" that I could not confirm. Strong numbers, no clear event, not yet cheap enough. Not investment advice.
+> **Verdict: WATCH** (confidence 3/5) · price $38.65 on 2026-11-13 · tranches $24 / $20 / $17 · trim above $40
+> NMI Holdings sells private mortgage insurance (PMI) on low-down-payment home loans. It earns ~14% on equity, trades at about 1.0x book and 7.6x trailing earnings, and has ~$1.6B of capital above the regulatory minimum. The screen's $49 Sticker uses 15% growth; the Street has +5.4% this year and +2.8% next, so the rule Sticker is about $20 (5%) and a 7% case about $24. The regulatory worry is now named: it is about easier cancellation of policies, which would cut persistency and premiums over time, not an immediate hit to the existing book. Defaults are rising (1.05% to 1.23% in a year). Strong numbers, a named but unresolved risk, price far above any tranche. Not investment advice.
 
 ## R · Radar
-On the list as BUY* (since 2026-10-03), tier A, rank 4.45. The screen says 2 of 3 methods agree (Payback $87, Ten Cap $65), but for an insurer these rest on operating cash flow, so I do not count them (METHOD 5-6; LESSONS 2026-10-10). Flags: financial (OCF tests less meaningful). Drawdown -16.5% from the 52-week high; price fell from $42.67 to $39.03 in the week of the Q3 report (2026-11-05). Radar on 10-31 and 11-03: WATCH, "BofA cuts to Neutral on regulatory overhang", rule unidentified. No 13F guru holders in the data. No InvestED notes on this company. First dossier.
-**Street:** 8 analysts, rating 2.0/5 (2 strong buy / 3 buy / 3 hold / 0 sell), targets $43 / $48 / $54 (2026-11-07); the mean slipped from $49.86 on 10-09 to $48.00. Barclays kept Equal-Weight and cut its target $43 to $42 on 11-06. EPS growth +7.4% this year, +3.9% next; 30-day revision -3.7%. Signal `agree`. The mean target ($48) is about my 15%-case Sticker ($49) and well above my tranches; the Street is lukewarm (3 holds), not fearful, and its low growth is my ceiling. I found no 2026 BofA note [3]; an older (2021) BofA mortgage-insurer cut was about valuation. What the cautious analysts see (regulation, credit as defaults rise) is what I still need to check.
+On the list as BUY* (since 2026-10-03), tier A, rank 4.47. The screen says 2 of 3 methods agree (Payback $87.30, Ten Cap $65.20). Both reproduce from cash-flow inputs (Payback is 8 years of FCF at 15% growth; Ten Cap is 10x owner earnings of $535M with no debt deducted), but for an insurer they rest on operating cash flow, so I do not count them (METHOD 5-6; LESSONS 2026-10-10). Flag: financial. Drawdown -17.3% from the 52-week high. Radar 11-10 and 11-11: WATCH, "-12% in a day after Q3 on higher claims"; earlier 10-31 and 11-03: BofA cut to Neutral on regulatory overhang. No 13F guru holders and no InvestED notes. The Professor's last review (minor) is addressed below.
+**Street:** 8 analysts, rating 2.0/5 (2 strong buy / 3 buy / 3 hold / 0 sell), targets $40 / $47.50 / $54 (2026-11-14); the mean slid from $49.86 on 10-09, and the 30-day revision is -3.3%. JP Morgan stayed Overweight and moved $45 to $46 on 11-10. EPS growth +5.4% this year, +2.8% next. Signal `agree`. The mean target is about my 15%-case Sticker and double my tranche 1; the Street is lukewarm (3 holds), not fearful. BofA moved NMIH to Neutral on 2026-10-30 with a $44 target (from $51). The Street's low growth is my ceiling.
 
 ## U · Understand
 - **The business in one sentence:** NMI Holdings, through National Mortgage Insurance Corporation, insures lenders against loss when a borrower with under 20% down defaults, and is paid premiums tied to the loan.
-- Q3 2026 (reported 2026-11-05) [1]: net premiums earned $155.5M; new insurance written (NIW) $13.6B; primary insurance in force (IIF) $229.7B (+5% a year), risk in force $61.6B; 697,361 policies; annual persistency 80.8% (83.9% a year ago); coverage 26.8%. Reinsurance cedes risk to partners (quota-share ceded risk $12.9B, plus excess-of-loss and insurance-linked notes). Customers are mortgage lenders (the borrower pays); the hooks are lender relationships, Fannie Mae and Freddie Mac (GSE) approval and risk-based pricing. Rivals: MGIC, Radian, Essent, Enact, and FHA/VA government loans (my list). It is a single-segment insurer; revenue split between premiums and investment income: not found.
-- Weather: house prices, unemployment and mortgage rates (credit and persistency); GSE policy (the company's own risk list names reduced use of mortgage insurance, FHFA affordability priorities, PMIERs eligibility and Qualified Mortgage rules [1]); competition from FHA. I found no dated 2026 policy news [4].
-- **Circle of competence: 3/5.** Simple product; I do not yet understand PMIERs capital, loss curves by vintage, or the exact change the analysts fear.
+- Q3 2026 (reported 2026-11-05) [1]: net income $93.5M ($1.23 a share; Q2 $105.8M, Q3 2025 $96.0M); primary insurance in force (IIF) a record $229.7B (+5% a year); new insurance written $13.6B (+4% a year, -15% from Q2); annual persistency 80.8% (83.9% a year ago; management said it stabilised in October); loss ratio 18.7% (Q2 8.3%, a year ago 12.3%); expense ratio 19.8%; claims expense $29.1M vs $18.6M a year ago, which management called seasonal and the seasoning of a growing book [5]. Customers are mortgage lenders (the borrower pays); the hooks are lender relationships, Fannie Mae/Freddie Mac (GSE) approval and risk-based pricing. Reinsurance cedes part of the risk. Rivals: MGIC, Radian, Essent, Enact, and FHA/VA loans. Single segment.
+- Weather: house prices, unemployment and mortgage rates (credit and persistency); GSE and FHFA policy. **Cancellation policy:** reported on the Q3 calls, FHFA's director ordered Fannie Mae on 15 September to let servicers contact borrowers about cancelling MI (Freddie already allowed it), and a White House order of 22 October asks FHFA to explore an automated-valuation pilot that could ease cancellation at 20% equity [4][6]. Enact's CEO said the GSEs have not yet given guidance on scope [4]. Management said borrower-initiated cancellations rose as home equity grew [5].
+- **Circle of competence: 3/5.** Simple product; I still do not understand PMIERs capital, loss curves by vintage, or how much of the book can cancel early.
 
 ## L · Love (moat and management)
-- **Moat:** a regulated licence and GSE approval, not a brand. *Statement:* NMI is one of a handful of insurers approved to cover GSE loans, priced on risk. *Replication test:* a new rival needs GSE approval and billions of capital, which is slow, but four incumbents already have both. *Disappears test:* lenders would switch to MGIC, Essent, Radian or Enact and borrowers would barely notice. *Pricing power:* weak (my reading: pricing is competitive). A licence-and-scale business, thin as a moat. ROIC (screen): 10.3% (2016), 3.4% (2017), 12.7% (2018), 16.0% (2019), 9.7% (2020), 11.8% (2021), 14.6% (2022), 16.7% (2023), 16.2% (2024), 15.0% (2025): high and not falling since 2022. For an insurer I use ROE (13.8% in Q3, 15.9% in Q2) and BVPS growth (13.7% a year over 5 years).
-- **Management:** CEO Adam Pollitzer. Shares 79.0M (2025) after a peak of 86.9M (2021); Q3 buyback was 626,383 shares for $27.1M (about $43 each, above today's price) and 14.3M shares for $435M since the programme began [1]. Buying back near 1.0x book with a 14% ROE is sensible. Debt $418.5M against equity $2.7B (about 1 year of FCF; passes my 2-3 year test). Cash conversion 108%. The Q3 loss ratio jumped to 18.7% from 8.3% in Q2, with new defaults up (2,943 vs 2,529 a year ago); the release is factual and gives no guidance. Incentives from the proxy, insider trading and reserve methodology: **not found / not read**.
+- **Moat:** a regulated licence and GSE approval, not a brand. *Statement:* NMI is one of a handful of insurers approved to cover GSE loans, priced on risk. *Replication test:* a new rival needs GSE approval and billions of capital, which is slow, but four incumbents already have both. *Disappears test:* lenders would switch to MGIC, Essent, Radian or Enact and borrowers would barely notice. *Pricing power:* weak (competitive pricing). Thin as a moat. ROIC (screen): 10.3% (2016), 12.7% (2018), 9.7% (2020), 14.6% (2022), 16.7% (2023), 16.2% (2024), 15.0% (2025): high and not falling since 2022. For an insurer I use ROE (13.8% in Q3) and book-value growth (13.7% a year over 5 years).
+- **Management:** CEO Adam Pollitzer. Shares 79.0M (2025) after a peak of 86.9M (2021); Q3 buyback $27.1M (626,383 shares at about $43), $140M of capacity remains, and management said repurchases continue at about the recent pace [5]. Buying near 1.0x book with a 14% ROE is sensible. Debt $418.5M vs equity $2.7B (about 1 year of FCF). Cash conversion 108%. The release is factual and gives no guidance. Incentives, insider trading and reserve methodology: **not found / not read**.
 - **Values:** nothing to flag from the facts I have. The owner decides.
-- **Would I buy the whole company at this price?** At $3.0B for ~$390M of earnings (7.7x) and ~1.0x book, with ~14% ROE and ~$1.6B of excess capital: yes in principle. Not before I can name the regulatory worry, and not at a price that needs more growth than the Street's 4-7%.
+- **Would I buy the whole company at this price?** At $3.0B for about $390M of earnings (7.6x) and about 1.0x book, with ~14% ROE and ~$1.6B of excess capital: yes in principle, but not at a price that needs growth the Street does not forecast, and earnings look near a peak.
 
 ## E · Event
-- **What happened:** Q3 results on 2026-11-05: net income $93.5M (Q2 $105.8M; Q3 2025 $96.0M), diluted EPS $1.23 (nine months $3.89 vs $3.72), ROE 13.8%, loss ratio 18.7%, combined ratio 38.5% (27.7% in Q2), default rate 1.23% (1.16% in Q2, 1.05% a year ago), risk in force on defaulted loans $761M, reserve per default $27.3K [1]. PMIERs available assets $3.77B vs required $2.18B (excess ~$1.6B). Separately Radar logged (10-31 and 11-03) a BofA downgrade to Neutral on "regulatory overhang"; I could not find that note or the rule it concerns. Barclays trimmed its target on 11-06.
+- **What happened:** On 2026-10-30 BofA cut NMIH and Essent to Neutral and Enact to Underperform, citing the cancellation policy pilot. BofA's analyst said the pilot applies to new loans only and "the risk is expansion, not immediate cancellation of the existing book"; he also said policy risk limits re-rating [4a]. Q3 results followed on 11-05: EPS $1.23, loss ratio 18.7%, default rate 1.23% (1.16% in Q2, 1.05% a year ago), PMIERs available assets $3.77B vs required $2.18B (excess about $1.6B) [1]. One report has the stock down about 12.7% on 11-06 to about $38.64, from $44.27 [7]; a second summary shows it flat after the call, so the size of the move is not confirmed.
 - Six checks (METHOD 7):
-  1. Known — ✘ the regulatory worry is not identified; credit is the only concrete item (defaults up).
-  2. Easy to find — ✘ no six-inch bar; a mild drift lower.
-  3. Needs at least a year — ? n/a.
+  1. Known — ✔ now partly: cancellation policy and rising defaults are named; the GSE scope is not.
+  2. Easy to find — ✘ no six-inch bar; policy risk is open-ended.
+  3. Needs at least a year — ✔ persistency and policy effects take years to show.
   4. Resolves within ~3 years — ? a rule change could be permanent.
-  5. No new debt needed — ✔ ~$1.6B of PMIERs excess; buybacks funded from earnings.
-  6. You would own it for life — ? the moat is thin, so I cannot yet give three reasons.
-- **Event or problem?** **No event established.** The stock is 16% off its high with low but rising defaults and a policy risk I cannot name. This is "cheap without an event": check for a value trap. Mortgage-insurer earnings are cyclical and TTM EPS ($5.09) is near the top of its history, so it may be peak earnings. If the regulatory change is a real moat breach, the story has changed and this becomes AVOID.
+  5. No new debt needed — ✔ about $1.6B of PMIERs excess; buybacks funded from earnings.
+  6. You would own it for life — ? the moat is thin and the policy risk is structural.
+- **Event or problem?** **Neither yet.** The named risk is a slow erosion of premium life (lower persistency), not a sudden loss; the credit drift (defaults up, loss ratio 18.7%) is normalisation after unusually low claims. TTM EPS ($5.09) is near the top of its history, so this may be peak earnings. If the pilot becomes broad, the story changes and this becomes AVOID.
 
 ## R · Reduce basis (tranches only, no options)
 | Tranche | Price | Basis | Status |
 |---|---|---|---|
-| 1 | $31 | Sticker at 10% growth = $31.5 (optimistic; rule rate is 7% = $24); ~0.8x book ex-unrealized ($38.13) = $30.5. Two views at ~$31, the Sticker labelled optimistic | Not triggered (price $39.03, 26% above) |
-| 2 | $24 | Rule Sticker at 7%: $5.09 × 1.967 × P/E 9.65 ÷ 4.046 = $23.9; ~0.63x book | Not triggered |
-| 3 | $19 | ~0.5x book and the 5% Sticker ($19.8) | Not triggered |
-
-Arithmetic for the 10% case: $5.09 × 2.594 = $13.20; × 9.65 = $127; ÷ 4.046 = $31.5. The screen's ladder ($49 / $25 / $21) is the 15% case. The screen's Ten Cap ($65) rests on cash-flow owner earnings; on net income (10 × ~$387M less $346M net debt, ÷ 76.7M shares) it is ~$46, above my tranches too. I do not lift tranche 1 because the Street mean is $48. Equal dollar tranches, set in advance; keep dry powder for a further ~50% fall (mortgage insurers fell sharply in 2020). **Stop buying above $31. Trim above $49** (the screen's 15% Sticker; I hold nothing).
+| 1 | $24 | Sticker at 7%: $5.09 × 1.967 × P/E 9.65 ÷ 4.046 = $23.9; about 0.63x book | Not triggered (price $38.65, 61% above) |
+| 2 | $20 | Rule Sticker at 5% (lower of the Street's +5.4% and +2.8%): $5.09 × 1.629 × 9.65 ÷ 4.046 = $19.8 | Not triggered |
+| 3 | $17 | Same 5% case on a normalised EPS of about $4.60 (a 20% through-cycle loss ratio instead of the trailing ~13%): $17.9; about 0.45x book | Not triggered |
+Changes from last week (Professor's point): tranche 1 was $31, the optimistic 10% Sticker combined with a book multiple, above the rule Sticker. It is now the 7% case, $24. I do not lift tranches because the Street mean is $47.50 or the price is near $39. Equal dollar tranches, set in advance; keep dry powder for a further ~50% fall (mortgage insurers fell sharply in 2020). **Stop buying above $24. Trim above $40** (about 1.05x book ex-unrealised losses and 8x TTM EPS, at or above every Sticker I calculate; the screen's $49 is the 15% case).
 
 ## S · Story
-- **Thesis:** NMI compounds book value at ~14% a year, earns ~14% on equity and buys back stock near book; if credit stays benign and the GSEs keep using private MI, about $31 or less is a fair entry for a ~0.8x book insurer with a large capital cushion.
+- **Thesis:** NMI compounds book value at about 14% a year, earns about 14% on equity and buys back stock near book; if credit stays benign and the GSEs keep using private MI at current terms, about $24 or less is a fair entry for a ~0.65x book insurer with a large capital cushion. At $38.65 you pay for the good case.
 - **Three things that must stay true:**
-  1. Default rate stays under ~2% and the loss ratio averages below ~25% through the cycle.
-  2. The GSEs and FHFA keep private MI in the model (no cut to its use or pricing).
-  3. PMIERs excess stays above ~$1B and ROE stays above ~12%.
-- **Inversion:** the bear case is that GSE reform or an FHFA rule shrinks the private MI market or its pricing, that falling persistency (80.8%) and rising defaults precede a credit cycle, and that today's earnings are a peak. *Rebuttal/concession:* partly conceded; capital is strong ($3.77B available vs $2.18B required) and reserves per default are modest, but I do not know the vintage quality and cannot rebut the regulatory point until I identify it.
-- **Sell triggers:** default rate above 2.5% for two quarters; ROE below 10% for two years; PMIERs excess below $0.5B; an FHFA/GSE rule that cuts MI use or pricing; a new CEO plus a guidance or capital-return cut.
+  1. Default rate stays under about 2% and the loss ratio averages below about 25% through the cycle.
+  2. The GSEs and FHFA keep private MI in the model without a policy that shortens policy life sharply.
+  3. PMIERs excess stays above about $1B and ROE stays above about 12%.
+- **Inversion:** the bear case is that the cancellation pilot expands to the existing book, cutting premium life as home prices rise; that falling persistency (80.8%) and rising defaults precede a credit cycle; and that today's earnings are a peak. *Rebuttal/concession:* partly conceded. Capital is strong ($3.77B available vs $2.18B required) and the pilot is for new loans only on BofA's reading, but scope is unconfirmed by the GSEs and I cannot size the effect.
+- **Sell triggers:** default rate above 2.5% for two quarters; ROE below 10% for two years; PMIERs excess below $0.5B; persistency below 75% (policy shortening); an FHFA/GSE rule that cuts MI use or pricing; a new CEO plus a guidance or capital-return cut.
 
 ## Markers
 - ✔ roic_consistent: 8 of 10 years at or above 10% (screen 0.8). Confirmed.
 - ✔ roic_not_falling: latest 3-year average 1.26x the 10-year average. Confirmed.
-- ? growth_coherent: not computed by the screen (2015 was a loss). BVPS +13.7% and revenue +10.3% over 5 years move together in my reading.
+- ? growth_coherent: not computed (2015 was a loss). BVPS +13.7% and revenue +10.3% over 5 years move together in my reading.
 - ? margin_stable: no gross margin for an insurer. The expense ratio is steady (19.8% vs 19.3% a year ago), but the loss ratio swings (8% to 19% in a quarter).
 - ✔ fcf_margin: 57%; set aside for an insurer (float).
 - ✔ cash_real: 1.08; low meaning for an insurer.
 - ✔ low_debt: 1.0 year of FCF; debt $418.5M matches the release [1].
-- ✔ no_dilution: flat over 5 years (-0.1%/yr), but the count rose from 58.7M (2015) to 86.9M (2021) before buybacks reversed part of it.
-- ✔ predictable: revenue grew in 10 of 10 years (screen). Confirmed.
-- ✘ recession_tested: 2020 ROIC 9.7%, just under 10%, with profit of $171.6M. A technical fail; I read it as near-pass, not a weakness.
-Marker score 0.875. For an insurer I lean on ROE 13.8%, BVPS growth and credit quality.
+- ✔ no_dilution: flat over 5 years (-0.1% a year), after the count rose from 58.7M (2015) to 86.9M (2021).
+- ✔ predictable: revenue grew in 10 of 10 years. Confirmed.
+- ✘ recession_tested: 2020 ROIC 9.7%, just under 10%, with profit of $171.6M. A technical fail; I read it as a near-pass.
+Marker score 0.875. For an insurer I lean on ROE 13.8%, book-value growth and credit quality.
 
 ## Numbers
 | | Screen | My figure |
 |---|---|---|
-| Sticker | $49.10 (15% windage, EPS $5.09, P/E 9.65) | **$24** (7% rule); $31.5 (10%, optimistic); $19.8 (5%) |
-| MOS | $24.55 | $12 (7% case) |
-| Payback | $87.30 | n/a (insurer OCF is float); not counted |
-| Ten Cap | $65.20 (owner earnings $535M, net debt $346M) | ~$46 on net income; the $65 rests on cash-flow owner earnings |
-| Windage growth | 15% | 7%: lower of Street +7.4% / +3.9% and 5-year EPS 18.2%; BVPS 13.7% not used (LESSONS 2026-10-31) |
-| P/E | TTM 7.7 | 10-year median 9.65; TTM EPS $5.09 checks (9M 2026 $3.89 + Q4 2025 $1.20) |
+| Sticker | $49.10 (15%, EPS $5.09, P/E 9.65) | **$19.8 at 5%** (rule); $23.9 at 7%; $31.5 at 10% (optimistic, not used) |
+| MOS | $24.55 | about $10-12 (5-7% cases) |
+| Payback | $87.30 | not counted: insurer OCF is float |
+| Ten Cap | $65.20 (10x owner earnings $535M) | about $46 on net income (10 × ~$387M less $346M net debt ÷ 76.7M shares); not counted as cash-flow based |
+| Windage growth | 15% | 5-7%: Street +5.4% / +2.8%; 5-year EPS 18.2% is a rebuilding-from-small-base figure; BVPS 13.7% not used (LESSONS 2026-10-31) |
+| P/E | TTM 7.6 | 10-year median 9.65; TTM EPS $5.09 checks (9M 2026 $3.89 + Q4 2025 $1.20); normalised about $4.60 is my estimate, not from the filing |
 | Owner earnings | $535M | not meaningful for an insurer |
-| Net debt | $346M | holding-company debt is $418.5M; not a strength measure |
-| Book value per share | $36.13 (ex-unrealized $38.13) | P/B 1.08x (1.02x ex-unrealized); ROE 13.8% |
+| Net debt | $346M | holding-company debt $418.5M; not a strength measure |
+| Book value per share | $36.13 (ex-unrealised $38.13) | P/B about 1.07x; ROE 13.8% |
 
 | FY | Revenue $M | EPS | OCF $M | FCF $M | ROIC |
 |---|---|---|---|---|---|
@@ -99,10 +98,13 @@ No deep-dive model.
 
 ## Sources
 1. [NMI Holdings Q3 2026 earnings release (8-K Exhibit 99.1, 2026-11-05)](https://www.sec.gov/Archives/edgar/data/0001547903/000154790326000042/q32026exhibit991.htm)
-2. [NMI Holdings 8-K, 2026-11-05](https://www.sec.gov/Archives/edgar/data/0001547903/000154790326000042/nmih-20261105.htm) (search result; not fetched)
-3. [Yahoo Finance: BofA cuts mortgage insurer ratings (cited by Radar, 2026-10-31)](https://finance.yahoo.com/real-estate/articles/bofa-cuts-mortgage-insurer-ratings-151411172.html) (not opened; my search found only a 2021 BofA action)
-4. [HousingWire: FHFA updates capital requirements for private mortgage insurers](https://www.housingwire.com/articles/fhfa-updates-capital-requirements-for-private-mortgage-insurers/) (search result, undated; no dated 2026 policy news found)
-5. [SEC EDGAR filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1547903&type=10-K). The 10-K and proxy were **not read**.
+2. [NMI Holdings Q3 2026 earnings call transcript (Webull)](https://www.webull.com/news/15873652889707520) (search result; not opened)
+3. [SEC EDGAR filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1547903&type=10-K). The 10-K, 10-Q and proxy were **not read**.
+4. [Mortgage insurers welcome policy cancellation pilot in earnings calls (National Mortgage News)](https://www.nationalmortgagenews.com/news/mortgage-insurers-welcome-policy-cancellation-pilot-in-earnings-calls); 4a. [BofA cuts mortgage insurer ratings (Yahoo Finance, 2026-10-30)](https://finance.yahoo.com/real-estate/articles/bofa-cuts-mortgage-insurer-ratings-151411172.html)
+5. [NMIH Q3 2026 deep dive (StockStory)](https://stockstory.org/us/stocks/nasdaq/nmih/news/earnings-call/nmih-q3-2026-deep-dive-revenue-growth-continues-amid-housing-headwinds-and-rising-claims)
+6. Dates of the 15 September FHFA order and 22 October White House order come from the two articles above (year inferred from context; the orders themselves not read).
+7. [Why is NMIH down 12.7% today (Tickeron)](https://tickeron.com/blogs/why-is-nmi-holdings-nmih-stock-down-12-72-today-30736/)
 
 ## Changelog
-- 2026-11-07: created. Screen BUY* not accepted at face value: windage cut from 15% to 7% (10% shown as optimistic), tranches $31 / $24 / $19 instead of the screen's $49 / $25 / $21; OCF methods set aside for an insurer. Verdict WATCH: no event established; the "regulatory overhang" is unconfirmed; credit is slipping slightly (defaults 1.23%, loss ratio 18.7%). Next checks: identify the BofA/GSE issue, read the 10-K (reserves, vintages, PMIERs) and the proxy.
+- 2026-11-14: weekly update. Price $38.65 (was $39.03). The "regulatory overhang" is now identified: BofA's 10-30 downgrade rests on the cancellation-pilot order (new loans only; the risk is expansion). Street growth fell to +5.4% / +2.8%, so the Sticker rule case is 5% ($19.8). Tranches lowered to $24 / $20 / $17 (was $31 / $24 / $19), fixing the Professor's point that tranche 1 used the optimistic 10% case; trim lowered to $40 (was $49). Screen Payback and Ten Cap shown to reproduce. Verdict stays WATCH. Still unread: 10-K/10-Q (vintages, reserves, PMIERs), proxy.
+- 2026-11-07: created. Screen BUY* not accepted at face value: windage cut from 15% to 7% (10% shown as optimistic), tranches $31 / $24 / $19 instead of the screen's $49 / $25 / $21; OCF methods set aside for an insurer. Verdict WATCH: no event established; "regulatory overhang" unconfirmed; credit slipping slightly.

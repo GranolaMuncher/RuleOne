@@ -3,86 +3,87 @@ ticker: CARG
 name: "CarGurus, Inc."
 verdict: WATCH
 confidence: 3
-entry: [34, 27, 23]
+entry: [34, 29.55, 25]
 trim: 55
-updated: 2026-10-31
-price_at_update: 32.18
-summary: "A cash-rich, debt-free car-shopping marketplace that has just exited its money-losing wholesale arm; price is already under a 12%-growth Sticker, but earnings are due ~Nov 5 and the stock-pay load and thin moat are unresolved, so wait for the print."
+updated: 2026-11-14
+price_at_update: 34.81
+summary: "A debt-free car-shopping marketplace that beat Q3 and guides 2026 revenue +11.5-12%, but users are falling 5% and Q4 growth slows to 7-9%; price is 2% above tranche 1, so wait for proof that traffic and dealer counts hold."
 ---
 # CARG · CarGurus, Inc.
 
-> **Verdict: WATCH** (confidence 3/5) · price $32.18 on 2026-10-30 · tranches $34 / $27 / $23 · trim above $55
-> CarGurus sells subscriptions and advertising to car dealers on its marketplace. It has no debt, $122M of net cash, free cash flow of $315M, and shrinks its share count. The screen's $54.60 Sticker uses 15% growth at a 30x P/E; revenue is guided up 10-13% and the Street has EPS +18% and +15%, so a 12% case gives ~$33. Tranche 1 ($34) is already triggered, but the next earnings report (about 5 November, unconfirmed), the real size of stock pay, and a moat that is a brand and traffic rather than lock-in, argue for waiting for the print. Not investment advice.
+> **Verdict: WATCH** (confidence 3/5) · price $34.81 on 2026-11-13 · tranches $34 / $29.55 / $25 · trim above $55
+> CarGurus sells subscriptions and advertising to car dealers on its marketplace. It has no debt, $165M of cash, TTM free cash flow of $325M, and keeps buying back stock ($225M so far in 2026, plus a new $250M authorisation). The Q3 report (5 November) beat: revenue $258.4M (+12%), GAAP EPS $0.59, paying dealers +3% and revenue per dealer +7%. Against that, monthly unique users fell 5% and Q4 revenue is guided to only +7-9%. The 12% case Sticker is about $36 (it was $33.5; EPS rose from $1.82 to $1.97); tranche 1 stays at $34 as a small haircut for the traffic decline. The price is 2% above it. Not investment advice.
 
 ## R · Radar
-On the list as BUY*, tier B, rank 4.297, 2 of 3 methods agree (Payback $53.46, Ten Cap $39.65; price is above the $27.30 MOS). Flags: **SBC is 16% of operating cash flow** (the screen adds it back, so Payback and Ten Cap are flattered). Drawdown -21.9% from the 52-week high. Events: 8-K 2026-09-03 (Item 5.02 director/officer change, Item 7.01 Reg FD; contents not confirmed); stock fell about 5% on 2026-09-22 and 7% on 2026-10-01 with no cause found in the sources I could reach [4]. No Radar items, no 13F guru holders and no InvestED notes. No deep-dive model.
-**Street:** 11 analysts, rating 1.8/5 (3 strong buy / 6 buy / 4 hold / 0 sell), targets $35 / $41.27 / $46 (2026-10-29), unchanged since 2026-10-09. EPS growth +18.0% this year, +15.4% next. Signal `agree`. The price is 22% below the mean target, but I give no value to targets. The Street's growth (15-18%) is the ceiling for my growth, which is why I use 12% (the revenue guide), not 15%.
+On the list as BUY*, tier B, rank 4.23, 2 of 3 methods agree (Payback $55.76, Ten Cap $41.36; price is above the $29.55 MOS). Both screen figures reproduce: Payback is 15.8x FCF (eight years of cash flow at 15% growth, no cash added) and Ten Cap is 10x owner earnings with no cash added. Flag: **SBC is 16% of operating cash flow**, which both add back. Drawdown -15.6% from the 52-week high. Radar 11-06 and 11-07: NOISE, "Q3 beat, +7%". Event: 8-K 2026-11-05 earnings; next report about 2027-02-04. No 13F guru holders and no InvestED notes. No deep-dive model.
+**Street:** 11 analysts, rating 1.85/5 (3 strong buy / 6 buy / 4 hold / 0 sell), targets $36 / $41.55 / $46 (2026-11-14). After the print: Citi neutral, target $39 to $41; Barclays overweight, $38 to $41; JP Morgan neutral, $42 to $37. EPS growth +21.2% this year, +13.0% next. Signal `agree`. The mean target is 19% above the price and 14% above my 12% Sticker; I give targets no value. The Street's +13% next-year growth is a ceiling, and my 12% sits just under it. What the holds see that I also see: falling users and a slowing Q4 guide.
 
 ## U · Understand
-- **The business in one sentence:** CarGurus runs an online car-shopping marketplace in the US where dealers pay subscription fees (and automakers pay for advertising) to reach buyers.
-- Revenue: 2025 $907.0M from continuing operations (+14%), Q4 $241.1M (+15%); Q2 2026 $251.0M (+7.2%), Q3 guide $253.5-258.5M; 2026 guide +10-13% [1][2][3]. Sources are dealer subscriptions, brand advertising and financing partnerships. Segment split is now a single segment after the CarOffer wind-down; the exact split was not found. The hook is consumer traffic (price-rating tools such as "Instant Market Value" are the product, my recollection). Rivals named in the 10-K: Autotrader, CARFAX, Cars.com, TrueCar, Edmunds, KBB, Carvana, plus Craigslist, Amazon and social marketplaces [2].
-- Weather: used-car prices and dealer profitability, interest rates, and dealer budgets. Management said Q3 would see a "more measured pace" of dealer decisions [3]. Also the risk that big platforms and AI search bypass listing sites. Ownership: 81.0M Class A and 14.2M Class B shares, so the founder (executive chair Langley Steinert) keeps control through the B shares (voting split not confirmed).
-- **Circle of competence: 3/5.** Easy to explain, and I can use the product. I'd still need dealer counts, revenue per dealer and churn, which I did not find.
+- **The business in one sentence:** CarGurus runs an online car-shopping marketplace where dealers pay subscription fees (and automakers pay for advertising) to reach buyers.
+- Q3 2026 (quarter to 30 Sep) [1]: revenue $258.4M (+12%): US $232.5M (+~10%), international $25.9M (+~22%). 34,701 paying dealers (+3%: 26,402 US, 8,299 international). Quarterly revenue per subscribing dealer (QARSD) $6,955 (+7%; US $8,308, international $2,715). Net income from continuing operations $52.8M (+2%); adjusted EBITDA $89.7M (35% margin, down 90 bp). One segment after the CarOffer wholesale wind-down (finished 31 Dec 2025). The release claims the No. 1 most-visited US automotive shopping site (Similarweb). Rivals named in the 10-K: Autotrader, CARFAX, Cars.com, TrueCar, Edmunds, KBB, Carvana, plus Craigslist, Amazon and social marketplaces [2].
+- **Traffic:** one AI-generated summary says monthly unique users fell 5% a year to 46M in both the US and abroad [3]; the release itself gives no traffic figure, so treat this as unconfirmed until I see the filing or call.
+- Weather: used-car prices, dealer profitability and rates; dealer spending was already described as "measured" in August. Risk that AI search and automaker-direct sales bypass listing sites. Ownership: dual-class (founder-chair Langley Steinert holds Class B); voting split not confirmed.
+- **Circle of competence: 3/5.** Easy to explain. I still need churn, the traffic series and the contract terms from the 10-Q.
 
 ## L · Love (moat and management)
-- **Moat:** a modest network effect: consumer traffic draws dealers, and dealer inventory draws consumers. *Statement:* CarGurus is a top-two or three independent shopping site that dealers must list on. *Replication test:* a rival with the same market cap could not easily rebuild the traffic, but Autotrader and Cars.com already hold the same audience. *Disappears test:* dealers would feel it, but they list on several sites (multi-homing), so switching costs are low. *Pricing power:* revenue per dealer has risen, but I have not seen the figure, so unconfirmed. "A brand isn't automatically a moat" (METHOD 3). ROIC (screen) was 10-22% for most of the last decade and 50.8% in 2025, but that last figure is inflated: book value per share fell from $5.40 to $3.73 as shares were bought back, so the base is shrinking. I treat the high ROIC as partly arithmetic.
-- **Management:** shares fell from 128.2M (2022) to 100.4M (2025) and 95.2M in February 2026, without dilution (`no_dilution` -2.5% a year). The Board closed CarOffer, the wholesale business that had $1.66B of revenue in 2022 and was losing money, on 6 August 2025 and treated it as discontinued from 31 December 2025, an honest admission that a past deal failed [2]. Debt: none; cash conversion 179% on the screen. **SBC:** the 10-K cash-flow figure was beyond what I could read; the flag says 16% of OCF. If OCF is about $330M, SBC is about $50M a year, and that cost belongs in owner earnings. Proxy pay, insider trading (a director sold 10,000 shares; small) and call candour: not read.
+- **Moat:** a modest network effect (traffic draws dealers, dealer stock draws buyers). *Statement:* a top-three shopping site dealers feel they must list on. *Replication test:* hard to rebuild the traffic from scratch, but Autotrader and Cars.com already hold the audience. *Disappears test:* dealers would feel it, but they list on several sites, so switching costs are low. *Pricing power:* **evidence this quarter**: revenue per dealer +7% with dealers +3%, so price and product tiers drive growth. If users are falling 5% while dealers pay 7% more, that is a warning on value per dollar, not proof of power. "A brand isn't automatically a moat" (METHOD 3). ROIC 10-22% for most of the decade and 50.8% in 2025, inflated because buybacks shrank book value per share from $5.40 to $3.73.
+- **Management:** shares fell from 128.2M (2022) to 100.4M (2025) and about 92M now (market cap ÷ price); buybacks $225.1M in nine months at a time when cash fell from $190.5M to $164.9M. That is consistent with spending free cash flow on the stock; at 17x TTM earnings it is acceptable, not cheap. The CarOffer wind-down was an honest admission of a failed deal [2]. **SBC:** $13.0M in Q3, so about $52M a year, about 16% of OCF as the flag says; I deduct it. Impairments: $20.2M in nine months, none in Q3. Proxy pay, insider trading and call candour: not read.
 - **Values:** nothing flagged. Dual-class control is a governance point the owner may weigh.
-- **Would I buy the whole company at this price?** At $3.0B, about $2.9B net of cash, for roughly $260-310M of cash after stock pay, about 10-11x, yes, if the traffic holds up; I'd rather pay 8x.
+- **Would I buy the whole company at this price?** At $3.2B market cap, about $3.0B net of cash, for about $330M of owner earnings after stock pay: about 9x. Yes if traffic holds; not at a price that needs 15% growth.
 
 ## E · Event
-- **What happened:** The wind-down of CarOffer (announced 2025-08-06, finished 2025-12-31) removed a loss-maker and left a single-segment marketplace [2]. Q2 2026 (2026-08-06): revenue $251M, GAAP EPS $0.54, adjusted $0.66 (beat of $0.05), Q3 guided to $0.63-0.69 adjusted [3]. Since then the stock has slid (about -22% off its high) with no news I could find; a director/officer change 8-K on 2026-09-03 is unexplained.
+- **What happened:** Q3 results 2026-11-05: revenue $258.4M, non-GAAP EPS $0.70 vs $0.66 expected, GAAP EPS $0.59. 2026 guide raised: revenue $1,011.5-1,016.5M (+11.5-12.1%), adjusted EBITDA $347.5-355.5M, non-GAAP EPS $2.66-2.72. Q4 revenue guide $258.5-263.5M (+7-9%, below consensus by about 1%); Q4 non-GAAP EPS $0.73-0.79. Reports of the stock reaction conflict (-6.7% in one, +3.8% in another) [3][4]. The October slide (-5% on 9-22, -7% on 10-01) had no cause I could find; the Q4 slowdown and traffic are the likely worry.
 - Six checks (METHOD 7):
-  1. Known — ✔ for the CarOffer exit; ✘ for the recent slide, whose cause I did not find.
-  2. Easy to find — ✘ the slide is not a six-inch bar.
-  3. Needs at least a year — ✔ the dealer-sentiment cycle takes longer than a quarter.
+  1. Known — ✔ the CarOffer exit; ✘ the market's worry is guessed (traffic, AI, dealer budgets), not stated by the company.
+  2. Easy to find — ✘ a 5% user decline is not a six-inch bar.
+  3. Needs at least a year — ✔ dealer sentiment and traffic cycles take longer.
   4. Resolves within ~3 years — ? plausible.
-  5. No new debt needed — ✔ no debt, $122M net cash.
+  5. No new debt needed — ✔ no debt, $165M cash, buybacks from cash flow.
   6. You would own it for life — ? the moat is thin.
-- **Event or problem?** **Weak event.** The wholesale exit is resolved good news; the share-price weakness has no event I can name. It could be fear over dealer budgets and AI, or simply a re-rating after a rise; I can't tell, so I flag a possible value trap. Check the 5 November report.
+- **Event or problem?** **Weak event, possible changed story.** The wholesale exit is resolved good news. The fall in users and the guide to slower growth could be the first sign the traffic moat is eroding; the data does not yet say. Value-trap check stays open.
 
 ## R · Reduce basis (tranches only, no options)
 | Tranche | Price | Basis | Status |
 |---|---|---|---|
-| 1 | $34 | 12% Sticker $33.5 (EPS $1.82 x 3.106 x 24 / 4.046); Ten Cap after an assumed ~$50M of stock pay ~$35 (the SBC figure is an estimate, see Numbers) | Triggered (price $32.18) but wait for the 5 Nov print |
-| 2 | $27.30 | The screen's 15% MOS price; about 15x TTM EPS | Not triggered |
-| 3 | $23 | Sticker at 10% growth ($23.3); about 12.6x TTM EPS | Not triggered |
-Equal dollar tranches; keep dry powder for a further ~50% fall. **Stop buying above $34.** **Trim above $55** (the screen's 15% Sticker is $54.60; at that price even the optimistic case is paid for). The screen's tranche 1 ($53.46) is a Payback-at-15% figure and sits at the 15% Sticker, so it is not a margin of safety (LESSONS 2026-10-24).
+| 1 | $34 | 12% Sticker $36.3 (EPS $1.97 x 3.106 x P/E 24 ÷ 4.046), less about 6% for the user decline; Ten Cap after stock pay about $37.5 | Not triggered (price $34.81, 2% above) |
+| 2 | $29.55 | The screen's 15% MOS price; about 15x TTM EPS | Not triggered |
+| 3 | $25 | Sticker at 10% growth and P/E 20: $1.97 x 2.594 x 20 ÷ 4.046 = $25.3 | Not triggered |
+Equal dollar tranches; keep dry powder for a further ~50% fall. **Stop buying above $34. Trim above $55** (near the screen's 15% Sticker of $59; even the optimistic case is paid for). The screen's tranche 1 ($55.76) is a Payback-at-15% figure that sits near the 15% Sticker, so it is not a margin of safety (LESSONS 2026-10-24). I did not raise tranches because the Street's targets rose.
 
 ## S · Story
-- **Thesis:** A debt-free marketplace with ~$900M of revenue that grows 10-13%, converts about a third of revenue to free cash flow, and retires ~3% of its shares a year; at ~11x cash after stock pay it pays you to wait for traffic and dealer spending to grow.
+- **Thesis:** A debt-free marketplace with about $1.0B of revenue growing about 12% this year and slowing to 7-9% in Q4, converting about a third of revenue to free cash flow and retiring a few percent of its shares a year; at about 9x owner earnings after stock pay it pays you to wait, provided traffic and dealer counts hold.
 - **Three things that must stay true:**
-  1. Marketplace revenue keeps growing at 10%+ with free cash flow above 25% of revenue.
-  2. Dealer count and revenue per dealer do not fall.
-  3. Net cash stays positive and stock pay does not exceed ~7% of revenue.
-- **Inversion:** the bear case is that dealers multi-home and cut spend, Autotrader/Cox and Cars.com compete on price, AI search and automaker-direct sales reduce the role of listing sites, and the 2025 earnings jump was partly a CarOffer-exit clean-up. *Rebuttal/concession:* partly conceded; the traffic moat is shallow, and I cannot rebut dealer churn without the data. That is the main reason this is WATCH and not BUY.
-- **Sell triggers:** revenue growth below 5% for two quarters; free cash flow margin below 20%; dealer count falling for three quarters; net cash turning to debt for an acquisition; or a new CEO plus a guidance cut.
+  1. Revenue keeps growing at 8%+ with free cash flow above 25% of revenue.
+  2. Paying dealers keep growing (not falling) and unique users stop falling.
+  3. Net cash stays positive and stock pay stays under ~7% of revenue.
+- **Inversion:** dealers multi-home and cut spend, Autotrader/Cox and Cars.com compete on price, AI search and automaker-direct sales reduce the role of listing sites, and the revenue gain is price (+7% per dealer) on shrinking traffic, which does not last. *Concession:* partly conceded: the Q4 guide and user decline fit this story. I cannot rebut it without the traffic and churn data, which is why this stays WATCH even at tranche 1.
+- **Sell triggers:** revenue growth below 5% for two quarters; free cash flow margin below 20%; paying dealers falling for three quarters; net cash turning to debt for an acquisition; or a new CEO plus a guidance cut.
 
 ## Markers
-- ✔ roic_consistent: ROIC at or above 10% in all measured years since 2017 (screen 1.0); but inflated now by buybacks.
-- ✔ roic_not_falling: 1.49x the 10-year average, the rise partly arithmetic (see Love).
-- ? growth_coherent: screen unknown. The 10-year EPS series is unreliable (FY2016 EPS -0.29 with net income +$6.5M; FY2021 EPS 0.0 with net income $110M), so I cannot confirm.
-- ✘ margin_stable: failed (std 16.9 points). The history is distorted by CarOffer, which made 2022's revenue $1.66B and fell to $698M in 2023. On continuing operations the picture is cleaner; not recomputed.
+- ✔ roic_consistent: at or above 10% in all measured years since 2017 (screen 1.0); inflated now by buybacks.
+- ✔ roic_not_falling: 1.49x the 10-year average, partly arithmetic (see Love).
+- ? growth_coherent: screen unknown; the 10-year EPS series is unreliable (FY2021 EPS 0.0 with net income $110M).
+- ✘ margin_stable: failed (std 16.9 points), distorted by CarOffer (2022 revenue $1.66B, 2023 $698M). Adjusted EBITDA margin is now 35%, down 90 bp; full-year compression guided at 20-80 bp, better than the 150-250 bp first expected [3].
 - ✔ fcf_margin: 33%.
-- ✔ cash_real: 1.79x, but flattered because stock pay is added back (16% of OCF). Treat as a pass with a caveat.
+- ✔ cash_real: 1.77x, flattered by adding back stock pay (about 16% of OCF); pass with a caveat.
 - ✔ low_debt: zero debt.
 - ✔ no_dilution: -2.5% a year.
-- ✔ predictable: revenue grew in 8 of 10 years, but a restatement for CarOffer distorts the series.
+- ✔ predictable: revenue grew in 8 of 10 years; the CarOffer restatement distorts the series.
 - ✔ recession_tested: ROIC 20.5% in 2020.
-Marker score 0.89. The two weak spots: margin history (distorted) and moat durability (not in the numbers).
+Marker score 0.89. The weak spots are the margin history and moat durability, which the numbers do not show.
 
 ## Numbers
 | | Screen | My figure |
 |---|---|---|
-| Sticker | $54.60 (15%, EPS $1.82, future P/E 30) | $54.60 is the rule case (lower of 17.9% history and 15-18% Street). **My case: $33.5 at 12%** (future P/E 24); $23.3 at 10% |
-| MOS | $27.30 | $27.30 stays as tranche 2 |
-| Payback | $53.46 (FCF $315M grown 15%) | ~$46 at 12% growth before stock pay; lower after (stock pay amount unconfirmed) |
-| Ten Cap | $39.65 (owner earnings $369M, net cash $122M) | ~$35 after an assumed ~$55M of stock pay (16% of an OCF of ~$340M; **estimate, not from the filing**) |
-| Windage growth | 15% | 12%: revenue guide 10-13%; Street EPS growth 18% / 15.4% is a ceiling and EPS growth from a depressed 2023-24 base overstates the future |
-| P/E | TTM 17.7; 10-year median 75 | The median is meaningless (losses and a one-off year); 17.7x TTM GAAP |
-| Owner earnings | $369M (conversion 179%) | About $310M after stock pay (estimate) |
-| Net debt | -$122M | confirmed in direction (no debt); not rechecked against the 10-Q |
-TTM EPS $1.82: not re-derived from the 10-Q (quarterly GAAP EPS in 2026 includes Q2 $0.54); treat as unconfirmed.
+| Sticker | $59.10 (15%, future P/E 30) | **$36.3 at 12%** (P/E 24); $25.3 at 10% (P/E 20). The 15% case is above guidance (+11.5-12%) and the Street's +13% next year |
+| MOS | $29.55 | $29.55 stays as tranche 2 |
+| Payback | $55.76 (15.8x FCF $325M, 15% growth) | at 12%: 8-year cumulative FCF 13.8x; after $52M stock pay (FCF $273M) = $3.77B ÷ 92.1M = about $41 |
+| Ten Cap | $41.36 (10x owner earnings $381M) | 10 x ($381M - $52M SBC) = $3.29B ÷ 92.1M = $35.7; plus $165M cash = about $37.5 |
+| Windage growth | 15% | 12%: guide +11.5-12.1%; Street EPS +21% (this year, off a low base) and +13% (next) is a ceiling |
+| P/E | TTM 17.7; 10-year median 75 | median meaningless (losses, one-offs); 17.7x TTM GAAP EPS $1.97 vs 2026 non-GAAP guide $2.66-2.72 |
+| Owner earnings | $381M (conversion 177%) | about $329M after stock pay |
+| Net debt | -$164.9M | confirmed: cash $164.9M, no borrowings shown [1] |
+TTM EPS $1.97 not re-derived from the 10-Q; Q3 GAAP EPS $0.59 matches the release.
 
 | FY | Revenue $M | EPS | OCF $M | FCF $M | ROIC |
 |---|---|---|---|---|---|
@@ -95,11 +96,12 @@ TTM EPS $1.82: not re-derived from the 10-Q (quarterly GAAP EPS in 2026 includes
 (Revenue before 2024 includes CarOffer.) No deep-dive model.
 
 ## Sources
-1. [CarGurus Q4 and full-year 2025 results](https://investors.cargurus.com/node/16966)
+1. [CarGurus Q3 2026 results (8-K Exhibit 99.1, 2026-11-05)](https://www.sec.gov/Archives/edgar/data/0001494259/000119312526449825/carg-ex99_1.htm)
 2. [CarGurus 10-K for 2025](https://www.sec.gov/Archives/edgar/data/1494259/000119312526059435/carg-20251231.htm)
-3. [CarGurus Q2 2026 results and Q3 guidance (MarketBeat)](https://www.marketbeat.com/instant-alerts/cargurus-nasdaqcarg-issues-q3-2026-earnings-guidance-2026-08-06/)
-4. [CarGurus share price moves, October 2026 (MarketBeat)](https://www.marketbeat.com/instant-alerts/price-cargurus-nasdaq-carg-stock-falls-7-time-to-sell-2026-10-01/)
+3. [CarGurus Q3 2026 earnings summary (Panabee, AI-generated, figures unverified)](https://www.panabee.com/news/cargurus-earnings-q3-2026)
+4. [CarGurus hits the whisper, Q4 guide shows slowing growth (Finviz)](https://finviz.com/news/418093/cargurus-hits-the-whisper-and-lifts-profit-outlook-but-q4-guide-shows-revenue-growth-slowing-to-7-9)
 5. [CarGurus exits wholesale (PYMNTS)](https://www.pymnts.com/earnings/2026/cargurus-exits-wholesale-platform-to-go-all-in-on-ai-saas/)
 
 ## Changelog
-- 2026-10-31: created. Rebased the headline from the 15% Sticker ($54.60) to a 12% case ($33.5); SBC flagged and estimated, not confirmed; verdict WATCH until the ~5 Nov report and the SBC/dealer data are checked.
+- 2026-11-14: weekly update after the Q3 print. Price $34.81 (was $32.18). EPS base $1.97 (was $1.82); 12% Sticker $36.3 (was $33.5); tranches now $34 / $29.55 / $25 (was $34 / $27.30 / $23: tranche 2 is the screen's MOS, tranche 3 uses a consistent P/E 20 for the 10% case). SBC confirmed at about $52M a year from the Q3 figure. Cash $164.9M (was $122M). Verdict stays WATCH: users reported -5% and Q4 guide slows to +7-9%. Screen Payback and Ten Cap now shown to reproduce.
+- 2026-10-31: created. Rebased the headline from the 15% Sticker ($54.60) to a 12% case ($33.5); SBC flagged and estimated; verdict WATCH until the Q3 report and the SBC/dealer data were checked.

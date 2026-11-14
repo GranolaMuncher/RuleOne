@@ -3,22 +3,22 @@ ticker: KNSL
 name: "Kinsale Capital Group, Inc."
 verdict: WATCH
 confidence: 4
-entry: [230, 190, 155]
+entry: [160, 130, 90]
 trim: 285
-updated: 2026-11-07
-price_at_update: 383.73
-summary: "An exceptional specialty insurer (Q3 combined ratio 75.4%, ROIC 23%), but premiums are shrinking and the price is well above every earnings-based value (~$155–$285); wait for a lower price."
+updated: 2026-11-14
+price_at_update: 395.89
+summary: "An exceptional specialty insurer (Q3 combined ratio 75.4%, ROIC 23%), but premiums are shrinking and the price is far above every earnings-based value once the 75% combined ratio is normalised (~$90–$160); wait for a much lower price."
 ---
 # KNSL · Kinsale Capital Group, Inc.
 
-> **Verdict: WATCH** (confidence 4/5) · price $383.73 on 2026-11-06 · tranches $230 / $190 / $155 · trim above $285
-> Q3 confirmed the business (combined ratio 75.4%, reserves still favourable) and also the slowdown (gross written premiums −4.8%, earned premium only +3.0%). The screen's BUY* (Sticker $688) uses 15% growth and operating cash flow that includes float. On operating EPS of about $22.80 and 7% growth, Sticker is ~$155, Payback ~$234 and Ten Cap ~$229; even the optimistic 10% case is ~$282. The price rose another 5% this week to $383.73, so it is now 67% above tranche 1 ($230) and above all of them. The CFO retirement is planned, with an internal successor, so it is not a changed-story signal. Research, not advice.
+> **Verdict: WATCH** (confidence 4/5) · price $395.89 on 2026-11-13 · tranches $160 / $130 / $90 · trim above $285
+> Q3 confirmed the business (combined ratio 75.4%, reserves still favourable) and also the slowdown (gross written premiums −4.8%, earned premium only +3.0%). The screen's BUY* (Sticker $688) uses 15% growth and operating cash flow that includes float. On the record-quarter run rate (operating EPS ~$22.80, 75% combined ratio) and 7% growth, Sticker is ~$155, Payback ~$234 and Ten Cap ~$229; but that run rate is probably a peak, and at an 85% combined ratio the same three methods give ~$110, ~$167 and ~$160. Even the optimistic 10% case is only ~$282. The price rose another 3% this week to $395.89, so it is now 2.5x tranche 1 ($160, reset this week on a normalised combined ratio) and above every tranche. The CFO retirement is planned, with an internal successor, so it is not a changed-story signal. Research, not advice.
 
 ## R · Radar
-- Screen: status BUY*, tier A, Big Five 12/13, marker score 1.0. The screen now flags peak earnings (TTM EPS $22.95 is 1.7x its 5-year average) and uses EPS $13.23 with growth capped at 10%: Sticker $169.64, MOS $84.82, Payback $537, Ten Cap $486; 2 methods agree, but both rest on float-inflated cash flow. Its Sticker is now close to my ~$155 (7%, operating EPS $22.80). 9% below the 52-week high (price $383.73 on 2026-11-06, up from $365.71 a week earlier). Flag: financial (OCF tests less meaningful). The 52-week drawdown has shrunk from 29% (9 Oct) to 9% because the price rose from $330 to $384. Why selected: requested.
-- Radar 2026-10-23: WATCH. Q3 combined ratio 75.4%, premiums −4.8%, CFO transition 8-K; the trigger "new CEO plus guidance cut" is not met.
+- Screen: status BUY*, tier A, Big Five 12/13, marker score 1.0. The screen now flags peak earnings (TTM EPS $22.95 is 1.7x its 5-year average) and uses EPS $13.23 with growth capped at 10%: Sticker $169.64, MOS $84.82, Payback $537, Ten Cap $486; 2 methods agree, but both rest on float-inflated cash flow. Its Sticker is now close to my ~$155 (7%, operating EPS $22.80). 6% below the 52-week high (price $395.89 on 2026-11-13, up from $383.73 a week earlier). Flag: financial (OCF tests less meaningful). The 52-week drawdown has shrunk from 29% (9 Oct) to 6% because the price rose from $330 to $396; the screen now flags "cheap without an event (near 52w high): value-trap check", and I agree it is a value-trap risk at this price (METHOD 7). Why selected: requested.
+- Radar 2026-10-23 to 10-29: WATCH. Q3 combined ratio 75.4%, premiums −4.8%, CFO transition 8-K; the trigger "new CEO plus guidance cut" is not met.
 - No guru holders in the 13F data (lag ~4 months).
-- **Street:** 9 analysts, rating 3.17/5 (1 buy, 9 hold, 2 sell in the data; the counts sum to 12 against 9 analysts, a data oddity I leave as given), targets $285 / $347 / $405 (as of 2026-11-07; mean $347, down from $350 on 31 Oct; no new actions this week). RBC kept Sector Perform and raised its target $375→$400; Cantor kept Neutral and raised $264→$285 (26 Oct). The mean target is now 10% *below* the price and about twice the screen's Sticker ($170). EPS growth is +13.0% this year but −0.5% next year (the earlier Numbers row quoted +9.8% / +1.3%; that was stale, now reconciled). Signal: contrarian (the screen likes it, the street does not). The street sees a softening E&S property market and falling premiums; my corrected values agree with it, so I treat the screen's BUY* as the outlier.
+- **Street:** 9 analysts, rating 3.17/5 (1 buy, 9 hold, 2 sell in the data; the counts sum to 12 against 9 analysts, a data oddity I leave as given), targets $285 / $347 / $405 (as of 2026-11-14; mean $349, no new actions this week). RBC kept Sector Perform and raised its target $375→$400; Cantor kept Neutral and raised $264→$285 (26 Oct). The mean target is now 12% *below* the price and about twice the screen's Sticker ($170). EPS growth is +13.0% this year but −0.5% next year (the earlier Numbers row quoted +9.8% / +1.3%; that was stale, now reconciled). Signal: contrarian (the screen likes it, the street does not). The street sees a softening E&S property market and falling premiums; my corrected values agree with it, so I treat the screen's BUY* as the outlier.
 
 ## U · Understand
 - **The business in one sentence:** Kinsale underwrites hard-to-place commercial insurance in the US excess & surplus (E&S) market, mostly small accounts sold through wholesale brokers, using its own technology to keep costs low.
@@ -33,7 +33,7 @@ summary: "An exceptional specialty insurer (Q3 combined ratio 75.4%, ROIC 23%), 
 - Would I buy the whole company at this price? **Not yet**: ~$8.3B for roughly $0.52B of operating earnings (about 16x) and 4.3x book is a fair-to-full price for a business entering a softer cycle.
 
 ## E · Event
-- What happened: shares fell as E&S commercial property pricing softened. Q3 (reported 22 October): combined ratio 75.4%, operating EPS $5.70 (vs $5.21), GAAP EPS $4.36 (vs $6.09) after the $37.6M repositioning hit, net income $98.1M (vs $141.6M); favourable reserve development $19.7M (4.5 points of loss ratio) [1]. The price is up ~14% in four weeks (from $336.98 on 10 Oct) and +5% over the last week, with no new company news; the rise is a re-rating, not new facts. Nine-month gross written premiums are −3.5% ($1,472.5M vs $1,526.0M) [6].
+- What happened: shares fell as E&S commercial property pricing softened. Q3 (reported 22 October): combined ratio 75.4%, operating EPS $5.70 (vs $5.21), GAAP EPS $4.36 (vs $6.09) after the $37.6M repositioning hit, net income $98.1M (vs $141.6M); favourable reserve development $19.7M (4.5 points of loss ratio) [1]. The price is up ~17% in five weeks (from $336.98 on 10 Oct) and +3% over the last week ($395.89), with no new company news I could find; the rise is a re-rating, not new facts. Nine-month gross written premiums are −3.5% ($1,472.5M vs $1,526.0M) [6].
 - Event checks (METHOD 7):
   1. Known: ✔ softening E&S property rates.
   2. Easy to find: ✔.
@@ -41,16 +41,26 @@ summary: "An exceptional specialty insurer (Q3 combined ratio 75.4%, ROIC 23%), 
   4. Resolves within ~3 years: ? cycles usually turn, but the timing is uncertain.
   5. No new debt needed: ✔ debt is tiny and capital is in excess.
   6. You would own it for life: ? possibly, at the right price.
-- **Event or problem?** A *cycle*, not a broken business: it is system-wide (METHOD 7: moves price, not value), but the price has not fallen enough to give a margin of safety on earnings. Not a value trap, but it is only 13% below the high, which is not much of a fear discount.
+- **Event or problem?** A *cycle*, not a broken business: it is system-wide (METHOD 7: moves price, not value), but the price has not fallen enough to give a margin of safety on earnings. It is now only 6% below the 52-week high, so there is little fear discount and the screen's "cheap without an event" value-trap flag applies.
 
 ## R · Reduce basis (tranches only, no options)
+**Combined-ratio sensitivity (Professor review, major).** Last week's tranche 1 ($230) rested on Q3's operating EPS ($5.70) times four at a 75.4% combined ratio, which may be a peak (TTM EPS is 1.7x its 5-year average; the screen rebases to $13.23). Approximate annual run rate: net earned premium ~$1.69B (Q3 $423.5M x 4), investment income ~$233M (Q3 $58.3M x 4) and interest cost ~$16M, tax ~21%, ~22.8M shares. Each 5 points of combined ratio is ~$85M pre-tax, ~$2.9 per share (my arithmetic, not company data).
+
+| Combined ratio | Operating EPS | Ten Cap (10x earnings less $64M net debt, per share) | Payback (EPS x 10.26 at 7%) | Sticker (7%, P/E 14) |
+|---|---|---|---|---|
+| 75.4% (Q3) | ~$22.8 | ~$229 | ~$234 | ~$155 |
+| 85% | ~$16.3 | ~$160 | ~$167 | ~$110 |
+| 90% | ~$13.3 | ~$130 | ~$136 | ~$90 (the screen's $13.23 gives $90) |
+
+The Q3 ratio is a record-class result: 2025's full year (EPS $21.65) and the nine-month 2026 ratio (76.1%) show it has lasted, but E&S property rates are falling 5-10% and Q3 included 4.5 points of favourable reserve release, so I plan on 85%, not 75%.
+
 | Tranche | Price | Basis | Status |
 |---|---|---|---|
-| 1 | $230 | ≈ Payback ($234) and Ten Cap ($229) on operating earnings at 7% growth, ~10x operating EPS, ~2.7x book | Not triggered (price $383.73) |
-| 2 | $190 | midpoint, ~8x operating EPS, ~2.2x book | Not triggered |
-| 3 | $155 | ≈ Sticker at 7% growth, ~1.8x book | Not triggered |
+| 1 | $160 | 85% combined-ratio case: Ten Cap ~$160 and Payback ~$167 agree (two corrected methods); ~1.9x book ($85.25) | Not triggered (price $395.89) |
+| 2 | $130 | 90% combined-ratio case: Ten Cap ~$130 and Payback ~$136 | Not triggered |
+| 3 | $90 | rule Sticker on the screen's peak-rebased EPS ($13.23) at 7% growth, ~1.1x book | Not triggered |
 
-The screen's plan was $674 / $490 / $344 (two triggered). I lowered my earlier ladder ($280 / $220 / $150) because tranche 1 had been set from the 10% growth Sticker; Q3 shows earned premium growth falling to 3% and the street's EPS growth next year is −0.5%, so the lower rate comes first and the 10% case is shown as the optimistic one (LESSONS 2026-10-17). Equal dollar tranches, set in advance; keep dry powder for a further ~50% fall. **Stop buying above $230. Trim above $285** (the 10% growth Sticker).
+The screen's plan was $170 / $85 / $72 (none triggered). My old ladder ($230 / $190 / $155) took the 75% quarter as the base case; the new one assumes the margin normalises. Equal dollar tranches, set in advance; keep dry powder for a further ~50% fall. **Stop buying above $160. Trim above $285** (the optimistic 10% Sticker; I would not sell a rare compounder only for that, LESSONS seed on selling early, but at 3x my tranche 1 I would not add either).
 
 ## S · Story
 - **Thesis:** Kinsale is the lowest-cost specialist in a growing market, earning a 20%+ return on capital. A soft cycle slows premium growth for a few years but not its underwriting profit, and excess capital goes into buybacks. It becomes a buy at roughly 8–10x operating earnings.
@@ -80,6 +90,7 @@ Insurer: I lean on earnings, ROE and book value growth (BVPS $63.6 in 2024, $84.
 | MOS price | $344.25 | ~$78 (7%); ~$141 (10%) |
 | Payback | $674.26 (OCF-based) | ~$234 on earnings (8 years of EPS growing 7%); ~$182 flat |
 | Ten Cap | $490.22 (OE $1.12B) | ~$229: 10 × ~$0.52B operating earnings less $64M net debt ÷ ~22.8M shares. Owner earnings include float. |
+| Normalised case | n/a | Combined ratio 85%: operating EPS ~$16, Ten Cap ~$160, Payback ~$167, Sticker ~$110 (table in Reduce basis); the screen's own peak rebase ($13.23) gives Sticker $169.64 at its 10% cap, ~$90 at 7% |
 | Windage growth | 15% | **7%**: earned premium +3.0%, written −4.8%, street EPS +13% this year and −0.5% next (about 6% a year on average), 5y BVPS growth 27% is history |
 | P/E | 15.9 TTM vs 10-yr median 37.2 | ~16x operating EPS |
 | Net debt / cash conversion | $64M / 1.89 | Not meaningful for an insurer |
@@ -110,6 +121,7 @@ Deep dive model (`reports/model/KNSL.md`): 10-year DCF at 9.6% WACC gives **$402
 6. [Kinsale 10-Q for the quarter to 30 Sep 2026 (SEC EDGAR)](https://www.sec.gov/Archives/edgar/data/0001669162/000166916226000050/knsl-20260930.htm) (premium totals, cash-flow and investment notes read; the reserve-development text was cut off in my read, so the $19.7M figure still rests on the earnings release [1])
 
 ## Changelog
+- 2026-11-14: refreshed. Verdict stays WATCH (4/5). Professor major issue fixed: tranche 1 no longer rests on Q3 x 4 at a 75.4% combined ratio. A combined-ratio sensitivity (75 / 85 / 90%) is added in Reduce basis and tranches are reset to $160 / $130 / $90 (was $230 / $190 / $155): tranche 1 is where Ten Cap and Payback on an 85% ratio agree, tranche 3 is the Sticker on the screen's rebased EPS $13.23 at 7%. Trim $285 unchanged. Price $395.89 (+3% in a week, 6% off the high; the screen flags cheap-without-an-event). Street mean $349, 9 analysts, no new actions. A search confirmed Q3 (combined ratio 75.4%, nine-month 76.1%, GWP -4.8%, property -19.3%, net income $98.1M after a $37.6M realised loss); nothing newer was found. The 10-K and reserve text were still not read. The screen's 22 Oct 8-K (5.02) is the CFO transition already covered. Next check: Q4 results ~2027-01-21.
 - 2026-11-07: refreshed. Verdict stays WATCH (4/5); tranches $230 / $190 / $155 and trim $285 unchanged. Price $383.73 (+5% in a week, 9% off the high) on no new company news; the Street mean is $347, below the price. Professor review fixed: Street EPS growth is now the same everywhere (+13% / −0.5%), and the 10-Q was read for the premium totals (nine-month GWP −3.5%), the casualty/property mix (~75/25) and the investment repositioning (fixed-maturity realized losses $38.7M). The 10-K and the reserve-development text are still unread. The higher price makes the buyback at ~$372 look no better. Next check: Q4 results ~2027-01-21.
 - 2026-10-31: refreshed. Verdict stays WATCH (4/5); tranches $230 / $190 / $155 and trim $285 unchanged. Price $365.71, flat on a week. The screen now corrects for peak earnings itself (EPS $13.23, Sticker $169.64), which supports my ~$155; its Payback ($537) and Ten Cap ($486) still use float-inflated cash flow, so I ignore them. Street: RBC raised its target to $400 and Cantor to $285 (26 Oct); mean $350, EPS growth +13% this year, −0.5% next. Professor review fixed: the Q3 buyback at $371.74 is now called expensive against my values; Street figures now match the current data pack ($350 mean). I did not search for new news and the 10-K was still not re-read. Next check: Q4 results ~2027-01-21.
 - 2026-10-24: rechecked, no change. Price ($364.49 on 2026-10-23), Street (mean target $349, 9 analysts, no new actions) and the Q3 release and CFO 8-K were re-read against this dossier and match. Verdict stays WATCH; tranches $230 / $190 / $155 unchanged. The screen status moved to BUY* because its Sticker fell to $688.50; that still rests on 15% growth and float-inflated cash flow. The 10-K was still not re-read.
