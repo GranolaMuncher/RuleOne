@@ -5,18 +5,18 @@ verdict: WATCH
 confidence: 3
 entry: [34, 29.55, 25]
 trim: 55
-updated: 2026-11-14
-price_at_update: 34.81
-summary: "A debt-free car-shopping marketplace that beat Q3 and guides 2026 revenue +11.5-12%, but users are falling 5% and Q4 growth slows to 7-9%; price is 2% above tranche 1, so wait for proof that traffic and dealer counts hold."
+updated: 2026-11-21
+price_at_update: 31.8
+summary: "A debt-free car-shopping marketplace that beat Q3 but sees users down 5% and Q4 growth slowing to 7-9%; at $31.80 the price is now 6% below tranche 1 ($34), so the ladder has started but the traffic question is still open."
 ---
 # CARG · CarGurus, Inc.
 
-> **Verdict: WATCH** (confidence 3/5) · price $34.81 on 2026-11-13 · tranches $34 / $29.55 / $25 · trim above $55
-> CarGurus sells subscriptions and advertising to car dealers on its marketplace. It has no debt, $165M of cash, TTM free cash flow of $325M, and keeps buying back stock ($225M so far in 2026, plus a new $250M authorisation). The Q3 report (5 November) beat: revenue $258.4M (+12%), GAAP EPS $0.59, paying dealers +3% and revenue per dealer +7%. Against that, monthly unique users fell 5% and Q4 revenue is guided to only +7-9%. The 12% case Sticker is about $36 (it was $33.5; EPS rose from $1.82 to $1.97); tranche 1 stays at $34 as a small haircut for the traffic decline. The price is 2% above it. Not investment advice.
+> **Verdict: WATCH** (confidence 3/5) · price $31.80 on 2026-11-20 · tranches $34 / $29.55 / $25 · trim above $55
+> CarGurus sells subscriptions and advertising to car dealers on its marketplace. It has no debt, $165M of cash, TTM free cash flow of $325M, and keeps buying back stock ($225M so far in 2026, plus a new $250M authorisation). The Q3 report (5 November) beat: revenue $258.4M (+12%), GAAP EPS $0.59, paying dealers +3% and revenue per dealer +7%. Against that, monthly unique users fell 5% and Q4 revenue is guided to only +7-9%. The 12% case Sticker is about $36 (it was $33.5; EPS rose from $1.82 to $1.97); tranche 1 stays at $34 as a small haircut for the traffic decline. The price has fallen to $31.80, **6% below tranche 1**, with no new company news since the print; that is price, not value. Tranche 1 of the ladder is therefore triggered by the rules, but I keep WATCH because the traffic and churn question (event check 2) is still open: the owner decides whether to start with one small tranche. Not investment advice.
 
 ## R · Radar
-On the list as BUY*, tier B, rank 4.23, 2 of 3 methods agree (Payback $55.76, Ten Cap $41.36; price is above the $29.55 MOS). Both screen figures reproduce: Payback is 15.8x FCF (eight years of cash flow at 15% growth, no cash added) and Ten Cap is 10x owner earnings with no cash added. Flag: **SBC is 16% of operating cash flow**, which both add back. Drawdown -15.6% from the 52-week high. Radar 11-06 and 11-07: NOISE, "Q3 beat, +7%". Event: 8-K 2026-11-05 earnings; next report about 2027-02-04. No 13F guru holders and no InvestED notes. No deep-dive model.
-**Street:** 11 analysts, rating 1.85/5 (3 strong buy / 6 buy / 4 hold / 0 sell), targets $36 / $41.55 / $46 (2026-11-14). After the print: Citi neutral, target $39 to $41; Barclays overweight, $38 to $41; JP Morgan neutral, $42 to $37. EPS growth +21.2% this year, +13.0% next. Signal `agree`. The mean target is 19% above the price and 14% above my 12% Sticker; I give targets no value. The Street's +13% next-year growth is a ceiling, and my 12% sits just under it. What the holds see that I also see: falling users and a slowing Q4 guide.
+On the list as BUY*, tier B, rank 4.41, 2 of 3 methods agree (Payback $55.76, Ten Cap $41.36; price is above the $29.55 MOS). Both screen figures reproduce: Payback is 15.8x FCF (eight years of cash flow at 15% growth, no cash added) and Ten Cap is 10x owner earnings with no cash added. Flag: **SBC is 16% of operating cash flow**, which both add back. Drawdown -22.9% from the 52-week high. Radar 11-06 and 11-07: NOISE, "Q3 beat, +7%". Event: 8-K 2026-11-05 earnings; next report about 2027-02-04 (Benzinga lists 2027-02-18; unconfirmed). No 13F guru holders and no InvestED notes. No deep-dive model.
+**Street:** 11 analysts, rating 1.85/5 (3 strong buy / 6 buy / 4 hold / 0 sell), targets $36 / $41.55 / $46 (2026-11-21, unchanged in a week). After the print: Citi neutral, target $39 to $41; Barclays overweight, $38 to $41; JP Morgan neutral, $42 to $37. EPS growth +21.2% this year, +13.0% next. Signal `agree`. The mean target is 31% above the price and 14% above my 12% Sticker; I give targets no value. The Street's +13% next-year growth is a ceiling, and my 12% sits just under it. What the holds see that I also see: falling users and a slowing Q4 guide.
 
 ## U · Understand
 - **The business in one sentence:** CarGurus runs an online car-shopping marketplace where dealers pay subscription fees (and automakers pay for advertising) to reach buyers.
@@ -45,8 +45,8 @@ On the list as BUY*, tier B, rank 4.23, 2 of 3 methods agree (Payback $55.76, Te
 ## R · Reduce basis (tranches only, no options)
 | Tranche | Price | Basis | Status |
 |---|---|---|---|
-| 1 | $34 | 12% Sticker $36.3 (EPS $1.97 x 3.106 x P/E 24 ÷ 4.046), less about 6% for the user decline; Ten Cap after stock pay about $37.5 | Not triggered (price $34.81, 2% above) |
-| 2 | $29.55 | The screen's 15% MOS price; about 15x TTM EPS | Not triggered |
+| 1 | $34 | 12% Sticker $36.3 (EPS $1.97 x 3.106 x P/E 24 ÷ 4.046), less about 6% for the user decline; Ten Cap after stock pay about $37.5 | **Triggered** (price $31.80, 6% below) |
+| 2 | $29.55 | The screen's 15% MOS price; about 15x TTM EPS | Not triggered (price 7% above) |
 | 3 | $25 | Sticker at 10% growth and P/E 20: $1.97 x 2.594 x 20 ÷ 4.046 = $25.3 | Not triggered |
 Equal dollar tranches; keep dry powder for a further ~50% fall. **Stop buying above $34. Trim above $55** (near the screen's 15% Sticker of $59; even the optimistic case is paid for). The screen's tranche 1 ($55.76) is a Payback-at-15% figure that sits near the 15% Sticker, so it is not a margin of safety (LESSONS 2026-10-24). I did not raise tranches because the Street's targets rose.
 
@@ -101,7 +101,10 @@ TTM EPS $1.97 not re-derived from the 10-Q; Q3 GAAP EPS $0.59 matches the releas
 3. [CarGurus Q3 2026 earnings summary (Panabee, AI-generated, figures unverified)](https://www.panabee.com/news/cargurus-earnings-q3-2026)
 4. [CarGurus hits the whisper, Q4 guide shows slowing growth (Finviz)](https://finviz.com/news/418093/cargurus-hits-the-whisper-and-lifts-profit-outlook-but-q4-guide-shows-revenue-growth-slowing-to-7-9)
 5. [CarGurus exits wholesale (PYMNTS)](https://www.pymnts.com/earnings/2026/cargurus-exits-wholesale-platform-to-go-all-in-on-ai-saas/)
+6. [CarGurus Q3 2026 call coverage: traffic, dealer adds, churn (search summaries of Panabee and TradingKey; not the 10-Q)](https://www.panabee.com/news/cargurus-earnings-q3-2026)
+7. [CarGurus Q3 2026 deep dive (StockStory)](https://stockstory.org/us/stocks/nasdaq/carg/news/earnings-call/carg-q3-2026-deep-dive-product-expansion-and-dealer-adds-offset-macro-pressure)
 
 ## Changelog
+- 2026-11-21: weekly update. Price $31.80 (was $34.81; the stock was $36.15 before the print, $35.4 on 11-16, then fell about 10% in four days with no company news I could find). Tranche 1 ($34) is now triggered; tranches unchanged. Verdict stays WATCH: the 5% fall in monthly users (46M) is reported by two secondary sources and attributed by management to macro and UK cookie-consent rules, not AI search [6]; I have not seen the 10-Q. Management also admits some international dealer churn from pricing discipline and S&M expense grew 14% against revenue +12% [6]. Screen: EPS $1.97, Sticker $59.10 (15%), Payback $55.76, Ten Cap $41.36 all unchanged; my 12% Sticker $36.3 unchanged. Street unchanged (11 analysts, mean $41.55). A new $250M buyback authorisation is confirmed [7].
 - 2026-11-14: weekly update after the Q3 print. Price $34.81 (was $32.18). EPS base $1.97 (was $1.82); 12% Sticker $36.3 (was $33.5); tranches now $34 / $29.55 / $25 (was $34 / $27.30 / $23: tranche 2 is the screen's MOS, tranche 3 uses a consistent P/E 20 for the 10% case). SBC confirmed at about $52M a year from the Q3 figure. Cash $164.9M (was $122M). Verdict stays WATCH: users reported -5% and Q4 guide slows to +7-9%. Screen Payback and Ten Cap now shown to reproduce.
 - 2026-10-31: created. Rebased the headline from the 15% Sticker ($54.60) to a 12% case ($33.5); SBC flagged and estimated; verdict WATCH until the Q3 report and the SBC/dealer data were checked.

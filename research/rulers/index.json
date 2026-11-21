@@ -26,9 +26,9 @@
    145.0
   ],
   "trim": 330.0,
-  "updated": "2026-11-14",
-  "price_at_update": 243.08,
-  "summary": "A high-ROIC software franchise at ~11x non-GAAP earnings, but generative-AI disruption, a CEO handover (1 Dec) and an interim CFO leave the story unproven; on the lower growth rate the Sticker is ~$189 (~$230 at 10%), below the $243 price.",
+  "updated": "2026-11-21",
+  "price_at_update": 217.71,
+  "summary": "A high-ROIC software franchise at ~9x non-GAAP earnings, but generative-AI disruption, a CEO handover (1 Dec) and an interim CFO leave the story unproven; the price ($217.71) is now only 15% above tranche 1 ($190) after a 10% fall in a week, with no company news behind it.",
   "markers_missing": []
  },
  {
@@ -74,9 +74,9 @@
    25.0
   ],
   "trim": 55.0,
-  "updated": "2026-11-14",
-  "price_at_update": 34.81,
-  "summary": "A debt-free car-shopping marketplace that beat Q3 and guides 2026 revenue +11.5-12%, but users are falling 5% and Q4 growth slows to 7-9%; price is 2% above tranche 1, so wait for proof that traffic and dealer counts hold.",
+  "updated": "2026-11-21",
+  "price_at_update": 31.8,
+  "summary": "A debt-free car-shopping marketplace that beat Q3 but sees users down 5% and Q4 growth slowing to 7-9%; at $31.80 the price is now 6% below tranche 1 ($34), so the ladder has started but the traffic question is still open.",
   "markers_missing": []
  },
  {
@@ -122,8 +122,8 @@
    145.0
   ],
   "trim": 494.0,
-  "updated": "2026-11-14",
-  "price_at_update": 341.7,
+  "updated": "2026-11-21",
+  "price_at_update": 270.44,
   "summary": "Cash-rich software franchise down 50% on AI-disruption fear, but the screen's 15% windage is too high and the price is still above a 10%-growth Sticker; the open question is whether TurboTax's moat has changed.",
   "markers_missing": []
  },
@@ -138,8 +138,8 @@
    90.0
   ],
   "trim": 285.0,
-  "updated": "2026-11-14",
-  "price_at_update": 395.89,
+  "updated": "2026-11-21",
+  "price_at_update": 398.58,
   "summary": "An exceptional specialty insurer (Q3 combined ratio 75.4%, ROIC 23%), but premiums are shrinking and the price is far above every earnings-based value once the 75% combined ratio is normalised (~$90\u2013$160); wait for a much lower price.",
   "markers_missing": []
  },
@@ -154,8 +154,8 @@
    50.0
   ],
   "trim": 125.0,
-  "updated": "2026-11-14",
-  "price_at_update": 105.65,
+  "updated": "2026-11-21",
+  "price_at_update": 102.62,
   "summary": "A high-ROIC brand with net cash and a new CEO, but US sales are shrinking, street EPS falls again next year and TTM EPS is flattered by a tariff refund; wait for $90 or proof that the product fix works.",
   "markers_missing": []
  },
@@ -170,9 +170,9 @@
    17.0
   ],
   "trim": 40.0,
-  "updated": "2026-11-14",
-  "price_at_update": 38.65,
-  "summary": "A profitable, buyback-heavy US mortgage insurer (ROE ~14%) whose 'regulatory overhang' is now identified (an October order to ease policy cancellations); at $38.65 it is far above my $24 tranche 1 with Street growth of only 3-5%.",
+  "updated": "2026-11-21",
+  "price_at_update": 38.41,
+  "summary": "A profitable, buyback-heavy US mortgage insurer (ROE ~14%) whose 'regulatory overhang' is now identified (an October order to ease policy cancellations); at $38.41 it is far above my $24 tranche 1 with Street growth of only 3-5%.",
   "markers_missing": []
  },
  {
@@ -181,14 +181,14 @@
   "verdict": "WATCH",
   "confidence": 3.0,
   "entry": [
-   100.0,
+   98.0,
    92.0,
    65.0
   ],
-  "trim": 150.0,
-  "updated": "2026-11-14",
-  "price_at_update": 122.18,
-  "summary": "A cash-rich, debt-free Chinese games company (~70% gross margin, ~$25B net cash) at $122, 22% above tranche 1 ($100); the rule Sticker is ~$65, and Q3 results on 19 November plus the unread 20-F are the next checks.",
+  "trim": 130.0,
+  "updated": "2026-11-21",
+  "price_at_update": 99.85,
+  "summary": "A cash-rich, debt-free Chinese games company (~68% gross margin, $26B net cash) that missed Q3 (revenue -1.8%, games -1.7%) and fell to $99.85, about at tranche 1 ($98); one soft quarter is not a trend, but games growth, my first must-stay-true, failed for a quarter.",
   "markers_missing": []
  },
  {
@@ -218,9 +218,9 @@
    5.5
   ],
   "trim": 18.0,
-  "updated": "2026-11-14",
-  "price_at_update": 15.68,
-  "summary": "A high-margin ad-buying platform with ~$1.6B of cash and no debt; Q3 revenue was flat (-0.5%, first decline since the IPO) but far above its own floor, yet stock pay of ~$490M a year erases much of the screen's cash flow and Amazon may have changed the story; the +26% bounce leaves the price well above a ~$9 Payback, so wait.",
+  "updated": "2026-11-21",
+  "price_at_update": 13.38,
+  "summary": "A high-margin ad-buying platform with ~$1.6B of cash and no debt; Q3 revenue was flat (-0.5%, first decline since the IPO) but far above its own floor, yet stock pay of ~$490M a year erases much of the screen's cash flow and Amazon may have changed the story; the price is still well above a ~$9 Payback, so wait.",
   "markers_missing": []
  },
  {
@@ -234,9 +234,9 @@
    7.61
   ],
   "trim": 21.74,
-  "updated": "2026-11-14",
-  "price_at_update": 26.87,
-  "summary": "AI-server assembler with thin, swinging margins, deeply negative cash flow funded by about $8.7B of debt, and open integrity questions (ineffective controls, CFO exit, co-founder indictment); the price is 1.2x the rebased Sticker and 2.5x its MOS, and the quality tests fail.",
+  "updated": "2026-11-21",
+  "price_at_update": 21.65,
+  "summary": "AI-server assembler with thin, swinging margins, deeply negative cash flow funded by about $8.7B of debt, and open integrity questions (ineffective controls, CFO exit, co-founder indictment); the price is at the rebased Sticker (1.0x) and 2.0x its MOS, and the quality tests fail.",
   "markers_missing": []
  },
  {

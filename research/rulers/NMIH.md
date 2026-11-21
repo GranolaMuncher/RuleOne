@@ -5,18 +5,18 @@ verdict: WATCH
 confidence: 3
 entry: [24, 20, 17]
 trim: 40
-updated: 2026-11-14
-price_at_update: 38.65
-summary: "A profitable, buyback-heavy US mortgage insurer (ROE ~14%) whose 'regulatory overhang' is now identified (an October order to ease policy cancellations); at $38.65 it is far above my $24 tranche 1 with Street growth of only 3-5%."
+updated: 2026-11-21
+price_at_update: 38.41
+summary: "A profitable, buyback-heavy US mortgage insurer (ROE ~14%) whose 'regulatory overhang' is now identified (an October order to ease policy cancellations); at $38.41 it is far above my $24 tranche 1 with Street growth of only 3-5%."
 ---
 # NMIH · NMI Holdings, Inc.
 
-> **Verdict: WATCH** (confidence 3/5) · price $38.65 on 2026-11-13 · tranches $24 / $20 / $17 · trim above $40
+> **Verdict: WATCH** (confidence 3/5) · price $38.41 on 2026-11-20 · tranches $24 / $20 / $17 · trim above $40
 > NMI Holdings sells private mortgage insurance (PMI) on low-down-payment home loans. It earns ~14% on equity, trades at about 1.0x book and 7.6x trailing earnings, and has ~$1.6B of capital above the regulatory minimum. The screen's $49 Sticker uses 15% growth; the Street has +5.4% this year and +2.8% next, so the rule Sticker is about $20 (5%) and a 7% case about $24. The regulatory worry is now named: it is about easier cancellation of policies, which would cut persistency and premiums over time, not an immediate hit to the existing book. Defaults are rising (1.05% to 1.23% in a year). Strong numbers, a named but unresolved risk, price far above any tranche. Not investment advice.
 
 ## R · Radar
-On the list as BUY* (since 2026-10-03), tier A, rank 4.47. The screen says 2 of 3 methods agree (Payback $87.30, Ten Cap $65.20). Both reproduce from cash-flow inputs (Payback is 8 years of FCF at 15% growth; Ten Cap is 10x owner earnings of $535M with no debt deducted), but for an insurer they rest on operating cash flow, so I do not count them (METHOD 5-6; LESSONS 2026-10-10). Flag: financial. Drawdown -17.3% from the 52-week high. Radar 11-10 and 11-11: WATCH, "-12% in a day after Q3 on higher claims"; earlier 10-31 and 11-03: BofA cut to Neutral on regulatory overhang. No 13F guru holders and no InvestED notes. The Professor's last review (minor) is addressed below.
-**Street:** 8 analysts, rating 2.0/5 (2 strong buy / 3 buy / 3 hold / 0 sell), targets $40 / $47.50 / $54 (2026-11-14); the mean slid from $49.86 on 10-09, and the 30-day revision is -3.3%. JP Morgan stayed Overweight and moved $45 to $46 on 11-10. EPS growth +5.4% this year, +2.8% next. Signal `agree`. The mean target is about my 15%-case Sticker and double my tranche 1; the Street is lukewarm (3 holds), not fearful. BofA moved NMIH to Neutral on 2026-10-30 with a $44 target (from $51). The Street's low growth is my ceiling.
+On the list as BUY* (since 2026-10-03), tier A, rank 4.47. The screen says 2 of 3 methods agree (Payback $87.30, Ten Cap $65.20). Both reproduce from cash-flow inputs (Payback is 8 years of FCF at 15% growth; Ten Cap is 10x owner earnings of $535M with no debt deducted), but for an insurer they rest on operating cash flow, so I do not count them (METHOD 5-6; LESSONS 2026-10-10). Flag: financial. Drawdown -17.8% from the 52-week high. Radar 11-10 and 11-11: WATCH, "-12% in a day after Q3 on higher claims"; earlier 10-31 and 11-03: BofA cut to Neutral on regulatory overhang. No 13F guru holders and no InvestED notes. The Professor's last review (minor) is addressed below.
+**Street:** 8 analysts, rating 2.0/5 (2 strong buy / 3 buy / 3 hold / 0 sell), targets $40 / $47.25 / $53 (2026-11-21); the mean slid from $49.86 on 10-09, and the 30-day revision is -3.9%. JP Morgan stayed Overweight and moved $45 to $46 on 11-10. EPS growth +4.9% this year, +2.8% next (the lower figure is my ceiling). Signal `agree`. The mean target is about my 15%-case Sticker and double my tranche 1; the Street is lukewarm (3 holds), not fearful. BofA moved NMIH to Neutral on 2026-10-30 with a $44 target (from $51). The Street's low growth is my ceiling.
 
 ## U · Understand
 - **The business in one sentence:** NMI Holdings, through National Mortgage Insurance Corporation, insures lenders against loss when a borrower with under 20% down defaults, and is paid premiums tied to the loan.
@@ -44,13 +44,13 @@ On the list as BUY* (since 2026-10-03), tier A, rank 4.47. The screen says 2 of 
 ## R · Reduce basis (tranches only, no options)
 | Tranche | Price | Basis | Status |
 |---|---|---|---|
-| 1 | $24 | Sticker at 7%: $5.09 × 1.967 × P/E 9.65 ÷ 4.046 = $23.9; about 0.63x book | Not triggered (price $38.65, 61% above) |
+| 1 | $24 | Sticker at 7%: $5.09 × 1.967 × P/E 9.65 ÷ 4.046 = $23.9; about 0.63x book | Not triggered (price $38.41, 60% above) |
 | 2 | $20 | Rule Sticker at 5% (lower of the Street's +5.4% and +2.8%): $5.09 × 1.629 × 9.65 ÷ 4.046 = $19.8 | Not triggered |
 | 3 | $17 | Same 5% case on a normalised EPS of about $4.60 (a 20% through-cycle loss ratio instead of the trailing ~13%): $17.9; about 0.45x book | Not triggered |
 Changes from last week (Professor's point): tranche 1 was $31, the optimistic 10% Sticker combined with a book multiple, above the rule Sticker. It is now the 7% case, $24. I do not lift tranches because the Street mean is $47.50 or the price is near $39. Equal dollar tranches, set in advance; keep dry powder for a further ~50% fall (mortgage insurers fell sharply in 2020). **Stop buying above $24. Trim above $40** (about 1.05x book ex-unrealised losses and 8x TTM EPS, at or above every Sticker I calculate; the screen's $49 is the 15% case).
 
 ## S · Story
-- **Thesis:** NMI compounds book value at about 14% a year, earns about 14% on equity and buys back stock near book; if credit stays benign and the GSEs keep using private MI at current terms, about $24 or less is a fair entry for a ~0.65x book insurer with a large capital cushion. At $38.65 you pay for the good case.
+- **Thesis:** NMI compounds book value at about 14% a year, earns about 14% on equity and buys back stock near book; if credit stays benign and the GSEs keep using private MI at current terms, about $24 or less is a fair entry for a ~0.65x book insurer with a large capital cushion. At $38.41 you pay for the good case.
 - **Three things that must stay true:**
   1. Default rate stays under about 2% and the loss ratio averages below about 25% through the cycle.
   2. The GSEs and FHFA keep private MI in the model without a policy that shortens policy life sharply.
@@ -104,7 +104,9 @@ No deep-dive model.
 5. [NMIH Q3 2026 deep dive (StockStory)](https://stockstory.org/us/stocks/nasdaq/nmih/news/earnings-call/nmih-q3-2026-deep-dive-revenue-growth-continues-amid-housing-headwinds-and-rising-claims)
 6. Dates of the 15 September FHFA order and 22 October White House order come from the two articles above (year inferred from context; the orders themselves not read).
 7. [Why is NMIH down 12.7% today (Tickeron)](https://tickeron.com/blogs/why-is-nmi-holdings-nmih-stock-down-12-72-today-30736/)
+8. [NMI Q3 2026 call coverage: defaults, PMIERs, reserve development (search summaries of TradingKey and Earnings Whispers; not the 10-Q)](https://finviz.com/news/418149/nmi-holdings-misses-as-credit-normalization-hits-overshadowing-record-insurance-in-force)
 
 ## Changelog
+- 2026-11-21: weekly update. Price $38.41 (was $38.65); no new company news found. Street this-year EPS growth now +4.9% (was +5.4%), mean target $47.25; the 5% rule Sticker ($19.8) is unchanged since I use the lower of the two years. Tranches and verdict unchanged. A search of secondary coverage confirms Q3 defaults of 8,571 (8,020 at June), PMIERs excess about $1.6B, and favourable prior-year reserve development falling to $2.4M from $8.7M, which means part of the Q2 loss ratio was flattered by releases [8]. The 10-Q is still unread; I did not find the pilot scope updated by FHFA or the GSEs.
 - 2026-11-14: weekly update. Price $38.65 (was $39.03). The "regulatory overhang" is now identified: BofA's 10-30 downgrade rests on the cancellation-pilot order (new loans only; the risk is expansion). Street growth fell to +5.4% / +2.8%, so the Sticker rule case is 5% ($19.8). Tranches lowered to $24 / $20 / $17 (was $31 / $24 / $19), fixing the Professor's point that tranche 1 used the optimistic 10% case; trim lowered to $40 (was $49). Screen Payback and Ten Cap shown to reproduce. Verdict stays WATCH. Still unread: 10-K/10-Q (vintages, reserves, PMIERs), proxy.
 - 2026-11-07: created. Screen BUY* not accepted at face value: windage cut from 15% to 7% (10% shown as optimistic), tranches $31 / $24 / $19 instead of the screen's $49 / $25 / $21; OCF methods set aside for an insurer. Verdict WATCH: no event established; "regulatory overhang" unconfirmed; credit slipping slightly.
