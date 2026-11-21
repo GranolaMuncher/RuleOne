@@ -20,3 +20,7 @@ date,agent,ticker,verdict,price,spy,tranche1,note
 2026-11-07,rulers,NMIH,WATCH,39.03,735.29,31.0,"A profitable, buyback-heavy US private mortgage insurer (ROE ~14%, book value per share up 14%), but at $39 it is 26% above my $31 tranche 1, the Street grows e"
 2026-11-03,radar,GOOGL,EVENT,284.78,735.29,,-13% in 5 days on AI-capex fears
 2026-11-05,radar,SMCI,PROBLEM,28.76,735.29,,"trigger: Q1 cash burn -$434M, debt $8.6B vs cash $6.9B"
+2026-11-11,radar,NRDS,PROBLEM,7.14,689.81,,-32% on Q3 revenue miss; auto insurance sharply lower; William Blair downgrade
+2026-11-10,radar,NRDS,PROBLEM,7.14,689.81,,-32% on Q3 revenue miss; auto insurance sharply lower; William Blair downgrade
+2026-11-11,radar,SMCI,PROBLEM,21.65,689.81,,"10-Q trigger stands (OCF negative, debt); -9% in 5 days"
+2026-11-10,radar,SMCI,PROBLEM,21.65,689.81,,"10-Q trigger stands (OCF negative, debt); +6% on CEO outlook talk"
