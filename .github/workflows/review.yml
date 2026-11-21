@@ -64,5 +64,6 @@ jobs:
           git add research/reviews research/scorecard knowledge/rule1 knowledge/index
           if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
           git commit -m "Professor review $(date -u +%F)"
+          git remote set-url origin "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${GITHUB_REPOSITORY}.git"   # claude-code-action removes the checkout login
           git pull --rebase origin "${GITHUB_REF_NAME}"
           git push origin "HEAD:${GITHUB_REF_NAME}"

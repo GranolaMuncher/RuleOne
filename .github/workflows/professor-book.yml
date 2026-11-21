@@ -99,6 +99,7 @@ jobs:
           git add knowledge
           if git diff --cached --quiet; then echo "no notes"; exit 0; fi
           git commit -m "Professor: The Intelligent Investor ${out#recorded: }"
+          git remote set-url origin "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${GITHUB_REPOSITORY}.git"   # claude-code-action removes the checkout login
           git pull --rebase origin "${GITHUB_REF_NAME}"
           git push origin "HEAD:${GITHUB_REF_NAME}"
 
