@@ -24,3 +24,4 @@ date,agent,ticker,verdict,price,spy,tranche1,note
 2026-11-10,radar,NRDS,PROBLEM,7.14,689.81,,-32% on Q3 revenue miss; auto insurance sharply lower; William Blair downgrade
 2026-11-11,radar,SMCI,PROBLEM,21.65,689.81,,"10-Q trigger stands (OCF negative, debt); -9% in 5 days"
 2026-11-10,radar,SMCI,PROBLEM,21.65,689.81,,"10-Q trigger stands (OCF negative, debt); +6% on CEO outlook talk"
+2026-11-21,radar,NRDS,PROBLEM,7.14,689.81,,Stays PROBLEM until 10-Q read; target cut 17%

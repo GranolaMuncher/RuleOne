@@ -1,17 +1,15 @@
-{
-  "date": "2026-11-07",
-  "summary": "Sixteen dossiers exist and none is a buy; the Professor's one major is KNSL, whose tranche 1 rests on an annualised record quarter. CARG is under its $34 tranche 1 but its dossier predates the Nov 5 print, so it stays WATCH. Radar's PROBLEM (SMCI cash burn) confirms AVOID, and its EVENT (GOOGL -13%) is still above MOS.",
-  "decisions": [
-    {"ticker": "KNSL", "question": "If you hold KNSL, keep holding until the analyst resets tranche 1 ($230)?", "why": "Professor major: tranche 1 uses Q3 x4 at a 75.4% combined ratio; peak-rebased Sticker is ~$90. Price $383.73.", "link": "/rulers/KNSL/"},
-    {"ticker": "CARG", "question": "Wait for the refreshed dossier before any tranche 1 at $34?", "why": "Price $33.74 is under tranche 1, but the dossier predates the Nov 5 report and tranche 1 exceeds its own Sticker.", "link": "/rulers/CARG/"},
-    {"ticker": "GOOGL", "question": "Commission a RULERS dossier on GOOGL after the 13% fall?", "why": "Tier A with two EVENTs in a week and no dossier; still above MOS, so not a buy yet.", "link": "/radar/"},
-    {"ticker": "PGR", "question": "If you hold PGR or ACGL, keep holding above the trim level until the Sticker is reset?", "why": "PGR $227.77 vs trim $145 and ACGL $107.28 vs $70; the method trims only above Sticker with a better home for cash.", "link": "/rulers/PGR/"}
-  ],
-  "actions": [
-    {"ticker": "KNSL", "action": "review story", "reason": "Tranche 1 rests on one record quarter; price far above every earnings-based value."},
-    {"ticker": "CARG", "action": "review story", "reason": "Under tranche 1 but dossier predates the Nov 5 print; refresh first."},
-    {"ticker": "DECK", "action": "hold", "reason": "$86.71 vs tranche 1 $73; 8-K read, trigger not fired."},
-    {"ticker": "ADBE", "action": "hold", "reason": "$239.30 vs tranche 1 $210; Citi Sell is fear; wait for Q4 ARR."},
-    {"ticker": "TTD", "action": "hold", "reason": "$12.93 vs tranche 1 $8.50; revenue guided down, stock pay large."}
-  ]
-}
+{"date": "2026-11-21",
+ "summary": "Sixteen dossiers exist and none is a buy; ADBE, NTES, CARG, DECK and INTU fell, but each is still a story question. The Professor found two majors (NMIH and PGR, tranche 1 above the dossier's own Sticker), and Radar's one PROBLEM is NRDS. BRBR, FUTU and NTES join the watchlist for a refresh.",
+ "decisions": [
+  {"ticker": "CARG", "question": "Wait for the 10-Q read before any tranche 1 at $34?", "why": "Price $31.80 is under tranche 1, but users are down 5%, Q4 growth is slowing and tranche 2 rests on a rejected Sticker.", "link": "/rulers/CARG/"},
+  {"ticker": "NTES", "question": "Wait for Q4 games revenue before tranche 1 at $98?", "why": "Price $99.85 is about at tranche 1, but games revenue fell for a quarter; Q4 is the test of the first must-stay-true.", "link": "/rulers/NTES/"},
+  {"ticker": "NMIH", "question": "If you hold NMIH or PGR, keep holding until the analyst resets tranche 1?", "why": "Professor majors: NMIH tranche 1 $24 is above its $19.8 Sticker; PGR $110 is above its $95 Sticker.", "link": "/rulers/NMIH/"},
+  {"ticker": "INTU", "question": "Wait for the 10-Q to confirm the growth guide before treating the fall as fear?", "why": "Down 14% on Q1; reported guide 8-9% is under the 9%+ must-stay-true, but sources conflict. Price $270.44 vs tranche 1 $192.", "link": "/rulers/INTU/"}
+ ],
+ "actions": [
+  {"ticker": "CARG", "action": "review story", "reason": "Under tranche 1 $34 but traffic is falling; 10-Q unread."},
+  {"ticker": "NTES", "action": "review story", "reason": "About at tranche 1 $98; games revenue fell a quarter, Q4 is the test."},
+  {"ticker": "ADBE", "action": "hold", "reason": "$217.71 vs tranche 1 $190; the fall is fear, new CEO starts 1 Dec."},
+  {"ticker": "NMIH", "action": "review story", "reason": "Professor major: tranche 1 above the rule Sticker; price $38.41."},
+  {"ticker": "PGR", "action": "hold", "reason": "$231.39 vs tranche 1 $110; tranche 1 exceeds its own Sticker."}
+ ]}
