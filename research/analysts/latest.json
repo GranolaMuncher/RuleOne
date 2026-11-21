@@ -2,8 +2,8 @@
  "date": "2026-11-21",
  "source": "Yahoo Finance analyst consensus",
  "covered": 1667,
- "refreshed": 1667,
- "no_coverage": 70,
+ "refreshed": 337,
+ "no_coverage": 26,
  "signals": {
   "mixed": 1039,
   "crowded": 427,

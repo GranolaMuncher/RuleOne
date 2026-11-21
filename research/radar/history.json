@@ -47,6 +47,13 @@
  ],
  "ADBE": [
   {
+   "date": "2026-11-21",
+   "verdict": "WATCH",
+   "headline": "-9% in 5 days, no company news; $217.71 vs MOS $268.65",
+   "why": "Software AI fears. Dossier: Q4 net new ARR and new CEO on 1 Dec. Downgrade is fear (InvestED 249).",
+   "sources": []
+  },
+  {
    "date": "2026-11-10",
    "verdict": "WATCH",
    "headline": "Disney multi-year AI alliance; Citi Sell; $239 vs MOS $269",
@@ -127,6 +134,13 @@
   }
  ],
  "AGX": [
+  {
+   "date": "2026-11-21",
+   "verdict": "NOISE",
+   "headline": "-12% in a day; backlog fell",
+   "why": "Sticker capped (peak earnings). Check the 12-03 report.",
+   "sources": []
+  },
   {
    "date": "2026-11-07",
    "verdict": "WATCH",
@@ -316,6 +330,15 @@
    ]
   }
  ],
+ "BRBR": [
+  {
+   "date": "2026-11-21",
+   "verdict": "WATCH",
+   "headline": "+42% in 5 days on Q4 beat; FY27 EBITDA guide unconfirmed",
+   "why": "Dossier trigger: FY27 EBITDA guide below $275M. Check the 8-K. $14.57 vs MOS $12.11.",
+   "sources": []
+  }
+ ],
  "BX": [
   {
    "date": "2026-10-24",
@@ -335,6 +358,13 @@
   }
  ],
  "CARG": [
+  {
+   "date": "2026-11-21",
+   "verdict": "NOISE",
+   "headline": "-8% in a day, no business news; near MOS $29.55",
+   "why": "No dossier trigger found; METHOD 7.",
+   "sources": []
+  },
   {
    "date": "2026-11-07",
    "verdict": "NOISE",
@@ -482,6 +512,13 @@
   }
  ],
  "DECK": [
+  {
+   "date": "2026-11-21",
+   "verdict": "WATCH",
+   "headline": "-7% after FY27 sales cut; Nike/Jordan worries",
+   "why": "Guidance cut already in dossier; trigger needs a new CEO too (no). Check HOKA and UGG revenue. $77.94 vs MOS $63.09.",
+   "sources": []
+  },
   {
    "date": "2026-11-11",
    "verdict": "NOISE",
@@ -863,6 +900,17 @@
    "sources": []
   }
  ],
+ "INTU": [
+  {
+   "date": "2026-11-21",
+   "verdict": "WATCH",
+   "headline": "-14% on Q1; outlook trimmed; Mailchimp sold for ~$3.68B",
+   "why": "Growth guide reportedly 8-9% (was 9-10%), under must-stay-true (1) of 9%+; trigger (<6% two years) not tripped. Check 10-Q TurboTax units. Sale needs no debt (check 5). Sources conflict.",
+   "sources": [
+    "https://www.nasdaq.com/articles/why-intuit-stock-intu-sinking-today"
+   ]
+  }
+ ],
  "INVA": [
   {
    "date": "2026-11-06",
@@ -982,6 +1030,13 @@
  ],
  "LINC": [
   {
+   "date": "2026-11-21",
+   "verdict": "WATCH",
+   "headline": "-12% in 5 days; target cut 18%; no news",
+   "why": "Check the latest 8-K for cause.",
+   "sources": []
+  },
+  {
    "date": "2026-11-07",
    "verdict": "WATCH",
    "headline": "-12% in a day, no headlines; PNRG -18% and RCMT -8% also unexplained",
@@ -995,6 +1050,15 @@
    "verdict": "WATCH",
    "headline": "-14% / -10% / -9% with no headlines found",
    "why": "No news in inputs; cause unconfirmed. Check filings for guidance, customer or commodity news before judging.",
+   "sources": []
+  }
+ ],
+ "LNG": [
+  {
+   "date": "2026-11-21",
+   "verdict": "WATCH",
+   "headline": "Officer change 11-16",
+   "why": "Read the 8-K for a CFO exit.",
    "sources": []
   }
  ],
@@ -1293,6 +1357,13 @@
  ],
  "MTDR": [
   {
+   "date": "2026-11-21",
+   "verdict": "WATCH",
+   "headline": "Two insider buys ($123K, $127K); -8% in 5 days",
+   "why": "Context only. Check the cause of the drop.",
+   "sources": []
+  },
+  {
    "date": "2026-11-11",
    "verdict": "NOISE",
    "headline": "-18% in 5 days despite record Q3; insiders bought again",
@@ -1347,6 +1418,13 @@
   }
  ],
  "MU": [
+  {
+   "date": "2026-11-21",
+   "verdict": "NOISE",
+   "headline": "-16% in a day in memory selloff",
+   "why": "Market-wide chip selloff moves price, not value (METHOD 7). Peak earnings flag.",
+   "sources": []
+  },
   {
    "date": "2026-11-11",
    "verdict": "NOISE",
@@ -1448,6 +1526,13 @@
  ],
  "NRDS": [
   {
+   "date": "2026-11-21",
+   "verdict": "PROBLEM",
+   "headline": "Stays PROBLEM until 10-Q read; target cut 17%",
+   "why": "11-11 verdict kept: Q3 revenue miss and auto-insurance drop. Read 10-Q (checks 3-4). $7.14 vs MOS $11.",
+   "sources": []
+  },
+  {
    "date": "2026-11-11",
    "verdict": "PROBLEM",
    "headline": "-32% on Q3 revenue miss; auto insurance sharply lower; William Blair downgrade",
@@ -1504,6 +1589,15 @@
  ],
  "NTES": [
   {
+   "date": "2026-11-21",
+   "verdict": "WATCH",
+   "headline": "-16%; games revenue -1.7%, first down quarter",
+   "why": "Dossier trigger 'games revenue falling two quarters': one done, Q4 is the test. Margin held; Ananta launches 2027-01-15. Check 6 open.",
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/0001110646/000110465926129894/tm2630023d1_ex99-1.htm"
+   ]
+  },
+  {
    "date": "2026-10-30",
    "verdict": "NOISE",
    "headline": "-9% in 5 days, no business news",
@@ -1519,6 +1613,15 @@
   }
  ],
  "NVDA": [
+  {
+   "date": "2026-11-21",
+   "verdict": "WATCH",
+   "headline": "-17% in a day after Q3 beat; CEO out, board probe",
+   "why": "Q3 beat and $130B guide, Huang out, Kress interim. 'Accounting probe' headline unconfirmed. Above sticker; METHOD 7 selloff.",
+   "sources": [
+    "https://www.scmp.com/tech/big-tech/article/3373825/nvidia-faces-defining-test-jensen-huang-probe-adds-chip-stock-turbulence"
+   ]
+  },
   {
    "date": "2026-11-11",
    "verdict": "WATCH",
@@ -1843,6 +1946,13 @@
  ],
  "RMD": [
   {
+   "date": "2026-11-21",
+   "verdict": "WATCH",
+   "headline": "Officer change 11-19",
+   "why": "Read the 8-K for a CFO exit.",
+   "sources": []
+  },
+  {
    "date": "2026-11-04",
    "verdict": "WATCH",
    "headline": "Canaccord downgrade to Hold, -10% in 5 days",
@@ -1959,6 +2069,13 @@
  ],
  "SMCI": [
   {
+   "date": "2026-11-21",
+   "verdict": "WATCH",
+   "headline": "-11% in a day; ex-exec and Nvidia-customer story",
+   "why": "Dossier AVOID. No confirmed finance exit or export finding. $21.65 vs MOS $10.87: no margin of safety.",
+   "sources": []
+  },
+  {
    "date": "2026-11-11",
    "verdict": "PROBLEM",
    "headline": "10-Q trigger stands (OCF negative, debt); -9% in 5 days",
@@ -2048,15 +2165,6 @@
    "sources": [
     "https://www.sec.gov/Archives/edgar/data/0001375365/000137536526000025/smcifirstquarterfy2027busi.htm"
    ]
-  },
-  {
-   "date": "2026-10-20",
-   "verdict": "WATCH",
-   "headline": "-12% day, new CFO Mark Long; price at MOS but markers weak",
-   "why": "CFO change reason unconfirmed; contractor export-control plea 10/8. Cash-not-real and debt flags fail event checks 5 and 6; integrity open (METHOD 4). Check the 8-K and next 10-Q.",
-   "sources": [
-    "https://www.ksl.com/article/51636757/super-micro-names-former-western-digital-executive-mark-long-as-new-cfo"
-   ]
   }
  ],
  "SMID": [
@@ -2083,6 +2191,13 @@
   }
  ],
  "STRL": [
+  {
+   "date": "2026-11-21",
+   "verdict": "NOISE",
+   "headline": "-10% in a day; target cut 19%",
+   "why": "Fear, not business news (InvestED 249).",
+   "sources": []
+  },
   {
    "date": "2026-11-11",
    "verdict": "WATCH",
@@ -2213,6 +2328,13 @@
  ],
  "TSSI": [
   {
+   "date": "2026-11-21",
+   "verdict": "WATCH",
+   "headline": "-34% in 5 days, no news; target cut 12%",
+   "why": "Micro-cap. Check filings for an offering or customer loss before calling it fear.",
+   "sources": []
+  },
+  {
    "date": "2026-11-06",
    "verdict": "WATCH",
    "headline": "-15% after a Q3 beat; price $6.86 vs MOS $5.10",
@@ -2235,6 +2357,13 @@
   }
  ],
  "TTD": [
+  {
+   "date": "2026-11-21",
+   "verdict": "NOISE",
+   "headline": "-14% in a day; headlines only on Circana tie-up",
+   "why": "No trigger evidence found; cause unconfirmed. Check retention and take rate next quarter.",
+   "sources": []
+  },
   {
    "date": "2026-11-11",
    "verdict": "WATCH",
