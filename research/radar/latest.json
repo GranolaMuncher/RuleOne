@@ -1,189 +1,20 @@
-{
- "date": "2026-11-21",
- "summary": "AI and chip selloff is mostly price (METHOD 7). INTU fell ~14% on Q1 with outlook trimmed and Mailchimp sold; NTES logged its first down games quarter (trigger one of two); SMCI and DECK need filings read. NVDA's CEO exit is unconfirmed beyond one search. Several causes unconfirmed. Not investment advice.",
+{"date": "2026-11-24",
+ "summary": "Intuit (-19% in 5 days) and NetEase (-16%) are the dossier names with real news; both WATCH. Intuit's cut is in Credit Karma and Mailchimp is sold at a big loss; NetEase games revenue fell one quarter and Q4 is the test. HCI's 8-K is a refinancing. Most other flags are market-wide AI/chip moves or analyst target cuts. Not investment advice.",
  "items": [
-  {
-   "ticker": "INTU",
-   "verdict": "WATCH",
-   "headline": "-14% on Q1; outlook trimmed; Mailchimp sold for ~$3.68B",
-   "why": "Growth guide reportedly 8-9% (was 9-10%), under must-stay-true (1) of 9%+; trigger (<6% two years) not tripped. Check 10-Q TurboTax units. Sale needs no debt (check 5). Sources conflict.",
-   "sources": [
-    "https://www.nasdaq.com/articles/why-intuit-stock-intu-sinking-today"
-   ]
-  },
-  {
-   "ticker": "NTES",
-   "verdict": "WATCH",
-   "headline": "-16%; games revenue -1.7%, first down quarter",
-   "why": "Dossier trigger 'games revenue falling two quarters': one done, Q4 is the test. Margin held; Ananta launches 2027-01-15. Check 6 open.",
-   "sources": [
-    "https://www.sec.gov/Archives/edgar/data/0001110646/000110465926129894/tm2630023d1_ex99-1.htm"
-   ]
-  },
-  {
-   "ticker": "DECK",
-   "verdict": "WATCH",
-   "headline": "-7% after FY27 sales cut; Nike/Jordan worries",
-   "why": "Guidance cut already in dossier; trigger needs a new CEO too (no). Check HOKA and UGG revenue. $77.94 vs MOS $63.09.",
-   "sources": []
-  },
-  {
-   "ticker": "SMCI",
-   "verdict": "WATCH",
-   "headline": "-11% in a day; ex-exec and Nvidia-customer story",
-   "why": "Dossier AVOID. No confirmed finance exit or export finding. $21.65 vs MOS $10.87: no margin of safety.",
-   "sources": []
-  },
-  {
-   "ticker": "NVDA",
-   "verdict": "WATCH",
-   "headline": "-17% in a day after Q3 beat; CEO out, board probe",
-   "why": "Q3 beat and $130B guide, Huang out, Kress interim. 'Accounting probe' headline unconfirmed. Above sticker; METHOD 7 selloff.",
-   "sources": [
-    "https://www.scmp.com/tech/big-tech/article/3373825/nvidia-faces-defining-test-jensen-huang-probe-adds-chip-stock-turbulence"
-   ]
-  },
-  {
-   "ticker": "ADBE",
-   "verdict": "WATCH",
-   "headline": "-9% in 5 days, no company news; $217.71 vs MOS $268.65",
-   "why": "Software AI fears. Dossier: Q4 net new ARR and new CEO on 1 Dec. Downgrade is fear (InvestED 249).",
-   "sources": []
-  },
-  {
-   "ticker": "BRBR",
-   "verdict": "WATCH",
-   "headline": "+42% in 5 days on Q4 beat; FY27 EBITDA guide unconfirmed",
-   "why": "Dossier trigger: FY27 EBITDA guide below $275M. Check the 8-K. $14.57 vs MOS $12.11.",
-   "sources": []
-  },
-  {
-   "ticker": "TTD",
-   "verdict": "NOISE",
-   "headline": "-14% in a day; headlines only on Circana tie-up",
-   "why": "No trigger evidence found; cause unconfirmed. Check retention and take rate next quarter.",
-   "sources": []
-  },
-  {
-   "ticker": "CARG",
-   "verdict": "NOISE",
-   "headline": "-8% in a day, no business news; near MOS $29.55",
-   "why": "No dossier trigger found; METHOD 7.",
-   "sources": []
-  },
-  {
-   "ticker": "TSSI",
-   "verdict": "WATCH",
-   "headline": "-34% in 5 days, no news; target cut 12%",
-   "why": "Micro-cap. Check filings for an offering or customer loss before calling it fear.",
-   "sources": []
-  },
-  {
-   "ticker": "LINC",
-   "verdict": "WATCH",
-   "headline": "-12% in 5 days; target cut 18%; no news",
-   "why": "Check the latest 8-K for cause.",
-   "sources": []
-  },
-  {
-   "ticker": "MTDR",
-   "verdict": "WATCH",
-   "headline": "Two insider buys ($123K, $127K); -8% in 5 days",
-   "why": "Context only. Check the cause of the drop.",
-   "sources": []
-  },
-  {
-   "ticker": "NRDS",
-   "verdict": "PROBLEM",
-   "headline": "Stays PROBLEM until 10-Q read; target cut 17%",
-   "why": "11-11 verdict kept: Q3 revenue miss and auto-insurance drop. Read 10-Q (checks 3-4). $7.14 vs MOS $11.",
-   "sources": []
-  },
-  {
-   "ticker": "LNG",
-   "verdict": "WATCH",
-   "headline": "Officer change 11-16",
-   "why": "Read the 8-K for a CFO exit.",
-   "sources": []
-  },
-  {
-   "ticker": "RMD",
-   "verdict": "WATCH",
-   "headline": "Officer change 11-19",
-   "why": "Read the 8-K for a CFO exit.",
-   "sources": []
-  },
-  {
-   "ticker": "AGX",
-   "verdict": "NOISE",
-   "headline": "-12% in a day; backlog fell",
-   "why": "Sticker capped (peak earnings). Check the 12-03 report.",
-   "sources": []
-  },
-  {
-   "ticker": "MU",
-   "verdict": "NOISE",
-   "headline": "-16% in a day in memory selloff",
-   "why": "Market-wide chip selloff moves price, not value (METHOD 7). Peak earnings flag.",
-   "sources": []
-  },
-  {
-   "ticker": "STRL",
-   "verdict": "NOISE",
-   "headline": "-10% in a day; target cut 19%",
-   "why": "Fear, not business news (InvestED 249).",
-   "sources": []
-  }
+  {"ticker": "INTU", "verdict": "WATCH", "headline": "FY27 Credit Karma outlook cut; Mailchimp sold ~$3.68B vs ~$12B paid", "why": "Dossier needs growth >=9%, no stock-financed deals, ROIC >15%. Cut is one segment, EPS reiterated: no trigger yet. Check total FY27 growth guide and ROIC (METHOD 6, event check 6).", "sources": ["https://www.channelnews.com.au/intuit-takes-us8-3-billion-hit-on-mailchimp-as-shares-crash-following-sale/"]},
+  {"ticker": "NTES", "verdict": "WATCH", "headline": "Q3 games revenue -1.7%, revenue miss; first of two trigger quarters", "why": "Sell trigger is two quarters of falling games revenue; Q4 is the test. Games margin 74.3% fine; investment losses 31% of op income. Price above MOS price 73.79.", "sources": ["https://www.nasdaq.com/articles/netease-ntes-q3-2026-earnings-call-transcript"]},
+  {"ticker": "HCI", "verdict": "WATCH", "headline": "8-K: new $300M revolver replaces $150M facility", "why": "Looks like a refinancing, ~$36M drawn to repay old facility; not debt as the fix (event check 5). Check for any notes issued.", "sources": ["https://www.sec.gov/Archives/edgar/data/0001400810/000119312526472405/hci-20261118.htm"]},
+  {"ticker": "MTDR", "verdict": "WATCH", "headline": "-11% in 5 days; $3.1B spending bill question", "why": "Check whether capex is funded without new debt (event check 5; debt marker). Insider buying noted. Unconfirmed.", "sources": []},
+  {"ticker": "SFM", "verdict": "WATCH", "headline": "Mean target cut 40% in 30 days; Zacks Bear of the Day", "why": "Cause unconfirmed. Check comps and margin in the last quarter (InvestED 249: fear vs story change).", "sources": []},
+  {"ticker": "SMCI", "verdict": "NOISE", "headline": "Whipsaw on AI server pricing report", "why": "Dossier AVOID; no sell trigger reported. Price moves only.", "sources": []},
+  {"ticker": "AVGO", "verdict": "NOISE", "headline": "-10% in a day with the AI selloff", "why": "Market-wide moves price, not value (METHOD 7); above sticker.", "sources": []}
  ],
  "guru_moves": [
-  {
-   "guru": "Dalal Street (Mohnish Pabrai)",
-   "ticker": "KSPI",
-   "change": "added",
-   "weight": 0.0544,
-   "report": "2026-09-30"
-  },
-  {
-   "guru": "Baupost (Seth Klarman)",
-   "ticker": "HONA",
-   "change": "new",
-   "weight": 0.0348,
-   "report": "2026-09-30"
-  },
-  {
-   "guru": "Baupost (Seth Klarman)",
-   "ticker": "SITE",
-   "change": "new",
-   "weight": 0.0223,
-   "report": "2026-09-30"
-  },
-  {
-   "guru": "Himalaya Capital (Li Lu)",
-   "ticker": "TME",
-   "change": "added",
-   "weight": 0.0311,
-   "report": "2026-09-30"
-  },
-  {
-   "guru": "Fairholme (Bruce Berkowitz)",
-   "ticker": "BRK-A",
-   "change": "added",
-   "weight": 0.0101,
-   "report": "2026-09-30"
-  },
-  {
-   "guru": "Pershing Square (Bill Ackman)",
-   "ticker": "MSFT",
-   "change": "new",
-   "weight": 0.1526,
-   "report": "2026-03-31"
-  },
-  {
-   "guru": "Akre Capital",
-   "ticker": "ABNB",
-   "change": "sold",
-   "weight": 0.0,
-   "report": "2026-09-30"
-  }
- ]
-}
+  {"guru": "Dalal Street (Mohnish Pabrai)", "ticker": "KSPI", "change": "added", "weight": 0.0544, "report": "2026-09-30"},
+  {"guru": "Baupost (Seth Klarman)", "ticker": "HONA", "change": "new", "weight": 0.0348, "report": "2026-09-30"},
+  {"guru": "Baupost (Seth Klarman)", "ticker": "SITE", "change": "new", "weight": 0.0223, "report": "2026-09-30"},
+  {"guru": "Himalaya Capital (Li Lu)", "ticker": "TME", "change": "added", "weight": 0.0311, "report": "2026-09-30"},
+  {"guru": "Fairholme (Bruce Berkowitz)", "ticker": "BRK-A", "change": "added", "weight": 0.0101, "report": "2026-09-30"},
+  {"guru": "Pershing Square (Bill Ackman)", "ticker": "MSFT", "change": "new", "weight": 0.1526, "report": "2026-03-31"},
+  {"guru": "Akre Capital", "ticker": "ABNB", "change": "sold", "weight": 0.0, "report": "2026-09-30"}
+ ]}
