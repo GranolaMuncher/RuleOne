@@ -305,6 +305,13 @@
  ],
  "AVGO": [
   {
+   "date": "2026-11-25",
+   "verdict": "NOISE",
+   "headline": "AI/chip selloff, Google TPU order report",
+   "why": "Market-wide moves price, not value (METHOD 7); above sticker.",
+   "sources": []
+  },
+  {
    "date": "2026-11-24",
    "verdict": "NOISE",
    "headline": "-10% in a day with the AI selloff",
@@ -349,6 +356,13 @@
   }
  ],
  "BX": [
+  {
+   "date": "2026-11-25",
+   "verdict": "NOISE",
+   "headline": "Insider bought $10.2M on 11-23",
+   "why": "Confidence signal only; not a reason to buy alone.",
+   "sources": []
+  },
   {
    "date": "2026-10-24",
    "verdict": "NOISE",
@@ -623,6 +637,13 @@
  ],
  "DKS": [
   {
+   "date": "2026-11-25",
+   "verdict": "NOISE",
+   "headline": "Q3 beat, raised guide, +16%",
+   "why": "Good business news; no buy trigger.",
+   "sources": []
+  },
+  {
    "date": "2026-10-29",
    "verdict": "NOISE",
    "headline": "-6% in a day, no business news",
@@ -802,6 +823,13 @@
  ],
  "HCI": [
   {
+   "date": "2026-11-25",
+   "verdict": "WATCH",
+   "headline": "8-K: new debt, old agreement ended; looks like refinancing",
+   "why": "Refinancing is not debt as the fix (event check 5). Confirm no notes issued.",
+   "sources": []
+  },
+  {
    "date": "2026-11-24",
    "verdict": "WATCH",
    "headline": "8-K: new $300M revolver replaces $150M facility",
@@ -921,6 +949,15 @@
   }
  ],
  "INTU": [
+  {
+   "date": "2026-11-25",
+   "verdict": "WATCH",
+   "headline": "-19% in 5 days after Credit Karma cut and Mailchimp sale; no trigger yet",
+   "why": "Dossier needs FY27 growth >=9%, no big stock-financed deals. Check total FY27 growth guide and ROIC (event check 6). Unchanged from 11-24.",
+   "sources": [
+    "https://www.channelnews.com.au/intuit-takes-us8-3-billion-hit-on-mailchimp-as-shares-crash-following-sale/"
+   ]
+  },
   {
    "date": "2026-11-24",
    "verdict": "WATCH",
@@ -1386,6 +1423,13 @@
  ],
  "MTDR": [
   {
+   "date": "2026-11-25",
+   "verdict": "WATCH",
+   "headline": "Heavy lease spending; insider bought $143k",
+   "why": "Check capex funded without new debt (event check 5). Unconfirmed.",
+   "sources": []
+  },
+  {
    "date": "2026-11-24",
    "verdict": "WATCH",
    "headline": "-11% in 5 days; $3.1B spending bill question",
@@ -1625,6 +1669,13 @@
  ],
  "NTES": [
   {
+   "date": "2026-11-25",
+   "verdict": "WATCH",
+   "headline": "-17% in 5 days; games revenue -1.7% is trigger quarter 1 of 2",
+   "why": "Sell trigger is two quarters of falling games revenue; Q4 is the test. Price 99.85 above MOS 73.79.",
+   "sources": []
+  },
+  {
    "date": "2026-11-24",
    "verdict": "WATCH",
    "headline": "Q3 games revenue -1.7%, revenue miss; first of two trigger quarters",
@@ -1748,6 +1799,13 @@
   }
  ],
  "ORCL": [
+  {
+   "date": "2026-11-25",
+   "verdict": "WATCH",
+   "headline": "Credit swaps widen again; shares below $116 sale price",
+   "why": "Debt/equity funds the AI build-out (event check 5, debt marker). Cause of today's move unconfirmed; check debt and FCF in the next 10-Q.",
+   "sources": []
+  },
   {
    "date": "2026-10-31",
    "verdict": "WATCH",
@@ -1922,6 +1980,13 @@
  ],
  "QFIN": [
   {
+   "date": "2026-11-25",
+   "verdict": "WATCH",
+   "headline": "Q3 results: profit RMB 417M, above the RMB 300M floor",
+   "why": "Dossier TOO HARD. Check Q4 volume trend against the 'volume down again' trigger.",
+   "sources": []
+  },
+  {
    "date": "2026-10-31",
    "verdict": "NOISE",
    "headline": "-6% with Asian ADRs, no company news",
@@ -2030,6 +2095,13 @@
  ],
  "SFM": [
   {
+   "date": "2026-11-25",
+   "verdict": "WATCH",
+   "headline": "Mean target cut 40% in 30 days; cause unconfirmed",
+   "why": "Check comps and margin (InvestED 249: fear vs story change).",
+   "sources": []
+  },
+  {
    "date": "2026-11-24",
    "verdict": "WATCH",
    "headline": "Mean target cut 40% in 30 days; Zacks Bear of the Day",
@@ -2121,6 +2193,13 @@
  ],
  "SMCI": [
   {
+   "date": "2026-11-25",
+   "verdict": "NOISE",
+   "headline": "Down 32% in a month; no dossier sell trigger reported",
+   "why": "Dossier AVOID; OCF still unproven. Price moves only.",
+   "sources": []
+  },
+  {
    "date": "2026-11-24",
    "verdict": "NOISE",
    "headline": "Whipsaw on AI server pricing report",
@@ -2206,15 +2285,6 @@
    "headline": "-9% in 5 days to $31.63, just under MOS $32.40",
    "why": "Cash-quality and debt markers unchanged, so event checks 5 and 6 still fail. Check cash flow next report.",
    "sources": []
-  },
-  {
-   "date": "2026-10-22",
-   "verdict": "WATCH",
-   "headline": "Guide raised, +2.7% on day but -19% in 5d; at MOS $32.40",
-   "why": "Revenue beat does not fix markers (cash not real, debt); event checks 5 and 6 still fail. Check the Nov report for cash flow.",
-   "sources": [
-    "https://www.thestreet.com/investing/stocks/analysts-revamp-super-micro-stock-price-targets-after-10-surge-on-revenue-boost-smci"
-   ]
   }
  ],
  "SMID": [
@@ -2323,6 +2393,15 @@
   }
  ],
  "TPL": [
+  {
+   "date": "2026-11-25",
+   "verdict": "WATCH",
+   "headline": "$3B all-stock EagleRock acquisition; shares -6%",
+   "why": "Large stock-financed deal; check moat and price paid. Above sticker, so context only.",
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/0001811074/000119312526472518/d166244dex991.htm"
+   ]
+  },
   {
    "date": "2026-11-11",
    "verdict": "NOISE",
