@@ -234,9 +234,39 @@ def marker_gaps(text: str) -> list[str]:
             if not any(re.search(rf"[✔✘?]\s*\**`?{re.escape(k)}(?![\w])", ln) for ln in lines)]
 
 
+def street_growth_values(text: str) -> list[float]:
+    """The first percentage after "EPS growth" on each line that mentions it (the this-year figure)."""
+    out = []
+    for ln in text.splitlines():
+        m = re.search(r"EPS growth[^0-9+\-−\n]{0,30}([+\-−]?\d+(?:\.\d+)?)\s*%", ln, re.I)
+        if m:
+            out.append(float(m.group(1).replace("−", "-")))
+    return out
+
+
+def tranche_flags(text: str, entry: list[float], screen: dict | None) -> list[str]:
+    """METHOD.md proposal 2026-11-21: flag a tranche 1 above the rule Sticker (the screen Sticker is the lower of
+    history and Street EPS growth) when fewer than two cash methods sit at or above it, and Street EPS growth
+    figures that differ between sections of one dossier."""
+    flags = []
+    scr = screen or {}
+    t1, sticker = (entry[0] if entry else None), _f(scr.get("sticker"))
+    if t1 and sticker and t1 > sticker + 0.005:
+        methods = [_f(scr.get(k + "_sbc")) or _f(scr.get(k)) for k in ("payback_price", "ten_cap_price")]
+        n = sum(1 for m in methods if m is not None and m >= t1)
+        if n < 2:
+            flags.append(f"tranche 1 ${t1:,.2f} is above the rule Sticker ${sticker:,.2f} with {n} of 2 cash methods at or above it")
+    g = street_growth_values(text)
+    if g and max(g) - min(g) > 0.5:
+        flags.append("Street EPS growth differs between sections: " + ", ".join(f"{x:+g}%" for x in g))
+    return flags
+
+
 def record() -> int:
     """Index every dossier's front matter (the site and Holdings read research/rulers/index.json)."""
     rows = []
+    csv_path = LISTS / "all_candidates.csv"
+    screen = {r["ticker"]: r for r in read_csv(csv_path)} if csv_path.exists() else {}
     for p in sorted(OUT.glob("*.md")) if OUT.exists() else []:
         meta = parse_front(p.read_text())
         if not meta.get("ticker"):
@@ -247,7 +277,9 @@ def record() -> int:
                      "entry": [x for x in (num(e) for e in meta.get("entry", [])) if x is not None],
                      "trim": num(meta.get("trim")), "updated": meta.get("updated", ""),
                      "price_at_update": num(meta.get("price_at_update")), "summary": meta.get("summary", ""),
-                     "markers_missing": marker_gaps(p.read_text())})
+                     "markers_missing": marker_gaps(p.read_text()),
+                     "tranche_flags": tranche_flags(p.read_text(), [x for x in (num(e) for e in meta.get("entry", [])) if x is not None],
+                                                    screen.get(meta["ticker"]))})
     rows.sort(key=lambda r: (VERDICTS.index(r["verdict"]) if r["verdict"] in VERDICTS else 9, r["ticker"]))
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / "index.json").write_text(json.dumps(rows, indent=1) + "\n")

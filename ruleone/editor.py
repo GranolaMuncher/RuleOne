@@ -89,6 +89,8 @@ def conflicts(dossiers: list[dict], radar_hist: dict, screen: dict, today: date,
         if v == "WATCH" and px is not None and t1 and px <= t1:
             out.append({"ticker": t, "kind": "price reached tranche 1",
                         "detail": f"Price ${px:,.2f} is at or below the dossier's tranche 1 (${t1:,.2f}) but the verdict is WATCH"})
+        for fl in d.get("tranche_flags") or []:
+            out.append({"ticker": t, "kind": "dossier tranche check", "detail": fl})
         trim = d.get("trim")
         if px is not None and trim and px > trim:
             out.append({"ticker": t, "kind": "above trim level", "detail": f"Price ${px:,.2f} is above the trim level ${trim:,.2f}"})
