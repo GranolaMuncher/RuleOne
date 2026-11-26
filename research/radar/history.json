@@ -319,6 +319,15 @@
    "sources": []
   }
  ],
+ "AX": [
+  {
+   "date": "2026-11-26",
+   "verdict": "WATCH",
+   "headline": "8-K item 5.02 officer/director change, details unconfirmed",
+   "why": "Not flagged negative. Check whether the CEO, CFO or credit chief left; dossier triggers cover regulatory action and charge-offs.",
+   "sources": []
+  }
+ ],
  "BKNG": [
   {
    "date": "2026-11-05",
@@ -637,6 +646,13 @@
  ],
  "DKS": [
   {
+   "date": "2026-11-26",
+   "verdict": "NOISE",
+   "headline": "Beat and raise, +19%",
+   "why": "Good news, not a buy trigger.",
+   "sources": []
+  },
+  {
    "date": "2026-11-25",
    "verdict": "NOISE",
    "headline": "Q3 beat, raised guide, +16%",
@@ -727,6 +743,13 @@
   }
  ],
  "GOLD": [
+  {
+   "date": "2026-11-26",
+   "verdict": "WATCH",
+   "headline": "Insider bought $5.7M and 13D/A filed",
+   "why": "Confidence signal only; check who filed the 13D/A and why.",
+   "sources": []
+  },
   {
    "date": "2026-10-16",
    "verdict": "NOISE",
@@ -950,6 +973,13 @@
  ],
  "INTU": [
   {
+   "date": "2026-11-26",
+   "verdict": "WATCH",
+   "headline": "-15% in 5 days; mean target cut 12%",
+   "why": "No sell trigger reported. Dossier needs FY27 growth >=9% and no big stock deals; check the growth guide and ROIC (event check 6). Unchanged.",
+   "sources": []
+  },
+  {
    "date": "2026-11-25",
    "verdict": "WATCH",
    "headline": "-19% in 5 days after Credit Karma cut and Mailchimp sale; no trigger yet",
@@ -1129,6 +1159,13 @@
   }
  ],
  "LRCX": [
+  {
+   "date": "2026-11-26",
+   "verdict": "NOISE",
+   "headline": "-12% in a day with the chip selloff",
+   "why": "Above sticker; market move (METHOD 7).",
+   "sources": []
+  },
   {
    "date": "2026-10-24",
    "verdict": "NOISE",
@@ -1423,6 +1460,13 @@
  ],
  "MTDR": [
   {
+   "date": "2026-11-26",
+   "verdict": "WATCH",
+   "headline": "Insider buy; heavy lease spending",
+   "why": "Event check 5: check capex is funded without new debt. Unconfirmed.",
+   "sources": []
+  },
+  {
    "date": "2026-11-25",
    "verdict": "WATCH",
    "headline": "Heavy lease spending; insider bought $143k",
@@ -1498,6 +1542,13 @@
   }
  ],
  "MU": [
+  {
+   "date": "2026-11-26",
+   "verdict": "NOISE",
+   "headline": "-15% in a day, no company news",
+   "why": "Market-wide chip/memory rotation moves price, not value (METHOD 7). Today's cause unconfirmed.",
+   "sources": []
+  },
   {
    "date": "2026-11-21",
    "verdict": "NOISE",
@@ -1669,6 +1720,13 @@
  ],
  "NTES": [
   {
+   "date": "2026-11-26",
+   "verdict": "WATCH",
+   "headline": "-13% in 5 days, no news; Q4 games revenue is the test",
+   "why": "Q3 games revenue -1.7% is quarter one of two on the sell trigger. Price 99.85 vs MOS 73.79. Unchanged.",
+   "sources": []
+  },
+  {
    "date": "2026-11-25",
    "verdict": "WATCH",
    "headline": "-17% in 5 days; games revenue -1.7% is trigger quarter 1 of 2",
@@ -1709,6 +1767,13 @@
   }
  ],
  "NVDA": [
+  {
+   "date": "2026-11-26",
+   "verdict": "NOISE",
+   "headline": "-10% in a day with the AI/chip selloff",
+   "why": "Above sticker; market move (METHOD 7).",
+   "sources": []
+  },
   {
    "date": "2026-11-21",
    "verdict": "WATCH",
@@ -1799,6 +1864,15 @@
   }
  ],
  "ORCL": [
+  {
+   "date": "2026-11-26",
+   "verdict": "WATCH",
+   "headline": "-9% in a day; credit spreads wide, debt funds the AI build-out",
+   "why": "Event check 5: the fix needs new debt; debt marker. CDS near 300bp reported. Day's trigger unconfirmed; check debt and FCF in the next 10-Q.",
+   "sources": [
+    "https://protos.com/nvidias-bad-news-is-even-worse-for-oracle/"
+   ]
+  },
   {
    "date": "2026-11-25",
    "verdict": "WATCH",
@@ -1960,6 +2034,15 @@
    "sources": []
   }
  ],
+ "POWL": [
+  {
+   "date": "2026-11-26",
+   "verdict": "NOISE",
+   "headline": "Mean target cut 14%",
+   "why": "Analyst cut is fear, not business news.",
+   "sources": []
+  }
+ ],
  "PRDO": [
   {
    "date": "2026-11-07",
@@ -1979,6 +2062,13 @@
   }
  ],
  "QFIN": [
+  {
+   "date": "2026-11-26",
+   "verdict": "WATCH",
+   "headline": "-10% in a day after Q3 results",
+   "why": "Dossier TOO HARD; check the Q4 volume trend.",
+   "sources": []
+  },
   {
    "date": "2026-11-25",
    "verdict": "WATCH",
@@ -2084,6 +2174,15 @@
    "sources": []
   }
  ],
+ "SANM": [
+  {
+   "date": "2026-11-26",
+   "verdict": "NOISE",
+   "headline": "-10% in a day; insider bought $149k",
+   "why": "No business news found; market move (METHOD 7).",
+   "sources": []
+  }
+ ],
  "SCCO": [
   {
    "date": "2026-10-24",
@@ -2094,6 +2193,13 @@
   }
  ],
  "SFM": [
+  {
+   "date": "2026-11-26",
+   "verdict": "NOISE",
+   "headline": "Mean target cut 40% in 30 days",
+   "why": "Reason not found; fear vs story change unconfirmed (InvestED 249).",
+   "sources": []
+  },
   {
    "date": "2026-11-25",
    "verdict": "WATCH",
@@ -2179,15 +2285,6 @@
    "why": "Event checks 3 and 6 open: three negative-comp quarters and management says it must evolve faster. The outbreak part is temporary. Check the 10-Q for margin, traffic vs ticket and debt. $66 vs MOS $33.",
    "sources": [
     "https://www.grocerydive.com/news/sprouts-farmers-market-third-quarter-earnings-affordability-pricing-strategy/873111/"
-   ]
-  },
-  {
-   "date": "2026-10-29",
-   "verdict": "WATCH",
-   "headline": "-17% on Q3 revenue miss; Q4 comps guided -2% to -4%",
-   "why": "Temporary slowdown or changed story (event checks 3, 6)? Check traffic vs ticket in the 10-Q. $66 vs MOS $33.",
-   "sources": [
-    "https://www.sec.gov/Archives/edgar/data/0001575515/000157551526000059/sfm-ex992.htm"
    ]
   }
  ],
@@ -2394,6 +2491,13 @@
  ],
  "TPL": [
   {
+   "date": "2026-11-26",
+   "verdict": "WATCH",
+   "headline": "-9% in 5 days after $3B all-stock EagleRock deal",
+   "why": "Large stock-financed deal; check moat and price paid. Above sticker.",
+   "sources": []
+  },
+  {
    "date": "2026-11-25",
    "verdict": "WATCH",
    "headline": "$3B all-stock EagleRock acquisition; shares -6%",
@@ -2541,6 +2645,15 @@
    "verdict": "WATCH",
    "headline": "Down 68% this year; one writer exited on 'structural revenue deceleration'",
    "why": "Price $11.95 is just under MOS $12.6. This is the value-trap question (LESSONS): moat breach or solvable event? Check ad-spend share loss before any buying (event check 6). Headlines only, unconfirmed.",
+   "sources": []
+  }
+ ],
+ "URBN": [
+  {
+   "date": "2026-11-26",
+   "verdict": "WATCH",
+   "headline": "-10% in a day after quarter; holiday caution",
+   "why": "Above sticker, context only. 8-K item 8.01; reason unconfirmed.",
    "sources": []
   }
  ],
