@@ -31,7 +31,7 @@ jobs:
     outputs:
       changed: ${{ steps.commit.outputs.changed }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           ref: ${{ github.ref_name }}   # includes the screen and dossiers committed earlier in the run
       - id: secrets
@@ -47,13 +47,13 @@ jobs:
               echo "has_claude=true" >> "$GITHUB_OUTPUT"
             fi
           done
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
         with:
           python-version: "3.11"
       - run: pip install -r requirements.txt
       - name: Gather the week and detect conflicts
         run: python -m ruleone.editor prepare
-      - uses: anthropics/claude-code-action@v1
+      - uses: anthropics/claude-code-action@4411a9e9b0283becf4b924f7bce360fd7756c78c # v1
         if: steps.secrets.outputs.has_claude == 'true'
         continue-on-error: true
         with:
@@ -66,8 +66,8 @@ jobs:
             --model claude-sonnet-5-5
             --max-turns 80
             --allowedTools Read,Write,Edit,Glob,Grep,Bash(python3:*)
-      - id: commit
-        name: Record and commit the brief
+      - id: record
+        name: Record the brief
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           EDITOR_ISSUES: ${{ vars.EDITOR_ISSUES }}
@@ -75,16 +75,14 @@ jobs:
           python -m ruleone.editor record
           python -m ruleone.scorecard record || true
           python -m ruleone.editor issues || true
-          git config user.name "rule-one-bot"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add reports/weekly research/editor research/scorecard
-          [ -f research/watchlist.txt ] && git add research/watchlist.txt
-          if git diff --cached --quiet; then echo "changed=false" >> "$GITHUB_OUTPUT"; exit 0; fi
-          git commit -m "Weekly brief $(date -u +%F)"
-          git remote set-url origin "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${GITHUB_REPOSITORY}.git"   # claude-code-action removes the checkout login
-          git pull --rebase origin "${GITHUB_REF_NAME}"
-          git push origin "HEAD:${GITHUB_REF_NAME}"
-          echo "changed=true" >> "$GITHUB_OUTPUT"
+          echo "commit_msg=Weekly brief $(date -u +%F)" >> "$GITHUB_OUTPUT"
+      - id: commit
+        name: Commit the brief
+        uses: ./.github/actions/git-commit-push
+        with:
+          paths: reports/weekly research/editor research/scorecard research/watchlist.txt
+          message: ${{ steps.record.outputs.commit_msg }}
+          token: ${{ secrets.GITHUB_TOKEN }}
 
   deploy:
     needs: brief

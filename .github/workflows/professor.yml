@@ -36,13 +36,13 @@ jobs:
       ids: ${{ steps.plan.outputs.ids }}
       has_claude: ${{ steps.secrets.outputs.has_claude }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
       - id: secrets
         env:
           KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           OAUTH: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
         run: echo "has_claude=$([ -n "$KEY$OAUTH" ] && echo true || echo false)" >> "$GITHUB_OUTPUT"
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
         with:
           python-version: "3.11"
       - run: pip install -r requirements.txt
@@ -63,7 +63,7 @@ jobs:
       matrix:
         ids: ${{ fromJSON(needs.plan.outputs.shards) }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
       - name: Clean Claude credentials
         env:
           KEY: ${{ secrets.ANTHROPIC_API_KEY }}
@@ -76,17 +76,17 @@ jobs:
               echo "CLEAN_$name=$clean" >> "$GITHUB_ENV"
             fi
           done
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
         with:
           python-version: "3.11"
       - run: pip install -r requirements.txt faster-whisper
-      - uses: actions/cache@v4
+      - uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
         with:
           path: ~/.cache/huggingface
           key: whisper-base-en
       - name: Download and transcribe this shard
         run: python -m ruleone.podcast prepare --ids "${{ matrix.ids }}"
-      - uses: anthropics/claude-code-action@v1
+      - uses: anthropics/claude-code-action@4411a9e9b0283becf4b924f7bce360fd7756c78c # v1
         if: hashFiles('.work/invested/*.txt') != ''
         continue-on-error: true   # a usage-limit stop still keeps the notes already written
         with:
@@ -109,7 +109,7 @@ jobs:
             [ -f "$f" ] && cp "$f" out/ || echo "no notes for $id"
           done
           ls out
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
           name: notes-${{ strategy.job-index }}
           path: out/*.md
@@ -122,13 +122,13 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 45
     outputs:
-      recorded: ${{ steps.record.outputs.recorded }}
+      recorded: ${{ steps.commit.outputs.changed }}
       progressed: ${{ steps.record.outputs.progressed }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           ref: ${{ github.ref_name }}
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
         with:
           pattern: notes-*
           merge-multiple: true
@@ -168,7 +168,7 @@ jobs:
               echo "CLEAN_$name=$clean" >> "$GITHUB_ENV"
             fi
           done
-      - uses: anthropics/claude-code-action@v1
+      - uses: anthropics/claude-code-action@4411a9e9b0283becf4b924f7bce360fd7756c78c # v1
         if: steps.new.outputs.count != '0'
         continue-on-error: true   # notes still get committed; the course catches up next run
         with:
@@ -181,27 +181,27 @@ jobs:
           claude_args: |
             --max-turns 80
             --allowedTools Read,Write,Edit,Glob,Grep,Bash(date:*),Bash(python3:*)
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
         if: steps.new.outputs.count != '0'
         with:
           python-version: "3.11"
       - id: record
-        name: Record progress and commit notes
+        name: Record progress
         if: steps.new.outputs.count != '0'
         run: |
           pip install -q -r requirements.txt
           out=$(python -m ruleone.podcast record --ids "$(tr '\n' ',' < .work/invested/recorded.txt)"); echo "$out"
-          echo "recorded=$(git status --porcelain knowledge | grep -q . && echo true || echo false)" >> "$GITHUB_OUTPUT"
           echo "progressed=$([ "$out" != "recorded: none" ] && echo true || echo false)" >> "$GITHUB_OUTPUT"
-          git config user.name "rule-one-bot"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          echo "commit_msg=Professor: InvestED ${out#recorded: }" >> "$GITHUB_OUTPUT"
           python -m ruleone.knowledge build || true   # new episodes may discuss new companies
-          git add knowledge
-          if git diff --cached --quiet; then echo "no notes"; exit 0; fi
-          git commit -m "Professor: InvestED ${out#recorded: }"
-          git remote set-url origin "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${GITHUB_REPOSITORY}.git"   # claude-code-action removes the checkout login
-          git pull --rebase origin "${GITHUB_REF_NAME}"
-          git push origin "HEAD:${GITHUB_REF_NAME}"
+      - id: commit
+        name: Commit notes
+        if: steps.new.outputs.count != '0'
+        uses: ./.github/actions/git-commit-push
+        with:
+          paths: knowledge
+          message: ${{ steps.record.outputs.commit_msg }}
+          token: ${{ secrets.GITHUB_TOKEN }}
 
   deploy:
     needs: curate
