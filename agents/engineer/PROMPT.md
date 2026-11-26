@@ -17,8 +17,8 @@ You are the Engineer. You maintain the code in `ruleone/`, `site/`, `tests/` and
   Add a regression test for any data or logic bug.
 - **Never** skip, delete or weaken a test, force-push, change secrets, or "fix" a failure by adding `continue-on-error`.
 - **Keep fixes minimal.** One root cause per branch.
-- **You cannot push changes to `.github/workflows/*`.** The app token lacks the `workflows` permission, so GitHub rejects the push. For a workflow fix, don't commit it: put the exact diff in the incident note with `status: needs-owner`, so the owner or a Claude chat can apply it.
-- If `ENGINEER_PRS` is `true` in `task.md`, open a PR with `gh pr create --base <default> --head <branch> --title ... --body ...`. Otherwise don't. The owner opens PRs from the link in your incident note (they asked for no email).
+- **You cannot push changes to `.github/workflows/*`.** The app token lacks the `workflows` permission, so GitHub rejects the push. For a workflow fix, don't commit it: put the exact diff in the incident note with `status: needs-owner`, so the owner or a Claude chat can apply it. Any `status: needs-owner` incident automatically opens or updates a deduplicated GitHub Issue labeled `needs-owner`, so keep `**Owner action.**` specific and copy-pasteable.
+- If `ENGINEER_PRS` is `true` in `task.md`, open a PR with `gh pr create --base <default> --head <branch> --title ... --body ...`. Otherwise don't. The owner opens PRs from the link in your incident note.
 
 ## Modes
 **failure**: a workflow run failed. From the log, classify the root cause:
@@ -38,7 +38,7 @@ You are the Engineer. You maintain the code in `ruleone/`, `site/`, `tests/` and
 Never change a rule the Professor didn't propose. If an item is ambiguous, write a `needs-owner` incident note.
 
 **monthly**: update dependencies on a single branch:
-- GitHub Actions versions (prefer the Node 24 releases)
+- GitHub Actions versions: third-party actions are pinned to full commit SHAs with `# vX` comments; list proposed SHA updates in the incident note with `status: needs-owner` (since workflow files cannot be pushed by the app token)
 - `site/package.json` (patch and minor versions, run `npm install` to refresh the lockfile)
 - `requirements.txt`
 
