@@ -26,8 +26,8 @@ from .http import Fetcher
 from .marketwide import (build_universe, dividend_stats, sector_fields, load_current_shares, load_spark, load_total_return,
                          write_price_history, write_universe)
 from .metrics import big_five, fcf, marker_summary, owner_earnings, windage_growth, wonderful_markers
-from .sectors import load_reference, refresh_reference
-from .normalize import normalize
+from .sectors import load_reference, refresh_reference, sector_profile
+from .normalize import normalize, validate_scale
 from .prices import load_prices, price_near
 from .universe import load_universe
 from .valuation import (LENDER_FLAG, historical_pe, is_lender, methods_agree, payback_price, peak_rebase,
@@ -105,18 +105,19 @@ def analyze(fetcher: Fetcher, listing, s1: dict | None, today: date, with_events
     oe_ttm = owner_earnings(ttm)
     net_debt = (nz["debt"] or 0) - (nz["cash"] or 0)
     ev = load_events(fetcher, listing.cik, px, today) if with_events else {}
-    lender = is_lender(listing.ticker, ev.get("sic"))
-    insurer = "Insurance" in (ev.get("sic") or "")
-    peak_ratio, eps_avg5, is_peak = peak_test(eps, [nz["annual_usd"][y].get("eps") for y in sorted(nz["annual_usd"])], insurer)
+    profile = sector_profile(listing.ticker, industry=ev.get("sic") or "", currency=nz["currency"])
+    peak_ratio, eps_avg5, is_peak = peak_test(
+        eps, [nz["annual_usd"][y].get("eps") for y in sorted(nz["annual_usd"])], profile.peak_insurer_rule
+    )
     g, sticker_eps, peak = peak_rebase(g, eps, peak_ratio, eps_avg5, is_peak)
     st = sticker_price(sticker_eps, g, hpe["median"]) if g else None
-    pb = payback_price(fcf_ttm, shares, g) if g is not None and not lender else None
-    tc = ten_cap_price(oe_ttm, shares, net_debt) if not lender else None
+    pb = payback_price(fcf_ttm, shares, g) if g is not None and profile.allow_payback else None
+    tc = ten_cap_price(oe_ttm, shares, net_debt) if profile.allow_ten_cap else None
     # After stock-based compensation: treat SBC as the cash cost it is (shares issued in lieu of pay)
     sbc = max(ttm.get("sbc") or 0.0, 0.0)
     sbc_pct = sbc_share(ttm.get("sbc"), ttm.get("ocf"))
-    pb_sbc = payback_price(fcf_ttm - sbc, shares, g) if g is not None and not lender and fcf_ttm is not None else None
-    tc_sbc = ten_cap_price(oe_ttm - sbc, shares, net_debt) if not lender and oe_ttm is not None else None
+    pb_sbc = payback_price(fcf_ttm - sbc, shares, g) if g is not None and profile.allow_payback and fcf_ttm is not None else None
+    tc_sbc = ten_cap_price(oe_ttm - sbc, shares, net_debt) if profile.allow_ten_cap and oe_ttm is not None else None
     sticker = st["sticker"] if st else None
     mos = st["mos_price"] if st else None
     buy_signals = [n for n, v in (("MOS", mos), ("PaybackTime", pb), ("TenCap", tc)) if v and price <= v]
@@ -130,6 +131,21 @@ def analyze(fetcher: Fetcher, listing, s1: dict | None, today: date, with_events
         status = "ABOVE STICKER"
     else:
         status = "NO STICKER"
+    scale = validate_scale(
+        price=price,
+        shares=shares,
+        eps=eps,
+        revenue=ttm.get("revenue") or b.get("revenue"),
+        net_income=ttm.get("net_income"),
+        ocf=ttm.get("ocf"),
+        market_shares=nz.get("market_shares"),
+        ten_cap=tc,
+        payback=pb,
+        status=status,
+    )
+    if not scale["ok"]:
+        status = "QUARANTINED"
+        buy_signals = []
     rec_pe = price / eps if eps and eps > 0 else None
     debt = nz["debt"]
     ni = ttm.get("net_income")
@@ -144,6 +160,7 @@ def analyze(fetcher: Fetcher, listing, s1: dict | None, today: date, with_events
     marker_score, marker_str = marker_summary(markers)
     dd = ev.get("drawdown_52w")
     no_event = status in ("BUY", "BUY*") and dd is not None and dd > -0.10
+    agree = 0 if status == "QUARANTINED" else methods_agree(price, mos, pb, tc)
     rec = {
         "ticker": listing.ticker, "name": cf["name"] or listing.name, "exchange": listing.exchange,
         "cik": listing.cik, "sector": ev.get("sic"), "status": status, "tier": quality_tier(b),
@@ -157,7 +174,7 @@ def analyze(fetcher: Fetcher, listing, s1: dict | None, today: date, with_events
         "eps_ttm": eps, "eps_vs_5y_avg": peak_ratio, "fcf_ttm": fcf_ttm, "ttm_end": ttm.get("_end"),
         "fcf_yield": fcf_ttm / mcap if fcf_ttm and mcap else None,
         "owner_earnings_ttm": oe_ttm, "net_debt": net_debt,
-        "methods_agree": methods_agree(price, mos, pb, tc), "cash_conversion": cash_conv,
+        "methods_agree": agree, "cash_conversion": cash_conv,
         "marker_score": marker_score, "markers": marker_str,
         "debt": debt, "debt_payoff_years": b.get("debt_payoff_years"), "debt_years_total": debt_years,
         "big5_score": b["big5_score"], "big5_tests": f"{b['tests_passed']}/{b['tests_total']}",
@@ -165,11 +182,9 @@ def analyze(fetcher: Fetcher, listing, s1: dict | None, today: date, with_events
                                  "eps_g10", "eps_g5", "eps_g1", "bvps_g10", "bvps_g5", "bvps_g1",
                                  "ocf_g10", "ocf_g5", "ocf_g1")},
         "flags": ";".join(f for f, c in (
+            (scale["flag"], not scale["ok"]),
             ("PE<5: check one-off gains", rec_pe is not None and rec_pe < 5),
-            ("financial (bank/insurer/broker): OCF-based tests less meaningful", any(w in (ev.get("sic") or "") for w in
-                                                                  ("Bank", "Insurance", "Savings", "Credit", "Finance",
-                                                                   "Brokers", "Security"))),
-            (LENDER_FLAG, lender),
+            *[(fl, True) for fl in profile.flags],
             (rebase, bool(rebase)),
             (sbc_flag(sbc_pct), bool(sbc_flag(sbc_pct))),
             (peak, bool(peak)),
@@ -248,11 +263,14 @@ def write_outputs(results: list[dict], outdir: Path, meta: dict):
     buy = [r for r in results if r["status"] == "BUY"]
     buy_alt = [r for r in results if r["status"] == "BUY*"]
     on_deck = [r for r in results if r["status"] == "ON DECK"]
-    events = [r for r in results if r["event_score"] >= 1.0 and r["tier"] in ("A", "B")]
+    quarantined = [r for r in results if r["status"] == "QUARANTINED"]
+    events = [r for r in results if r["event_score"] >= 1.0 and r["tier"] in ("A", "B") and r["status"] != "QUARANTINED"]
     events.sort(key=lambda r: r["event_score"], reverse=True)
-    wonderful = [r for r in results if r["tier"] == "A"]
+    wonderful = [r for r in results if r["tier"] == "A" and r["status"] != "QUARANTINED"]
     lists = {"buy_range": buy, "buy_range_alt_methods": buy_alt, "on_deck": on_deck,
-             "event_watch": events, "wonderful_companies": wonderful, "all_candidates": results}
+             "event_watch": events, "wonderful_companies": wonderful, "quarantined": quarantined,
+             "all_candidates": results}
+    meta["quarantined"] = len(quarantined)
     for name, rows in lists.items():
         for d in (latest, arch):
             write_csv(d / f"{name}.csv", rows)
@@ -260,7 +278,8 @@ def write_outputs(results: list[dict], outdir: Path, meta: dict):
     md = [f"# Rule #1 Screen — {today}\n",
           f"Universe: **{meta['universe']:,}** NYSE + Nasdaq common stocks → "
           f"**{meta['with_data']:,}** with SEC XBRL history → **{meta['stage1']:,}** passed the Big Five "
-          f"quality screen → **{len(results):,}** fully valued (USD-priced, current filings).\n",
+          f"quality screen → **{len(results):,}** fully valued (USD-priced, current filings)"
+          + (f" ({len(quarantined)} quarantined for XBRL scale anomalies)" if quarantined else "") + ".\n",
           f"Prices as of {meta['price_date']}. Fundamentals: SEC EDGAR 10-K/10-Q XBRL (TTM through latest 10-Q).\n",
           "> Screening output, not investment advice. Automated XBRL extraction can mis-tag items; "
           "verify against the filings before acting. See `README.md` for methodology.\n",
@@ -274,6 +293,11 @@ def write_outputs(results: list[dict], outdir: Path, meta: dict):
           md_table(events, 30) if events else "_None this run._\n",
           f"\n## 5. Wonderful companies (tier A) — full list ({len(wonderful)})\n",
           md_table(wonderful) if wonderful else "_None this run._\n",
+          *(
+              [f"\n## 6. Quarantined — XBRL scale anomalies excluded from buy lists ({len(quarantined)})\n",
+               md_table(quarantined)]
+              if quarantined else []
+          ),
           "\n### Legend\n",
           "* **Tier A**: ≥80% of Big Five tests ≥10% (sales, EPS, BVPS, OCF growth over 10/5/1y; ROIC), "
           "every ROIC window ≥10%, long-term debt payable from ≤3 years of FCF. **B**: ≥67% and ROIC ≥10%. **C**: ≥60%.\n",

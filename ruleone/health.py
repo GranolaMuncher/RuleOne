@@ -80,7 +80,8 @@ def coverage(rows: list[dict]) -> dict:
             "with_sector": share("sector"), "detailed_ttm": sum(1 for r in rows if r.get("detail") == "ttm"),
             "buy": sum(1 for r in rows if r.get("status") == "BUY"),
             "buy_alt": sum(1 for r in rows if r.get("status") == "BUY*"),
-            "on_deck": sum(1 for r in rows if r.get("status") == "ON DECK")}
+            "on_deck": sum(1 for r in rows if r.get("status") == "ON DECK"),
+            "quarantined": sum(1 for r in rows if r.get("status") == "QUARANTINED")}
 
 
 def site_checks(base: str, tickers: list[str]) -> list[dict]:
@@ -182,7 +183,8 @@ def markdown(r: dict) -> str:
              f"Screen run {r['screen_run']}. " + ("**Problems:** " + "; ".join(r["problems"]) if r["problems"] else "No problems found."), "",
              "## Data coverage", "",
              f"- Universe rows: {c['rows']:,} · with price {c['with_price']:.1%} · with Sticker {c['with_sticker']:.1%} · with sector {c['with_sector']:.1%}",
-             f"- Detailed (TTM) analyses: {c['detailed_ttm']} · BUY {c['buy']} · BUY* {c['buy_alt']} · ON DECK {c['on_deck']}", "",
+             f"- Detailed (TTM) analyses: {c['detailed_ttm']} · BUY {c['buy']} · BUY* {c['buy_alt']} · ON DECK {c['on_deck']}"
+             + (f" · QUARANTINED {c.get('quarantined', 0)}" if c.get("quarantined") else ""), "",
              "## Anomalies", "", "| Check | Count | New | Recurring | Sample |", "|---|---:|---|---|---|"]
     for k, v in r["anomalies"].items():
         lines.append(f"| {k.replace('_', ' ')} | {v['count']} | {', '.join(v['new'][:5]) or '–'} | "
