@@ -93,6 +93,72 @@ def normalize(fetcher: Fetcher, listing, cf: dict, today: date) -> dict | None:
         notes.append(f"EPS from {eps_source}")
     debt = total_debt(latest) or 0
     return {"currency": cur, "fx": fx, "share_factor": factor, "shares": shares, "eps": eps,
-            "eps_source": eps_source, "ttm": ttm, "latest": latest, "annual_usd": annual_usd,
+            "eps_source": eps_source, "market_shares": yf.get("quarterlyDilutedAverageShares"),
+            "ttm": ttm, "latest": latest, "annual_usd": annual_usd,
             "eps_by_end": {r["end"]: r["eps"] for r in annual_usd.values() if r.get("eps")},
             "debt": debt, "cash": latest.get("cash") or 0, "notes": notes}
+
+
+def validate_scale(
+    *,
+    price: float | None,
+    shares: float | None,
+    eps: float | None = None,
+    revenue: float | None = None,
+    net_income: float | None = None,
+    ocf: float | None = None,
+    market_shares: float | None = None,
+    ten_cap: float | None = None,
+    payback: float | None = None,
+    status: str | None = None,
+) -> dict:
+    """Cross-statement XBRL scale sanity check run before emitting buy signals.
+
+    Catches mixed-unit filings (thousands tagged as raw USD) that single-field heuristics miss:
+      - shares vs Yahoo's independent share count disagreeing by >=50x
+      - profitable filer with market cap < 2% of revenue (Nova / ATEX / AVAH class)
+      - net income disagreeing with EPS * shares by >=50x (ATEX / AVAH class)
+      - OCF >= 100x net income or OCF >= 5x market cap on a profitable filer (AIT class, where
+        both shares and net income are tagged in thousands while revenue and OCF are in full USD)
+      - Ten Cap or Payback > 20x price on a profitable, non-NO-STICKER row
+
+    Loss-making distressed companies (net_income < 0) are exempt from the market-cap and
+    cash-multiple checks so real distress isn't misclassified as an extraction bug.
+    """
+    reasons: list[str] = []
+    loss_maker = net_income is not None and net_income < 0
+    mcap = (price * shares) if (price and shares and price > 0 and shares > 0) else None
+
+    if shares and market_shares and shares > 0 and market_shares > 0:
+        ratio = max(shares / market_shares, market_shares / shares)
+        if ratio >= 50:
+            reasons.append(f"shares disagree with market share count by {ratio:.0f}x")
+
+    if mcap is not None and revenue and revenue > 50e6 and not loss_maker and mcap < 0.02 * revenue:
+        reasons.append("market cap < 2% of revenue on profitable filer")
+
+    if net_income and net_income > 0 and eps and eps > 0 and shares and shares > 0:
+        implied_ni = eps * shares
+        ni_ratio = max(implied_ni / net_income, net_income / implied_ni)
+        if ni_ratio >= 50:
+            reasons.append(f"net income disagrees with EPS x shares by {ni_ratio:.0f}x")
+
+    if net_income and net_income > 0 and ocf and ocf > 0 and revenue and revenue > 50e6:
+        if ocf / net_income >= 100:
+            reasons.append(f"OCF is {ocf / net_income:.0f}x net income (mixed XBRL units)")
+
+    if mcap is not None and ocf and ocf > 0 and revenue and revenue > 50e6 and not loss_maker:
+        if ocf / mcap >= 5.0:
+            reasons.append(f"OCF is {ocf / mcap:.1f}x market cap (likely share scale error)")
+
+    if price and price > 0 and status != "NO STICKER" and not loss_maker:
+        if ten_cap and ten_cap > 20 * price:
+            reasons.append(f"Ten Cap (${ten_cap:,.2f}) > 20x price")
+        if payback and payback > 20 * price:
+            reasons.append(f"Payback (${payback:,.2f}) > 20x price")
+
+    return {
+        "ok": not reasons,
+        "reasons": reasons,
+        "flag": f"scale_suspect: {'; '.join(reasons)}" if reasons else "",
+    }

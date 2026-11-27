@@ -20,8 +20,10 @@ from urllib.parse import quote
 
 from .http import Fetcher
 from .metrics import big_five, fcf, normalize_splits, owner_earnings, post_filing_split, sane_shares, windage_growth
+from .normalize import validate_scale
 from .prices import price_near
-from .valuation import LENDER_FLAG, historical_pe, is_lender, methods_agree, payback_price, sticker_price, ten_cap_price
+from .sectors import sector_profile
+from .valuation import historical_pe, methods_agree, payback_price, sticker_price, ten_cap_price
 
 SPARK_URL = "https://query1.finance.yahoo.com/v7/finance/spark?symbols={syms}&range={rng}&interval={iv}"
 DEI_URL = "https://data.sec.gov/api/xbrl/frames/dei/EntityCommonStockSharesOutstanding/shares/{period}.json"
@@ -326,10 +328,21 @@ def build_universe(universe: dict, frames: dict, detailed: list[dict], weekly: d
         elif row.get("div_special"):
             div_flag = "trailing dividend includes a special dividend"
         row.pop("div_special", None)
-        if is_lender(t, row.get("industry")):
-            row["payback_price"] = row["ten_cap_price"] = None
-            flags.append(LENDER_FLAG)
-            row["flags"] = ";".join(flags)
+        profile = sector_profile(
+            t,
+            sic=row.get("sic"),
+            industry=row.get("industry"),
+            sector=row.get("sector"),
+            currency=meta.get("currency") or "USD",
+            loc=loc,
+        )
+        if not profile.allow_payback:
+            row["payback_price"] = None
+        if not profile.allow_ten_cap:
+            row["ten_cap_price"] = None
+        for fl in profile.flags:
+            if fl not in flags:
+                flags.append(fl)
         if cik in quality_pass:
             row["status"] = status_of(row["price"], row["mos_price"], row["payback_price"],
                                       row["ten_cap_price"], row["sticker"])
@@ -337,7 +350,27 @@ def build_universe(universe: dict, frames: dict, detailed: list[dict], weekly: d
             # Rule #1 buys only wonderful businesses: below-value stocks that fail the
             # quality screen get a valuation label, not a buy signal.
             row["status"] = valuation_label(row["price"], row["mos_price"], row["sticker"])
-        row["methods_agree"] = methods_agree(row["price"], row["mos_price"], row["payback_price"], row["ten_cap_price"])
+        last_fy_row = years.get(b5.get("fy")) or {}
+        fy_shares = (row["market_cap"] / row["price"]) if row.get("market_cap") and row.get("price") else None
+        scale = validate_scale(
+            price=row.get("price"),
+            shares=fy_shares,
+            eps=row.get("eps"),
+            revenue=row.get("revenue"),
+            net_income=row.get("net_income"),
+            ocf=last_fy_row.get("ocf"),
+            ten_cap=row.get("ten_cap_price"),
+            payback=row.get("payback_price"),
+            status=row.get("status"),
+        )
+        if not scale["ok"]:
+            flags.insert(0, scale["flag"])
+            if row["status"] in ("BUY", "BUY*", "ON DECK", "BELOW MOS", "BELOW STICKER"):
+                row["status"] = "QUARANTINED"
+        row["flags"] = ";".join(flags)
+        row["methods_agree"] = 0 if row["status"] == "QUARANTINED" else methods_agree(
+            row["price"], row["mos_price"], row["payback_price"], row["ten_cap_price"]
+        )
         d = detail_by_ticker.get(t)
         if d:   # detailed TTM / ADR-normalised analysis wins
             for k in ("status", "tier", "market_cap", "sticker", "mos_price", "payback_price",

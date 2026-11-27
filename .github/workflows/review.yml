@@ -19,7 +19,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           ref: ${{ github.ref_name }}
       - id: secrets
@@ -35,16 +35,18 @@ jobs:
               echo "has_claude=true" >> "$GITHUB_OUTPUT"
             fi
           done
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
         with:
           python-version: "3.11"
       - run: pip install -r requirements.txt
-      - name: Refresh the knowledge index and scorecard
+      - id: prep
+        name: Refresh the knowledge index and scorecard
         run: |
           python -m ruleone.knowledge build
           python -m ruleone.scorecard record
           python -m ruleone.scorecard evaluate
-      - uses: anthropics/claude-code-action@v1
+          echo "commit_msg=Professor review $(date -u +%F)" >> "$GITHUB_OUTPUT"
+      - uses: anthropics/claude-code-action@4411a9e9b0283becf4b924f7bce360fd7756c78c # v1
         if: steps.secrets.outputs.has_claude == 'true'
         continue-on-error: true
         with:
@@ -58,12 +60,8 @@ jobs:
             --max-turns 120
             --allowedTools Read,Write,Edit,Glob,Grep,Bash(python3:*),Bash(date:*)
       - name: Commit
-        run: |
-          git config user.name "rule-one-bot"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add research/reviews research/scorecard knowledge/rule1 knowledge/index
-          if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
-          git commit -m "Professor review $(date -u +%F)"
-          git remote set-url origin "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${GITHUB_REPOSITORY}.git"   # claude-code-action removes the checkout login
-          git pull --rebase origin "${GITHUB_REF_NAME}"
-          git push origin "HEAD:${GITHUB_REF_NAME}"
+        uses: ./.github/actions/git-commit-push
+        with:
+          paths: research/reviews research/scorecard knowledge/rule1 knowledge/index
+          message: ${{ steps.prep.outputs.commit_msg }}
+          token: ${{ secrets.GITHUB_TOKEN }}

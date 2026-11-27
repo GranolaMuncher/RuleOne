@@ -13,10 +13,12 @@ from __future__ import annotations
 import csv
 import json
 from concurrent.futures import ThreadPoolExecutor
+from dataclasses import dataclass
 from datetime import date
 from pathlib import Path
 
 from .http import Fetcher
+from .valuation import LENDER_FLAG, is_lender
 
 SUBMISSIONS_URL = "https://data.sec.gov/submissions/CIK{cik:010d}.json"
 FIELDS = ["cik", "sic", "industry", "sector", "updated"]
@@ -68,6 +70,103 @@ def sic_to_sector(sic) -> str:
         if lo <= code <= hi:
             return sector
     return "Other"
+
+
+FINANCIAL_KEYWORDS = ("Bank", "Insurance", "Savings", "Credit", "Finance", "Brokers", "Security")
+LENDER_SICS = {6141, 6153, 6159, 6162, 6163}
+FUND_BDC_SICS = {6722, 6726}
+FINANCIAL_FLAG = "financial (bank/insurer/broker): OCF-based tests less meaningful"
+REIT_FLAG = "REIT: evaluate with FFO/AFFO rather than GAAP EPS"
+FUND_BDC_FLAG = "fund/BDC: Payback and Ten Cap n/a"
+
+
+@dataclass(frozen=True)
+class SectorProfile:
+    """Up-front valuation routing derived from SIC, industry, sector and filer location."""
+    cohort: str
+    is_lender: bool
+    is_bank: bool
+    is_insurer: bool
+    is_financial: bool
+    is_reit: bool
+    is_fund_bdc: bool
+    is_foreign: bool
+    allow_payback: bool
+    allow_ten_cap: bool
+    peak_insurer_rule: bool
+    flags: tuple[str, ...]
+
+
+def sector_profile(
+    ticker: str | None = "",
+    sic: str | int | None = "",
+    industry: str | None = "",
+    sector: str | None = "",
+    currency: str = "USD",
+    loc: str = "",
+) -> SectorProfile:
+    """Classify a company once before valuation runs so sector exceptions aren't scattered."""
+    try:
+        code = int(sic) if sic not in (None, "") else None
+    except (TypeError, ValueError):
+        code = None
+    ind = industry or ""
+    sec = sector or (sic_to_sector(code) if code is not None else "")
+
+    lender = is_lender(ticker, ind) or (code in LENDER_SICS)
+    bank = not lender and (
+        (code is not None and 6020 <= code <= 6036)
+        or any(w in ind for w in ("Bank", "Savings")) and "Mortgage Bankers" not in ind
+    )
+    insurer = (code is not None and 6311 <= code <= 6411) or ("Insurance" in ind)
+    reit = code == 6798 or ("Real Estate Investment Trust" in ind)
+    fund_bdc = sec == "Funds & BDCs" or (code in FUND_BDC_SICS)
+    financial = (
+        lender or bank or insurer
+        or (code is not None and 6000 <= code <= 6499)
+        or any(w in ind for w in FINANCIAL_KEYWORDS)
+    )
+    foreign = (bool(currency) and currency != "USD") or (bool(loc) and not loc.startswith("US"))
+
+    if lender:
+        cohort = "lender"
+    elif bank:
+        cohort = "bank"
+    elif insurer:
+        cohort = "insurer"
+    elif reit:
+        cohort = "reit"
+    elif fund_bdc:
+        cohort = "fund_bdc"
+    elif financial:
+        cohort = "broker_financial"
+    else:
+        cohort = "standard"
+
+    flags: list[str] = []
+    if financial:
+        flags.append(FINANCIAL_FLAG)
+    if lender:
+        flags.append(LENDER_FLAG)
+    if reit:
+        flags.append(REIT_FLAG)
+    if fund_bdc:
+        flags.append(FUND_BDC_FLAG)
+
+    return SectorProfile(
+        cohort=cohort,
+        is_lender=lender,
+        is_bank=bank,
+        is_insurer=insurer,
+        is_financial=financial,
+        is_reit=reit,
+        is_fund_bdc=fund_bdc,
+        is_foreign=foreign,
+        allow_payback=not (lender or fund_bdc),
+        allow_ten_cap=not (lender or fund_bdc),
+        peak_insurer_rule=insurer,
+        flags=tuple(flags),
+    )
 
 
 def load_reference(path: Path) -> dict[int, dict]:
