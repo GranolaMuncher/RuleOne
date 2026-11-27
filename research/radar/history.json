@@ -321,6 +321,13 @@
  ],
  "AX": [
   {
+   "date": "2026-11-27",
+   "verdict": "WATCH",
+   "headline": "8-K item 5.02 officer/director change, details unconfirmed",
+   "why": "Not flagged negative. Check whether the CEO, CFO or credit chief left; dossier triggers cover regulators and charge-offs.",
+   "sources": []
+  },
+  {
    "date": "2026-11-26",
    "verdict": "WATCH",
    "headline": "8-K item 5.02 officer/director change, details unconfirmed",
@@ -744,6 +751,13 @@
  ],
  "GOLD": [
   {
+   "date": "2026-11-27",
+   "verdict": "WATCH",
+   "headline": "Insider bought $5.7M and a 13D/A filed",
+   "why": "Confidence signal only; check who filed and why. ROIC-falling flag stands.",
+   "sources": []
+  },
+  {
    "date": "2026-11-26",
    "verdict": "WATCH",
    "headline": "Insider bought $5.7M and 13D/A filed",
@@ -972,6 +986,15 @@
   }
  ],
  "INTU": [
+  {
+   "date": "2026-11-27",
+   "verdict": "WATCH",
+   "headline": "-15% in 5 days; mean target cut 12%",
+   "why": "No sell trigger reported. Needs FY27 growth >=9% and no big stock deals; event check 6. Unchanged.",
+   "sources": [
+    "https://www.trefis.com/stock/intu/articles/628924/intuit-stock-has-one-thing-left-to-prove/2026-11-25"
+   ]
+  },
   {
    "date": "2026-11-26",
    "verdict": "WATCH",
@@ -1543,6 +1566,15 @@
  ],
  "MU": [
   {
+   "date": "2026-11-27",
+   "verdict": "NOISE",
+   "headline": "-15% in a day; TrendForce cuts 2027 memory forecasts",
+   "why": "Cyclical price on a peak-earnings screen flag; $32B customer commitments reported. Market-wide, not a moat change (METHOD 7).",
+   "sources": [
+    "https://finance.yahoo.com/markets/stocks/articles/micron-stocks-fall-4-53-172600974.html"
+   ]
+  },
+  {
    "date": "2026-11-26",
    "verdict": "NOISE",
    "headline": "-15% in a day, no company news",
@@ -1720,6 +1752,13 @@
  ],
  "NTES": [
   {
+   "date": "2026-11-27",
+   "verdict": "WATCH",
+   "headline": "-13% in 5 days, no news; Q4 games revenue is the test",
+   "why": "Q3 games revenue -1.7% is one of two quarters on the sell trigger. Price 99.85 vs MOS 73.79. Unchanged.",
+   "sources": []
+  },
+  {
    "date": "2026-11-26",
    "verdict": "WATCH",
    "headline": "-13% in 5 days, no news; Q4 games revenue is the test",
@@ -1864,6 +1903,15 @@
   }
  ],
  "ORCL": [
+  {
+   "date": "2026-11-27",
+   "verdict": "WATCH",
+   "headline": "52-week low, record CDS, banks selling its data-center loans",
+   "why": "Event check 5: the fix needs new debt; debt > 3y FCF flag. Closest to PROBLEM. Check debt and FCF in the next 10-Q.",
+   "sources": [
+    "https://247wallst.com/investing/2026/11/26/oracle-stock-dipped-under-100-as-banks-try-to-unload-its-data-center-loans/"
+   ]
+  },
   {
    "date": "2026-11-26",
    "verdict": "WATCH",
@@ -2063,6 +2111,15 @@
  ],
  "QFIN": [
   {
+   "date": "2026-11-27",
+   "verdict": "WATCH",
+   "headline": "-10% in a day after Q3; profit near RMB 417M",
+   "why": "Dossier trigger is net income below RMB 300M: not hit. Check Q4 volume guide, funders, regulators. Guidance unconfirmed.",
+   "sources": [
+    "https://finance.yahoo.com/markets/stocks/articles/qfin-holdings-inc-qfin-q3-032040654.html"
+   ]
+  },
+  {
    "date": "2026-11-26",
    "verdict": "WATCH",
    "headline": "-10% in a day after Q3 results",
@@ -2175,6 +2232,13 @@
   }
  ],
  "SANM": [
+  {
+   "date": "2026-11-27",
+   "verdict": "NOISE",
+   "headline": "-10% in a day; insider bought $149k",
+   "why": "No business news found; market move (METHOD 7).",
+   "sources": []
+  },
   {
    "date": "2026-11-26",
    "verdict": "NOISE",
@@ -2290,6 +2354,15 @@
  ],
  "SMCI": [
   {
+   "date": "2026-11-27",
+   "verdict": "WATCH",
+   "headline": "Nvidia halts server shipments to 4 SE Asian countries",
+   "why": "Event checks 3 and 5; debt > 3y FCF and cash-not-real flags. Check SE Asia revenue share. Unconfirmed beyond headlines.",
+   "sources": [
+    "https://finance.yahoo.com/technology/ai/articles/super-micro-computer-smci-faces-181532913.html"
+   ]
+  },
+  {
    "date": "2026-11-25",
    "verdict": "NOISE",
    "headline": "Down 32% in a month; no dossier sell trigger reported",
@@ -2375,13 +2448,6 @@
    "sources": [
     "https://247wallst.com/investing/2026/10/30/dell-sinks-11-as-intels-warning-on-pc-slump-and-memory-shortage-hits-hardware-stocks-hp-tumbles-9-hewlett-packard-enterprise-and-super-micro-fall-7/"
    ]
-  },
-  {
-   "date": "2026-10-23",
-   "verdict": "WATCH",
-   "headline": "-9% in 5 days to $31.63, just under MOS $32.40",
-   "why": "Cash-quality and debt markers unchanged, so event checks 5 and 6 still fail. Check cash flow next report.",
-   "sources": []
   }
  ],
  "SMID": [
@@ -2490,6 +2556,13 @@
   }
  ],
  "TPL": [
+  {
+   "date": "2026-11-27",
+   "verdict": "WATCH",
+   "headline": "-9% in 5 days after $3B all-stock EagleRock deal",
+   "why": "Large stock-financed deal; check price paid and moat. Target cut 28%. Above sticker.",
+   "sources": []
+  },
   {
    "date": "2026-11-26",
    "verdict": "WATCH",
@@ -2649,6 +2722,15 @@
   }
  ],
  "URBN": [
+  {
+   "date": "2026-11-27",
+   "verdict": "WATCH",
+   "headline": "-10% after record quarter; comps short, holiday caution",
+   "why": "Above sticker, context only. Check comps and guidance (8-K 8.01).",
+   "sources": [
+    "https://www.fool.com/investing/2026/11/25/why-urban-outfitters-stock-crashed-on-wednesday/"
+   ]
+  },
   {
    "date": "2026-11-26",
    "verdict": "WATCH",
