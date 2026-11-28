@@ -1,15 +1,15 @@
-{"date": "2026-11-21",
- "summary": "Sixteen dossiers exist and none is a buy; ADBE, NTES, CARG, DECK and INTU fell, but each is still a story question. The Professor found two majors (NMIH and PGR, tranche 1 above the dossier's own Sticker), and Radar's one PROBLEM is NRDS. BRBR, FUTU and NTES join the watchlist for a refresh.",
+{"date": "2026-11-28",
+ "summary": "Seventeen dossiers exist and none is a buy: fourteen WATCH, SMCI AVOID, OPFI and QFIN TOO HARD. Big falls in INTU, NTES, ADBE and ORCL are story questions, and only CARG sits under its tranche 1 with the story still open. The Professor found one major (KNSL tranche 1 above its own Sticker) and Radar has no PROBLEM.",
  "decisions": [
-  {"ticker": "CARG", "question": "Wait for the 10-Q read before any tranche 1 at $34?", "why": "Price $31.80 is under tranche 1, but users are down 5%, Q4 growth is slowing and tranche 2 rests on a rejected Sticker.", "link": "/rulers/CARG/"},
-  {"ticker": "NTES", "question": "Wait for Q4 games revenue before tranche 1 at $98?", "why": "Price $99.85 is about at tranche 1, but games revenue fell for a quarter; Q4 is the test of the first must-stay-true.", "link": "/rulers/NTES/"},
-  {"ticker": "NMIH", "question": "If you hold NMIH or PGR, keep holding until the analyst resets tranche 1?", "why": "Professor majors: NMIH tranche 1 $24 is above its $19.8 Sticker; PGR $110 is above its $95 Sticker.", "link": "/rulers/NMIH/"},
-  {"ticker": "INTU", "question": "Wait for the 10-Q to confirm the growth guide before treating the fall as fear?", "why": "Down 14% on Q1; reported guide 8-9% is under the 9%+ must-stay-true, but sources conflict. Price $270.44 vs tranche 1 $192.", "link": "/rulers/INTU/"}
+  {"ticker": "CARG", "question": "Wait for the 10-Q read before any tranche 1 at $34?", "why": "Price $33.04 is under tranche 1, but users are down 5%, Q4 growth is slowing and event checks 1-2 fail.", "link": "/rulers/CARG/"},
+  {"ticker": "NTES", "question": "Wait for Q4 games revenue before tranche 1 at $98?", "why": "Q3 games revenue fell 1.7%, quarter one of two on the sell trigger; price $99.85 is about at tranche 1.", "link": "/rulers/NTES/"},
+  {"ticker": "KNSL", "question": "If you hold it, keep holding above $285 until the analyst resets tranche 1?", "why": "Professor major: tranche 1 $160 is above the $110 rule Sticker. Price $416; trim only above Sticker with a better home.", "link": "/rulers/KNSL/"},
+  {"ticker": "LULU", "question": "Wait until after the 3 Dec report before acting on the founder's board challenge?", "why": "Price $108 vs tranche 1 $90; the CEO-turnover trigger is not met and the Q3 gross margin is unread.", "link": "/rulers/LULU/"}
  ],
  "actions": [
-  {"ticker": "CARG", "action": "review story", "reason": "Under tranche 1 $34 but traffic is falling; 10-Q unread."},
-  {"ticker": "NTES", "action": "review story", "reason": "About at tranche 1 $98; games revenue fell a quarter, Q4 is the test."},
-  {"ticker": "ADBE", "action": "hold", "reason": "$217.71 vs tranche 1 $190; the fall is fear, new CEO starts 1 Dec."},
-  {"ticker": "NMIH", "action": "review story", "reason": "Professor major: tranche 1 above the rule Sticker; price $38.41."},
-  {"ticker": "PGR", "action": "hold", "reason": "$231.39 vs tranche 1 $110; tranche 1 exceeds its own Sticker."}
+  {"ticker": "CARG", "action": "review story", "reason": "3% under tranche 1 but traffic is falling and the 10-Q is unread."},
+  {"ticker": "KNSL", "action": "pass", "reason": "$416 vs tranche 1 $160; Professor major on tranche 1."},
+  {"ticker": "NTES", "action": "review story", "reason": "About at tranche 1; Q4 games revenue is the test."},
+  {"ticker": "INTU", "action": "review story", "reason": "-13% on the Credit Karma cut; no trigger; above an 8%-growth Sticker."},
+  {"ticker": "LULU", "action": "review story", "reason": "Reports 3 Dec at $108 vs tranche 1 $90; founder board challenge."}
  ]}
