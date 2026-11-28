@@ -47,6 +47,13 @@
  ],
  "ADBE": [
   {
+   "date": "2026-11-28",
+   "verdict": "NOISE",
+   "headline": "Black Friday forecasts and an analyst note only",
+   "why": "No dossier item touched.",
+   "sources": []
+  },
+  {
    "date": "2026-11-21",
    "verdict": "WATCH",
    "headline": "-9% in 5 days, no company news; $217.71 vs MOS $268.65",
@@ -987,6 +994,15 @@
  ],
  "INTU": [
   {
+   "date": "2026-11-28",
+   "verdict": "WATCH",
+   "headline": "-13% in 5 days; target cut 12%, no trigger news",
+   "why": "Needs FY27 growth >=9% and no big stock deals; event check 6. Unchanged.",
+   "sources": [
+    "https://www.trefis.com/stock/intu/articles/629369/which-line-in-intuit-s-quarter-did-the-market-sell/2026-11-27"
+   ]
+  },
+  {
    "date": "2026-11-27",
    "verdict": "WATCH",
    "headline": "-15% in 5 days; mean target cut 12%",
@@ -1321,6 +1337,15 @@
  ],
  "LULU": [
   {
+   "date": "2026-11-28",
+   "verdict": "WATCH",
+   "headline": "Founder Chip Wilson (~8%) launches public board challenge",
+   "why": "Dossier trigger (more CEO turnover) not met. Jefferies flags markdown/margin risk. Check proxy filings and Q3 gross margin; event check 6 (moat intact).",
+   "sources": [
+    "https://finance.yahoo.com/markets/stocks/articles/lululemon-athletica-lulu-founder-chip-181455378.html"
+   ]
+  },
+  {
    "date": "2026-10-24",
    "verdict": "NOISE",
    "headline": "New board director; 8-K 5.02",
@@ -1566,6 +1591,13 @@
  ],
  "MU": [
   {
+   "date": "2026-11-28",
+   "verdict": "NOISE",
+   "headline": "+3% rebound after -8% in 5 days",
+   "why": "Cyclical price, peak-earnings flag; market-wide (METHOD 7).",
+   "sources": []
+  },
+  {
    "date": "2026-11-27",
    "verdict": "NOISE",
    "headline": "-15% in a day; TrendForce cuts 2027 memory forecasts",
@@ -1751,6 +1783,13 @@
   }
  ],
  "NTES": [
+  {
+   "date": "2026-11-28",
+   "verdict": "WATCH",
+   "headline": "+6% bounce after -10%; 6-K filed, content unconfirmed",
+   "why": "Q4 games revenue is the test (Q3 -1.7%, one of two quarters on the trigger). Unchanged.",
+   "sources": []
+  },
   {
    "date": "2026-11-27",
    "verdict": "WATCH",
@@ -2111,6 +2150,15 @@
  ],
  "QFIN": [
   {
+   "date": "2026-11-28",
+   "verdict": "WATCH",
+   "headline": "Class-action claims surface after Q3 drop; target cut 21%",
+   "why": "Profit ~RMB 417M is above the RMB 300M trigger; no regulator action seen. Check the claim's substance.",
+   "sources": [
+    "https://finance.yahoo.com/markets/stocks/articles/qfin-holdings-qfin-stock-may-001207792.html"
+   ]
+  },
+  {
    "date": "2026-11-27",
    "verdict": "WATCH",
    "headline": "-10% in a day after Q3; profit near RMB 417M",
@@ -2354,6 +2402,15 @@
  ],
  "SMCI": [
   {
+   "date": "2026-11-28",
+   "verdict": "WATCH",
+   "headline": "Nvidia halts shipments to 4 SE Asian countries; Asia is 6% of revenue",
+   "why": "Direct hit looks small, but one customer is 44% and the board reviews export transactions. Debt and cash flags stand. Event check 6.",
+   "sources": [
+    "https://247wallst.com/investing/2026/11/27/dell-super-micro-under-pressure-as-nvidia-halts-shipments-to-4-asian-countries/"
+   ]
+  },
+  {
    "date": "2026-11-27",
    "verdict": "WATCH",
    "headline": "Nvidia halts server shipments to 4 SE Asian countries",
@@ -2439,15 +2496,6 @@
    "headline": "-12% before earnings; dossier AVOID, no trigger hit",
    "why": "OCF, debt and margin sell triggers can only be tested at the report. $32.95 vs MOS $10.87. Read the Q1 margin.",
    "sources": []
-  },
-  {
-   "date": "2026-10-31",
-   "verdict": "WATCH",
-   "headline": "-8% with Dell/HP on Intel PC warning; at MOS",
-   "why": "Dossier AVOID: cash and debt markers still fail (check 5). No sell trigger hit. Next report ~11-09.",
-   "sources": [
-    "https://247wallst.com/investing/2026/10/30/dell-sinks-11-as-intels-warning-on-pc-slump-and-memory-shortage-hits-hardware-stocks-hp-tumbles-9-hewlett-packard-enterprise-and-super-micro-fall-7/"
-   ]
   }
  ],
  "SMID": [
@@ -2663,6 +2711,15 @@
   }
  ],
  "TTD": [
+  {
+   "date": "2026-11-28",
+   "verdict": "WATCH",
+   "headline": "Kokai lawsuit pressure in headlines",
+   "why": "Details unconfirmed. Check the allegation and Q4 retention.",
+   "sources": [
+    "https://finance.yahoo.com/markets/stocks/articles/trade-desk-ttd-stock-may-010855591.html"
+   ]
+  },
   {
    "date": "2026-11-21",
    "verdict": "NOISE",
