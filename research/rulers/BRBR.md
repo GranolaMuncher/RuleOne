@@ -2,83 +2,85 @@
 ticker: BRBR
 name: "BellRing Brands, Inc."
 verdict: WATCH
-confidence: 3
-entry: [7.0, 5.0, 3.5]
-trim: 20.0
-updated: 2026-10-24
-price_at_update: 9.55
-summary: "A branded protein-shake business with ROIC above 40% that has fallen 76% as margins collapsed and net debt reached ~3.8x guided EBITDA; the screen's prices use pre-squeeze cash flow, so wait for Q4 and the new CEO's FY27 plan."
+confidence: 2
+entry: [10.5, 9.4, 7.1]
+trim: 16.0
+updated: 2026-11-28
+price_at_update: 16.08
+summary: "A branded protein-shake business that has bounced about 70% off its October low after FY27 guidance (EBITDA $310-350M) but has withdrawn its long-term targets, is buying back no stock and carries ~$1.2B of debt; at $16.08 it is 53% above my tranche 1."
 ---
 # BRBR · BellRing Brands, Inc.
 
-> **Verdict: WATCH** (confidence 3/5) · price $9.55 on 2026-10-23 (+12% since the last update) · tranches $7.00 / $5.00 / $3.50 · trim above $20
-> Premier Protein is a real brand with ROIC of 34–46% and sales that grew from $1.0B (2020) to $2.3B (2025). But FY26 adjusted EBITDA is now guided to $275–295M (about a 12% margin, from 18% last year's Q4); leverage is guided to ~4x at year-end after a legal settlement payment [4], and $1.1B of debt is 5 years of TTM FCF (the screen's debt flag). The screen's $30 Payback and $15 Ten Cap use cash flow from before the squeeze. On trough margins the shares are roughly fairly priced, not cheap. Research, not advice.
+> **Verdict: WATCH** (confidence 2/5) · price $16.08 on 2026-11-27 · tranches $10.50 / $9.40 / $7.10 · trim above $16
+> Premier Protein is a real brand with ROIC of 33-46% and sales that grew from $1.0B (2020) to $2.4B (FY26). But FY26 adjusted EBITDA fell to $288.8M (12.0% margin, from $481.6M), Q4 adjusted gross margin was 20.1% (29.7% a year ago) as promotions bought volume, and the new CEO has withdrawn the 7-9% growth and 18-20% margin targets and plans to give up sales to repair margin in FY27 (sales guide $2.32-2.42B, EBITDA $310-350M) [1][2]. The stock has run from $7.33 (1 October) to $16.08, roughly the Street mean ($16.31) and the optimistic 10% case Sticker ($16.0). Rebuilt on the FY27 guide, the three methods give about $11-14 and I set tranche 1 at $10.50. Not cheap yet; the story has moved from compounder to margin repair. Research, not advice.
 
 ## R · Radar
-- Screen: BUY, tier B, rank 5.51, 3 methods agree, 76% below the 52-week high, marker score 0.50, flag "debt > 3 years of FCF". 1 insider buy ($0.02M, token). No gurus, no Radar items. Next report ~2026-11-03.
-- **Street:** 13 analysts, rating 2.07/5 (3 strong buy, 6 buy, 5 hold, 0 sell, 1 strong sell), targets $9 / $13.58 / $20 (as of 2026-10-24; the mean is down from $14.71 in two weeks, the low target cut from $10 to $9). Street EPS: −52% this year, +26% next. Signal: agree (the street and the screen both see cheap). The price is now only 6% above the lowest target ($9) and the street is still cutting. The street's mean is below the screen's MOS ($21.30) and I do not raise any price because of it. The street sees a margin trough; I can't confirm one.
+Screen: ON DECK, tier C, rank 2.59, 0 of 3 methods agree (price is above the Payback $13.84, MOS $12.11 and Ten Cap $4.24), 52% below the 52-week high, marker score 0.33, flags "SBC 19% of operating cash flow" and "debt > 3 years of FCF". One token insider buy ($0.02M). 8-K 2026-11-19, "other event": not opened (the Q4 release was 11-18). No gurus. Radar 11-21: WATCH, "+42% in 5 days on Q4 beat"; the dossier trigger (FY27 EBITDA guide below $275M) is **not tripped**: the guide is $310-350M. Next report ~2027-01-27. No InvestED notes.
+**Street:** 13 analysts, rating 2.07/5 (3 strong buy / 6 buy / 5 hold / 0 sell / 1 strong sell), targets $10 / $16.31 / $20 (as of 2026-11-25; the mean rose from $13.35 on 11-11, a +22% revision after the print). EPS growth +35% this year (rebound from FY26's $1.25) and +14% next. Signal `mixed`. The price ($16.08) is level with the mean target, so the Street sees the rebound as priced. I give targets no value; my 8% growth and tranches are not raised because they went up.
 
 ## U · Understand
 - **The business in one sentence:** BellRing sells ready-to-drink protein shakes and powders (Premier Protein, Dymatize) mostly through big retailers such as Costco, Walmart and Sam's Club.
-- Money: FY25 sales $2.32B (+16%). FY26 Q3 sales +4% [1][2]. Segment and customer concentration: not confirmed this run; retail concentration (Costco and Walmart) is a known risk, to be checked in the 10-K. Rivals: Fairlife (Coca-Cola), Muscle Milk, Ensure/Boost, private-label protein shakes.
-- Weather: consumer staples, protein demand tailwind (including GLP-1 users), dairy-protein costs, freight, tariffs, and trade spending to keep retail shelf space [2].
-- **Circle of competence: 3/5.** Simple product. Still to learn: contract terms and customer shares, the cost of milk protein, why margin fell about six points.
+- Money: FY26 (to 30 Sep) net sales $2,398.4M (+3.5%); Q4 $692.0M (+6.8%), volume +14.9%, price/mix −8.1%; Premier volume +16.5%, price/mix −8.6% [1][2]. Segment and customer concentration: not confirmed this run (retail concentration is a known risk; 10-K not read). Rivals: Fairlife (Coca-Cola), Muscle Milk, Ensure/Boost, private-label protein shakes.
+- Weather: consumer staples, protein demand tailwind (category growing at a high-single-digit rate, per management), dairy-protein costs (high-single-digit commodity inflation, proteins only about 70% hedged), freight, tariffs, and trade spending to keep shelf space [2].
+- **Circle of competence: 3/5.** Simple product. Still to learn: contract terms and customer shares, minimum-volume payments to co-manufacturers, why margin fell about nine points.
 
 ## L · Love (moat and management)
-- **Moat:** brand and shelf position, with scale in co-manufacturing. Replication test: a giant such as Coca-Cola (Fairlife) already competes; private label is cheaper. Disappears test: shoppers would notice, but could switch. Pricing power: untested. The company plans double-digit price rises on Premier Protein in FY27 [2]; if volume holds, that is evidence, if not, it is a warning. ROIC (`history_usd`): 30.6% (2022) → 46.3% (2024) → 42.4% (2025), well above 10%, but based on a small equity base.
-- **Management:** spun out of Post in 2022; debt grew to $1.08B (2025) from $0.83B (2024) while 2025 shares fell 128.5M from 132.3M; the screen's share count is ~118M. A new president and CEO, Mike Axelrod, joined shortly before the Q3 call [2]. Proxy, buyback prices and insider buying: not found (one $0.02M buy is token). FCF $225M TTM (screen) vs net debt $1,085M.
+- **Moat:** brand and shelf position, with scale in co-manufacturing. Replication test: a giant such as Coca-Cola (Fairlife) already competes; private label is cheaper. Disappears test: shoppers would notice, but could switch. Pricing power: **not shown, and the evidence is against it so far.** Q4 volume +15% came with price/mix −8%, so promotions bought the volume; management plans a low-double-digit shake price rise in FY27 and assumes elasticity above 1 in every scenario (volume falls more than price rises) and continued share loss [2]. ROIC (`history_usd`): 30.6% (2022), 40.5% (2023), 46.3% (2024), 42.4% (2025), 33.4% (FY26): high but falling, on a small equity base.
+- **Management:** spun out of Post in 2022. New president and CEO Mike Axelrod; a new CFO (Travis Leonard) starts 1 December [1][2]. FY26 EBITDA guidance was cut on every call, from $425-440M to $275-295M, and the actual ($288.8M) landed inside the last range. Shares: 134.1M (2023) to about 117.6M now; treasury stock rose $134M in FY26 (buybacks not described in the release), but buybacks are now **paused for deleveraging** [2]. Debt: the release shows long-term debt $1,045.6M and cash $20.1M; the screen's total debt is $1,190M and net debt $1,169.9M; I cannot reconcile the ~$144M gap (current portion or leases, not found), so I use the screen's higher net debt. Management says net leverage is 3.6x (target below 3x in FY27); on $1,170M ÷ $288.8M I get 4.05x, so their 3.6x is probably long-term debt only. Interest FY26 $80.0M [1]. Proxy and insider data: not read.
 - **Values:** nothing to flag; protein food products.
-- Would I buy the whole company at this price? **Maybe.** Equity ~$1.0B plus net debt ~$1.1B is ~$2.1B enterprise value, about 7.3x guided FY26 EBITDA (midpoint $285M), a fair price for a margin-hit brand, not a bargain.
+- **Would I buy the whole company at this price?** Equity $1.89B plus net debt $1.17B is about $3.06B enterprise value, about 9.3x FY27 guided EBITDA (midpoint $330M) and 10.6x FY26's. For a brand whose volume is bought with promotion and whose guide gives up share: no, not at $16. Maybe at the ladder.
 
 ## E · Event
-- What happened: Q3 FY26 (4 Aug): adjusted EBITDA margin came in below guidance, so the full-year outlook was cut to adjusted EBITDA of $275–295M (~12% margin); Q4 expected flat in sales with ~10% margin on inventory-related items, freight, tariffs and trade spending [2][3]. Detail from the call [4]: Premier shake volume +3% but price/mix −2%; adjusted gross margin 27.7% vs 35.1% a year earlier; a $10M reserve on excess bottled-shake inventory (180 bp), freight (140 bp for H2) and protein costs and tariffs (80 bp for the year); net leverage 3.2x at the quarter end, about 4x at year-end including a "sizable" legal settlement due in Q4 (the Joint Juice class actions, ~$90M in settlements approved in May 2026 across all defendants; BellRing's share: not found) [4][5]. A double-digit Premier price rise and further powder pricing start in FY27 Q1, with management expecting elasticity "slightly greater than one" [4]: volume will fall by about as much as price rises, so pricing power is not yet shown. CEO change. 2027 guidance comes with the Q4 call (November).
+- **What happened:** Q4 FY26 (18 Nov): net sales $692.0M (+6.8%), net earnings $35.6M ($0.31), adjusted EBITDA $66.4M (9.6% margin, from $117.4M), including about $16M of inventory charges ($8M slow-moving reserve, $8M of trade spend to clear bottle stock; $37M for the year) [1]. FY26: EPS $1.25, operating cash flow $126.0M (from $260.6M), free cash flow $116.6M. FY27 guide: net sales $2.32-2.42B (−3% to +1%), adjusted EBITDA $310-350M (about 14%), capex $3M; no EPS, interest or cash-flow guide; long-term algorithm withdrawn, a new one promised on the Q2 FY27 call [1][2]. Leverage 3.6x (management basis), better than the ~4x feared. Risks named: elasticity, a key retailer's promotions not agreed after the price rise, co-manufacturer minimum payments, protein hedging, CFO change [2]. The stock rose from its $7.33 low on 1 October; the cause of the late-November +42% week is not specified by the sources I found beyond the print.
 - Event checks (METHOD 7):
-  1. Known: ✔ margin squeeze and a new CEO.
+  1. Known: ✔ margin squeeze, promotions, new CEO strategy.
   2. Easy to find: ✔.
-  3. Needs at least a year: ✔.
+  3. Needs at least a year: ✔ FY27 is explicitly a rebuild year.
   4. Resolves within ~3 years: ? depends on pricing sticking and costs easing.
-  5. No new debt needed: ✔ operations fund themselves, but existing debt limits any buyback.
-  6. You would own it for life: ? the brand is strong, the economics are in doubt.
-- **Event or problem?** A **possible event** (cost and mix squeeze at a good brand), but the debt, the CEO change and untested pricing power stop me calling it one yet. Not cheap at a high, so no value-trap flag.
+  5. No new debt needed: ✔ no new debt, but $1.17B of existing debt and buybacks paused.
+  6. You would own it for life: ✘ for now: long-term targets withdrawn and share loss planned.
+- **Event or problem?** **Leaning problem / changed story.** A compounder that grew 7-9% at 18-20% margins is now a business giving up volume to repair 12-14% margins under a new CEO and CFO. If FY27 hits the guide it could look like an event in hindsight, but I cannot call it one yet, and the debt is the reason this is not simply "AVOID": cash flow covers it (about $200M of FY27 free cash flow on my estimate) while it stays high.
 
 ## R · Reduce basis (tranches only, no options)
+Corrected prices on FY27 guide midpoint (EBITDA $330M; interest $80M, tax ~$48M, capex $3M: derived, interest and tax not guided): free cash flow about $200M, owner earnings (FCF plus tax) about $248M. Shares 117.6M.
 | Tranche | Price | Basis | Status |
 |---|---|---|---|
-| 1 | $7.00 | Between the two trough Ten Caps below ($4.7 on FCF, $8.6 on owner earnings) and a rebased Sticker of ~$6.9; judgement, not arithmetic | Not yet (price $9.55) |
-| 2 | $5.00 | Trough Ten Cap: FCF ~$170M (derived: EBITDA $285M less ~$65M interest (unconfirmed), ~$45M tax, ~$5M capex); (10×$170M − $1.14B year-end net debt, ~4x guided EBITDA)/118M ≈ $4.7; on the method's owner-earnings convention (FCF plus ~$45M tax = $215M): (10×$215M − $1.14B)/118M ≈ $8.6 | Not triggered; the stock's price is above this |
-| 3 | $3.50 | trough case with a further 15% EBITDA cut | Not triggered |
-
-The screen's $30.10 / $21.30 / $15.09 plan uses TTM owner earnings ($287M) and 15% growth; with EBITDA at $285M before interest, those aren't reached. Equal dollar tranches; keep dry powder for a further ~50% fall. **Stop buying above $7. Trim above $20** (about a recovery to 15% margins).
+| 1 | $10.50 | Sticker at 8%: $1.25 × 2.159 × P/E 16 ÷ 4.046 = $10.7; Ten Cap on owner earnings (10 × $248M − $1,170M) ÷ 117.6M = $11.1; Payback, 8 years of $200M flat ÷ 117.6M = $13.6. Two of the three sit at or above $10.50 | Not triggered (price $16.08, 53% above) |
+| 2 | $9.40 | Ten Cap at the low end of the guide: EBITDA $310M, owner earnings about $227M: (2,270 − 1,170) ÷ 117.6 = $9.4 | Not triggered |
+| 3 | $7.10 | Ten Cap on FCF at the midpoint: (10 × $200M − $1,170M) ÷ 117.6M = $7.1 (about the 1 October low of $7.33) | Not triggered |
+The screen's plan ($13.84 / $12.11 / $4.24) is TTM-based with 12.3% growth: not used, and it now shows 0 methods agreeing. Old tranches ($7 / $5 / $3.50) were built on a stale Street EPS of −52%; actual FY26 EPS was $1.25, so I rebuilt them on the FY27 guide. Equal dollar tranches; keep dry powder for a further ~50% fall, which a leveraged name can do. **Stop buying above $10.50. Trim above $16** (the 10% Sticker, $1.25 × 2.594 × 20 ÷ 4.046 = $16.0, the optimistic case; the price is at it now, so this is a crowded rebound, not a bargain). The rule Sticker is $24.2 (12.3%), shown only as the most optimistic case: FY27 sales are guided flat to down.
 
 ## S · Story
-- **Thesis:** a leading protein-shake brand has a temporary margin squeeze. Price rises and easing costs bring EBITDA back toward $350M+, debt falls, and the equity is worth well above today's price.
-- **Three things that must stay true:** (1) Premier Protein volume holds after double-digit price rises; (2) key retailers keep the shelf space; (3) net debt/EBITDA falls below 3x within two years.
-- **Inversion:** bear case: Fairlife and private label take the category, retailers push back on price, and the 12% margin is the new normal with $1.1B of debt. Rebuttal: ROIC and growth history show real demand. Concession: pricing power hasn't been proven since the squeeze.
-- **Sell triggers (if owned):** FY27 EBITDA guide below $275M; Premier volume down after the price rise; net debt above 4x EBITDA; loss of a top-two retail customer; debt-funded buybacks.
+- **Thesis:** a leading protein-shake brand takes a deliberate year of margin repair; if price rises stick, promotions fall and protein costs hold, EBITDA of $310-350M turns into about $200M of free cash flow, debt falls below 3x EBITDA, and the equity is worth well above the ladder.
+- **Three things that must stay true:** (1) Premier volume falls by no more than the planned elasticity after the FY27 price rise; (2) key retailers keep shelf space and promotions are agreed; (3) net debt/EBITDA falls below 3x (management basis) within FY27.
+- **Inversion:** bear case: Fairlife and private label take the category, retailers push back on price, volume bought with Q4 promotions does not return, the 12-14% margin is the new normal and $1.17B of debt (4x EBITDA by my count) leaves no room. The guide has already been cut on every call this year. Concession: pricing power has not been shown; I cannot rebut this until two quarters of post-price-rise data.
+- **Sell triggers (if owned):** FY27 EBITDA guide cut below $275M; Premier volume down more than 10% after the price rise; net debt above 4x EBITDA; loss of a top-two retail customer; debt-funded buybacks; a new long-term framework (Q2 FY27 call) below 12% EBITDA margin.
 
 ## Markers
-- ? `roic_consistent`: no 10-year series; ROIC ≥10% in every year available (2018–25). Likely ✔.
-- ✔ `roic_not_falling`: 3-year average is 125% of the 10-year average.
-- ? `growth_coherent`: not enough years.
-- ✔ `margin_stable`: spread 1.9 points over the available history. **Caution:** the latest quarters have fallen, so this will probably fail next year.
-- ✘ `fcf_margin`: 9.6% vs 10%. Confirmed, borderline.
-- ✔ `cash_real`: 1.31.
-- ✘ `low_debt`: 5.0 years of FCF. Confirmed: the main weakness.
-- ✘ `no_dilution`: the +27% share growth reflects the 2022 spin-off, not ongoing issuance. Override: partly ✔ since 2023 (134M → 128M).
-- ? `predictable`: revenue rose every year shown (1.0).
-- ? `recession_tested`: no 2020 data (pre-spin).
+- ✔ `roic_consistent`: ROIC at or above 10% in every year with data (2018-FY26, nine years; screen 1.0 but pass unknown); confirmed likely ✔, pre-spin years are carve-out figures.
+- ✔ `roic_not_falling`: 3-year average 1.19x the 10-year average, but the latest year (33.4%) is down from 46.3% in 2024.
+- ? `growth_coherent`: not enough years; FY26 sales +3.5% against EPS −26% and OCF −52% do not move together.
+- ✘ `margin_stable`: failed (screen 2.8-point spread). Adjusted gross margin 24.7% in FY26 and 20.1% in Q4, against 29.7% a year earlier. Confirmed: pricing power is the question.
+- ✘ `fcf_margin`: 4.9% (FCF $116.6M on $2,398M); a working-capital swing explains part (OCF fell from $261M to $126M), but I keep ✘. FY27 estimate ~8%.
+- ✔ `cash_real`: 0.79 (barely above 0.75).
+- ✘ `low_debt`: 10.2 years of FCF on TTM; about 6 years on my FY27 estimate. Confirmed: the main weakness.
+- ✘ `no_dilution`: the +24% reading (screen) comes from the 2022 spin. Override: partly ✔ since 2023 (134.1M to 117.6M).
+- ? `predictable`: revenue rose every year shown (eight years only).
+- ? `recession_tested`: no 2020 data (pre-spin); sales grew in 2020.
+Marker score 0.33 (screen). Below 6 of 10 is "too hard unless there is a specific reason" (MARKERS); the reason here is the brand's ROIC, so I stay WATCH at confidence 2.
 
 ## Numbers
 | Item | Screen | My view |
 |---|---|---|
-| Sticker / MOS | $42.60 / $21.30 | Not reached: assumes 15% growth; EPS is falling this year |
-| Payback | $30.10 | Based on TTM FCF $225M; trough FCF is lower |
-| Ten Cap | $15.09 | ≈ $5 on trough FCF (see above) |
-| Windage growth | 15% | Street: −52% this year, +26% next: cut to ~8% on trough EPS. Rebased Sticker: FY26 EPS ≈ $0.81 (1.68 × 0.48, derived from Street) × 1.08^10 = $1.75 × P/E 16 (2× growth) = $28 ÷ 4.046 ≈ **$6.9**, MOS ≈ $3.5 |
-| P/E vs 10-yr median | 6.0 vs 32.9 | Median is inflated by early years; TTM EPS $1.42 will fall |
-| Owner earnings | $286.6M | Before FY26 margin cut |
-| Net debt | $1,085M | ≈ 3.8x guided EBITDA (midpoint); ~4x at year-end after the settlement [4] |
-| Cash conversion | 1.31 | |
+| Sticker / MOS | $24.23 / $12.11 (12.3% growth, P/E 24.6) | **$10.7 at 8%** (P/E 16); MOS $5.3; $16.0 at 10% (optimistic); $24.2 is the rule case from history and Street's lowest year (+14%) but FY27 sales are guided flat, so I do not use it |
+| Payback | $13.84 (TTM FCF $116.6M, 12.3% growth) | $13.6: 8 years of FY27 FCF ~$200M flat (derived) |
+| Ten Cap | $4.24 (TTM owner earnings $166.9M) | $11.1 on FY27 owner earnings ~$248M; $9.4 at the low guide; $7.1 on FCF |
+| Windage growth | 12.3% | 8%: sales guide −3% to +1%; the +35% Street EPS for this year is a rebound from a low base, not a growth rate |
+| P/E vs 10-yr median | 12.9 vs 30.5 | median inflated by early years; TTM EPS $1.25 confirmed [1] |
+| Owner earnings | $166.9M | about $248M FY27 (derived: EBITDA $330M − interest $80M − capex $3M, plus tax) |
+| Net debt | $1,169.9M | not reconciled to the release's $1,045.6M long-term debt less $20.1M cash; 4.05x FY26 EBITDA (management says 3.6x) |
+| Cash conversion | 0.79 | |
+| Shares | 117.6M (market cap ÷ price) | FY26 diluted weighted average 117.6M, Q4 116.5M [1] |
 
 | FY | Revenue $M | EPS | OCF $M | FCF $M | ROIC % |
 |---|---|---|---|---|---|
@@ -88,18 +90,20 @@ The screen's $30.10 / $21.30 / $15.09 plan uses TTM owner earnings ($287M) and 1
 | 2023 | 1,667 | 1.23 | 216 | 214 | 40.5 |
 | 2024 | 1,996 | 1.86 | 200 | 198 | 46.3 |
 | 2025 | 2,317 | 1.68 | 261 | 256 | 42.4 |
+| 2026 | 2,398 | 1.25 | 126 | 117 | 33.4 |
 
 No deep-dive model exists.
 
 ## Sources
-1. [BellRing Q3 FY2026 earnings release, 8-K (SEC)](https://www.sec.gov/Archives/edgar/data/0001772016/000162828026052137/brbrexh991-q32026earningsr.htm)
-2. [BellRing Q3 earnings call highlights (MarketBeat, 4 Aug 2026)](https://www.marketbeat.com/instant-alerts/bellring-brands-q3-earnings-call-highlights-2026-08-04/)
-3. [BellRing Q3 FY2026 earnings summary (Quartr)](https://quartr.com/events/bellring-brands-inc-brbr-q3-2026_3YFqiy4t)
-4. [BellRing Q3 2026 earnings call transcript (Webull; automated transcript, errors possible)](https://www.webull.com/news/15344863892956160)
+1. [BellRing Q4 and FY2026 earnings release, 8-K (SEC, 2026-11-18)](https://www.sec.gov/Archives/edgar/data/0001772016/000162828026074645/brbrexh991-q42026earningsr.htm)
+2. [BellRing beats on promotion-driven volume as new CEO trades sales growth for margin repair (Finviz summary of the Q4 call)](https://finviz.com/news/424746/bellring-beats-on-promotion-driven-volume-as-new-ceo-trades-sales-growth-for-margin-repair)
+3. [BellRing Brands Q4 2026 earnings call transcript (Nasdaq)](https://www.nasdaq.com/articles/bellring-brbr-q4-2026-earnings-call-transcript) (search result; not opened)
+4. [BellRing Q3 FY2026 earnings call transcript (Webull; automated, errors possible)](https://www.webull.com/news/15344863892956160)
 5. [After 12 years, Joint Juice litigation ends with $90M in settlements (NutraIngredients)](https://www.nutraingredients.com/Article/2026/06/09/after-12-years-joint-juice-litigation-ends-with-90m-settlements/)
 
-Figures came from search summaries; the 10-K, proxy and customer concentration were not read. The date of the Q4 release and what caused the 76% fall: not found.
+The 10-K, proxy, customer concentration, the 8-K of 2026-11-19 and the Joint Juice cost to BellRing were not read. FY27 interest and tax are my estimates.
 
 ## Changelog
-- 2026-10-24: price up 12% to $9.55 with no company news; verdict stays WATCH. Added Q3 call detail (gross margin 27.7%, elasticity ~1, year-end leverage ~4x after a legal settlement), the Joint Juice settlement, a rebased Sticker (~$6.9) and an owner-earnings Ten Cap ($8.6 vs $4.7 on FCF). Tranches unchanged ($7 / $5 / $3.50). Street mean target cut to $13.58. Q4 report due ~3 Nov.
+- 2026-11-28: weekly update after the Q4 print (18 Nov). Price $16.08 (was $9.55 on 10-24, low $7.33 on 10-01). **Tranches raised** from $7 / $5 / $3.50 to $10.50 / $9.40 / $7.10 because the Street EPS of −52% I had rebuilt on proved stale: actual FY26 EPS was $1.25 and the FY27 guide (EBITDA $310-350M) lets me value on guided cash flow, not trough guesses; the prices come from the guide, not from the price rise or the Street's higher targets. Trim $16 (was $20). Confidence lowered to 2 (was 3): long-term targets withdrawn, planned share loss, Q4 volume bought with promotion, margin failures confirmed. Radar's trigger (FY27 EBITDA guide below $275M) is not tripped. Net debt not reconciled with the release (see Love). Verdict stays WATCH.
+- 2026-10-24: price up 12% to $9.55 with no company news; verdict stays WATCH. Added Q3 call detail, the Joint Juice settlement, a rebased Sticker (~$6.9) and an owner-earnings Ten Cap ($8.6 vs $4.7 on FCF). Tranches unchanged ($7 / $5 / $3.50).
 - 2026-10-10: created. WATCH: good brand, margin squeeze, 3.8x leverage; screen prices not accepted.
