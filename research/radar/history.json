@@ -17,6 +17,15 @@
  ],
  "ACGL": [
   {
+   "date": "2026-12-01",
+   "verdict": "WATCH",
+   "headline": "Commentary: industry pricing softening",
+   "why": "Cycle, not moat. Check combined ratio next quarter.",
+   "sources": [
+    "https://finance.yahoo.com/markets/stocks/articles/arch-capital-group-acgl-detracts-144235831.html"
+   ]
+  },
+  {
    "date": "2026-11-03",
    "verdict": "WATCH",
    "headline": "Board resignation after last week's debt 8-K",
@@ -46,6 +55,15 @@
   }
  ],
  "ADBE": [
+  {
+   "date": "2026-12-01",
+   "verdict": "NOISE",
+   "headline": "AI-kill commentary at 12x earnings",
+   "why": "Commentary only; price 234.79 vs MOS 268.65.",
+   "sources": [
+    "https://finance.yahoo.com/technology/ai/articles/wall-street-says-ai-kill-080949948.html"
+   ]
+  },
   {
    "date": "2026-11-28",
    "verdict": "NOISE",
@@ -994,6 +1012,15 @@
  ],
  "INTU": [
   {
+   "date": "2026-12-01",
+   "verdict": "WATCH",
+   "headline": "-13% in 5 days, only commentary; no sell trigger reported",
+   "why": "Needs FY27 growth >=9% and no big stock deals. Target cut 13%: fear, not business news (InvestED 249). Unchanged.",
+   "sources": [
+    "https://finance.yahoo.com/markets/stocks/articles/tax-season-coming-wall-street-080935586.html"
+   ]
+  },
+  {
    "date": "2026-11-28",
    "verdict": "WATCH",
    "headline": "-13% in 5 days; target cut 12%, no trigger news",
@@ -1164,6 +1191,13 @@
   }
  ],
  "LINC": [
+  {
+   "date": "2026-12-01",
+   "verdict": "NOISE",
+   "headline": "Insider bought $318,750 despite target cut",
+   "why": "Context only; target cut 17% is fear.",
+   "sources": []
+  },
   {
    "date": "2026-11-21",
    "verdict": "WATCH",
@@ -1336,6 +1370,15 @@
   }
  ],
  "LULU": [
+  {
+   "date": "2026-12-01",
+   "verdict": "WATCH",
+   "headline": "Weak Black Friday traffic on top of the founder's board challenge",
+   "why": "Dossier trigger (further CEO turnover) not met. Check Q3 gross margin and the next 8-K/proxy (event check 6: moat intact). Traffic claim unconfirmed.",
+   "sources": [
+    "https://stocktwits.com/news-articles/markets/equity/nke-lulu-stock-drops-amid-weak-black-friday-store-foot-tra"
+   ]
+  },
   {
    "date": "2026-11-28",
    "verdict": "WATCH",
@@ -1784,6 +1827,13 @@
  ],
  "NTES": [
   {
+   "date": "2026-12-01",
+   "verdict": "WATCH",
+   "headline": "6-K filed 11-27, content unconfirmed",
+   "why": "Q4 games revenue is the test. Price 106.85 vs MOS 73.99. Unchanged.",
+   "sources": []
+  },
+  {
    "date": "2026-11-28",
    "verdict": "WATCH",
    "headline": "+6% bounce after -10%; 6-K filed, content unconfirmed",
@@ -2087,6 +2137,15 @@
  ],
  "PGR": [
   {
+   "date": "2026-12-01",
+   "verdict": "NOISE",
+   "headline": "Analyst downgrade headline, price -3%",
+   "why": "No story-change reason in the feed: fear, not business news (InvestED 249).",
+   "sources": [
+    "https://finance.yahoo.com/markets/stocks/articles/nike-downgraded-affirm-upgraded-wall-134559486.html"
+   ]
+  },
+  {
    "date": "2026-10-16",
    "verdict": "WATCH",
    "headline": "Q3 EPS beat, revenue miss per headlines; stock +5%",
@@ -2149,6 +2208,13 @@
   }
  ],
  "QFIN": [
+  {
+   "date": "2026-12-01",
+   "verdict": "WATCH",
+   "headline": "Class-action headline; target cut 22%",
+   "why": "Profit trigger RMB 300M not reported hit. Check what the claim alleges. Unchanged.",
+   "sources": []
+  },
   {
    "date": "2026-11-28",
    "verdict": "WATCH",
@@ -2306,6 +2372,15 @@
  ],
  "SFM": [
   {
+   "date": "2026-12-01",
+   "verdict": "WATCH",
+   "headline": "-7% on Q3 miss and lowered outlook (headlines)",
+   "why": "Unconfirmed at source. Check whether the cut is margin or traffic (METHOD 7; event checks 3 and 6). Target cut 14%.",
+   "sources": [
+    "https://finance.yahoo.com/markets/stocks/articles/sprouts-farmers-market-sfm-q3-071007612.html"
+   ]
+  },
+  {
    "date": "2026-11-26",
    "verdict": "NOISE",
    "headline": "Mean target cut 40% in 30 days",
@@ -2389,18 +2464,16 @@
    "sources": [
     "https://www.fool.com/earnings/takeaways/2026/10/29/sprouts-3-key-takeaways-for-long-term-investors/"
    ]
-  },
-  {
-   "date": "2026-10-30",
-   "verdict": "WATCH",
-   "headline": "-25% on Q3: comps -0.9%, FY comps cut to about -1.7%, CEO change",
-   "why": "Event checks 3 and 6 open: three negative-comp quarters and management says it must evolve faster. The outbreak part is temporary. Check the 10-Q for margin, traffic vs ticket and debt. $66 vs MOS $33.",
-   "sources": [
-    "https://www.grocerydive.com/news/sprouts-farmers-market-third-quarter-earnings-affordability-pricing-strategy/873111/"
-   ]
   }
  ],
  "SMCI": [
+  {
+   "date": "2026-12-01",
+   "verdict": "WATCH",
+   "headline": "No new facts since the Nvidia Asia shipment halt",
+   "why": "Flags stand (debt > 3y FCF, cash not real). Event check 6 (integrity) is the worry, not the halt.",
+   "sources": []
+  },
   {
    "date": "2026-11-28",
    "verdict": "WATCH",
@@ -2489,13 +2562,6 @@
    "sources": [
     "https://www.fool.com/investing/2026/08/12/super-micro-guided-fiscal-2027-revenue-16-billion/"
    ]
-  },
-  {
-   "date": "2026-11-03",
-   "verdict": "WATCH",
-   "headline": "-12% before earnings; dossier AVOID, no trigger hit",
-   "why": "OCF, debt and margin sell triggers can only be tested at the report. $32.95 vs MOS $10.87. Read the Q1 margin.",
-   "sources": []
   }
  ],
  "SMID": [
@@ -2712,6 +2778,13 @@
  ],
  "TTD": [
   {
+   "date": "2026-12-01",
+   "verdict": "WATCH",
+   "headline": "Kokai lawsuit headline; details unconfirmed",
+   "why": "Check what the suit alleges and Q4 retention. Unchanged.",
+   "sources": []
+  },
+  {
    "date": "2026-11-28",
    "verdict": "WATCH",
    "headline": "Kokai lawsuit pressure in headlines",
@@ -2779,6 +2852,15 @@
   }
  ],
  "URBN": [
+  {
+   "date": "2026-12-01",
+   "verdict": "WATCH",
+   "headline": "-15% in 5 days after earnings caution",
+   "why": "No new company news; above sticker. Unchanged.",
+   "sources": [
+    "https://www.retaildive.com/news/anthroplogie-scrambles-fashion-urban-outfitters-q3-earnings/875757/"
+   ]
+  },
   {
    "date": "2026-11-27",
    "verdict": "WATCH",

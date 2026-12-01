@@ -1,22 +1,26 @@
-{"date": "2026-11-28",
- "summary": "No dossier sell trigger confirmed tripped. Stocks had their best week in over a year and the chip rout paused (market-wide, METHOD 7). New: Lululemon's founder launched a public board challenge; Super Micro's Asia exposure is 6% of revenue but one customer is 44% and the board is reviewing export transactions. Intuit, NetEase, QFIN and Oracle are unchanged. Not investment advice.",
- "items": [
-  {"ticker": "LULU", "verdict": "WATCH", "headline": "Founder Chip Wilson (~8%) launches public board challenge", "why": "Dossier trigger (more CEO turnover) not met. Jefferies flags markdown/margin risk. Check proxy filings and Q3 gross margin; event check 6 (moat intact).", "sources": ["https://finance.yahoo.com/markets/stocks/articles/lululemon-athletica-lulu-founder-chip-181455378.html"]},
-  {"ticker": "SMCI", "verdict": "WATCH", "headline": "Nvidia halts shipments to 4 SE Asian countries; Asia is 6% of revenue", "why": "Direct hit looks small, but one customer is 44% and the board reviews export transactions. Debt and cash flags stand. Event check 6.", "sources": ["https://247wallst.com/investing/2026/11/27/dell-super-micro-under-pressure-as-nvidia-halts-shipments-to-4-asian-countries/"]},
-  {"ticker": "QFIN", "verdict": "WATCH", "headline": "Class-action claims surface after Q3 drop; target cut 21%", "why": "Profit ~RMB 417M is above the RMB 300M trigger; no regulator action seen. Check the claim's substance.", "sources": ["https://finance.yahoo.com/markets/stocks/articles/qfin-holdings-qfin-stock-may-001207792.html"]},
-  {"ticker": "INTU", "verdict": "WATCH", "headline": "-13% in 5 days; target cut 12%, no trigger news", "why": "Needs FY27 growth >=9% and no big stock deals; event check 6. Unchanged.", "sources": ["https://www.trefis.com/stock/intu/articles/629369/which-line-in-intuit-s-quarter-did-the-market-sell/2026-11-27"]},
-  {"ticker": "NTES", "verdict": "WATCH", "headline": "+6% bounce after -10%; 6-K filed, content unconfirmed", "why": "Q4 games revenue is the test (Q3 -1.7%, one of two quarters on the trigger). Unchanged.", "sources": []},
-  {"ticker": "TTD", "verdict": "WATCH", "headline": "Kokai lawsuit pressure in headlines", "why": "Details unconfirmed. Check the allegation and Q4 retention.", "sources": ["https://finance.yahoo.com/markets/stocks/articles/trade-desk-ttd-stock-may-010855591.html"]},
-  {"ticker": "MU", "verdict": "NOISE", "headline": "+3% rebound after -8% in 5 days", "why": "Cyclical price, peak-earnings flag; market-wide (METHOD 7).", "sources": []},
-  {"ticker": "ADBE", "verdict": "NOISE", "headline": "Black Friday forecasts and an analyst note only", "why": "No dossier item touched.", "sources": []}
- ],
- "guru_moves": [
-  {"guru": "Dalal Street (Mohnish Pabrai)", "ticker": "RIG", "change": "added", "weight": 0.4121, "report": "2026-09-30"},
-  {"guru": "Dalal Street (Mohnish Pabrai)", "ticker": "KSPI", "change": "added", "weight": 0.0544, "report": "2026-09-30"},
-  {"guru": "Baupost (Seth Klarman)", "ticker": "HONA", "change": "new", "weight": 0.0348, "report": "2026-09-30"},
-  {"guru": "Baupost (Seth Klarman)", "ticker": "SITE", "change": "new", "weight": 0.0223, "report": "2026-09-30"},
-  {"guru": "Himalaya Capital (Li Lu)", "ticker": "TME", "change": "added", "weight": 0.0311, "report": "2026-09-30"},
-  {"guru": "Fairholme (Bruce Berkowitz)", "ticker": "BRK-A", "change": "added", "weight": 0.0101, "report": "2026-09-30"},
-  {"guru": "Akre Capital", "ticker": "ABNB", "change": "sold", "weight": 0.0, "report": "2026-09-30"},
-  {"guru": "Pershing Square (Bill Ackman)", "ticker": "MSFT", "change": "new", "weight": 0.1526, "report": "2026-03-31"}
- ]}
+{"date":"2026-12-01",
+"summary":"No dossier sell trigger confirmed tripped. A rough November left Intuit down 13% in 5 days with no business news. Lululemon fell on weak Black Friday traffic (unconfirmed at source) and Sprouts on a Q3 miss and lowered outlook, per headlines. Super Micro, Oracle, NetEase, QFIN and TTD have no new facts. No web research this run; facts are from headlines. Not investment advice.",
+"items":[
+{"ticker":"LULU","verdict":"WATCH","headline":"Weak Black Friday traffic on top of the founder's board challenge","why":"Dossier trigger (further CEO turnover) not met. Check Q3 gross margin and the next 8-K/proxy (event check 6: moat intact). Traffic claim unconfirmed.","sources":["https://stocktwits.com/news-articles/markets/equity/nke-lulu-stock-drops-amid-weak-black-friday-store-foot-tra"]},
+{"ticker":"INTU","verdict":"WATCH","headline":"-13% in 5 days, only commentary; no sell trigger reported","why":"Needs FY27 growth >=9% and no big stock deals. Target cut 13%: fear, not business news (InvestED 249). Unchanged.","sources":["https://finance.yahoo.com/markets/stocks/articles/tax-season-coming-wall-street-080935586.html"]},
+{"ticker":"SFM","verdict":"WATCH","headline":"-7% on Q3 miss and lowered outlook (headlines)","why":"Unconfirmed at source. Check whether the cut is margin or traffic (METHOD 7; event checks 3 and 6). Target cut 14%.","sources":["https://finance.yahoo.com/markets/stocks/articles/sprouts-farmers-market-sfm-q3-071007612.html"]},
+{"ticker":"SMCI","verdict":"WATCH","headline":"No new facts since the Nvidia Asia shipment halt","why":"Flags stand (debt > 3y FCF, cash not real). Event check 6 (integrity) is the worry, not the halt.","sources":[]},
+{"ticker":"QFIN","verdict":"WATCH","headline":"Class-action headline; target cut 22%","why":"Profit trigger RMB 300M not reported hit. Check what the claim alleges. Unchanged.","sources":[]},
+{"ticker":"NTES","verdict":"WATCH","headline":"6-K filed 11-27, content unconfirmed","why":"Q4 games revenue is the test. Price 106.85 vs MOS 73.99. Unchanged.","sources":[]},
+{"ticker":"TTD","verdict":"WATCH","headline":"Kokai lawsuit headline; details unconfirmed","why":"Check what the suit alleges and Q4 retention. Unchanged.","sources":[]},
+{"ticker":"URBN","verdict":"WATCH","headline":"-15% in 5 days after earnings caution","why":"No new company news; above sticker. Unchanged.","sources":["https://www.retaildive.com/news/anthroplogie-scrambles-fashion-urban-outfitters-q3-earnings/875757/"]},
+{"ticker":"ACGL","verdict":"WATCH","headline":"Commentary: industry pricing softening","why":"Cycle, not moat. Check combined ratio next quarter.","sources":["https://finance.yahoo.com/markets/stocks/articles/arch-capital-group-acgl-detracts-144235831.html"]},
+{"ticker":"PGR","verdict":"NOISE","headline":"Analyst downgrade headline, price -3%","why":"No story-change reason in the feed: fear, not business news (InvestED 249).","sources":["https://finance.yahoo.com/markets/stocks/articles/nike-downgraded-affirm-upgraded-wall-134559486.html"]},
+{"ticker":"ADBE","verdict":"NOISE","headline":"AI-kill commentary at 12x earnings","why":"Commentary only; price 234.79 vs MOS 268.65.","sources":["https://finance.yahoo.com/technology/ai/articles/wall-street-says-ai-kill-080949948.html"]},
+{"ticker":"LINC","verdict":"NOISE","headline":"Insider bought $318,750 despite target cut","why":"Context only; target cut 17% is fear.","sources":[]}
+],
+"guru_moves":[
+{"guru":"Dalal Street (Mohnish Pabrai)","ticker":"RIG","change":"added","weight":0.4121,"report":"2026-09-30"},
+{"guru":"Dalal Street (Mohnish Pabrai)","ticker":"KSPI","change":"added","weight":0.0544,"report":"2026-09-30"},
+{"guru":"Baupost (Seth Klarman)","ticker":"HONA","change":"new","weight":0.0348,"report":"2026-09-30"},
+{"guru":"Baupost (Seth Klarman)","ticker":"SITE","change":"new","weight":0.0223,"report":"2026-09-30"},
+{"guru":"Himalaya Capital (Li Lu)","ticker":"TME","change":"added","weight":0.0311,"report":"2026-09-30"},
+{"guru":"Fairholme (Bruce Berkowitz)","ticker":"BRK-A","change":"added","weight":0.0101,"report":"2026-09-30"},
+{"guru":"Akre Capital","ticker":"ABNB","change":"sold","weight":0,"report":"2026-09-30"},
+{"guru":"Markel (Tom Gayner)","ticker":"BRO","change":"sold","weight":0,"report":"2026-09-30"}
+]}
