@@ -56,6 +56,15 @@
  ],
  "ADBE": [
   {
+   "date": "2026-12-02",
+   "verdict": "WATCH",
+   "headline": "8-K/A item 5.02 as new CEO starts; contents unconfirmed",
+   "why": "Dossier trigger (guidance cut within 12 months of new CEO) not met. Read the filing for comp or departures. Event check 6.",
+   "sources": [
+    "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=796343&type=8-K"
+   ]
+  },
+  {
    "date": "2026-12-01",
    "verdict": "NOISE",
    "headline": "AI-kill commentary at 12x earnings",
@@ -146,15 +155,6 @@
    "why": "Hiring and regulatory friction, not a moat breach; no dossier sell trigger (ARR growth, ROIC, net debt) is touched. Still unconfirmed for Adobe. Price $237.7 is above the first tranche at $225.",
    "sources": [
     "https://www.axios.com/2026/10/08/trumps-foreign-worker-crackdown-comes-for-microsoft-adobe-it-firms"
-   ]
-  },
-  {
-   "date": "2026-10-09",
-   "verdict": "WATCH",
-   "headline": "Unconfirmed reports of a DOL green-card (PERM) suspension",
-   "why": "Only Cloudera's suspension is confirmed; a tracker shows Adobe's PERM cases on hold. A hiring and regulatory issue, not a moat breach.",
-   "sources": [
-    "https://www.gulte.com/overseas/433691/us-adobes-100-employees-green-card-cases-put-on-hold"
    ]
   }
  ],
@@ -387,6 +387,15 @@
    ]
   }
  ],
+ "BLBD": [
+  {
+   "date": "2026-12-02",
+   "verdict": "WATCH",
+   "headline": "8-K item 5.02 director/officer change; contents unconfirmed",
+   "why": "Cash-not-real flag and marker score 0.4 make integrity the question (event check 6). Read the 8-K.",
+   "sources": []
+  }
+ ],
  "BRBR": [
   {
    "date": "2026-11-21",
@@ -501,6 +510,15 @@
   }
  ],
  "CPRT": [
+  {
+   "date": "2026-12-02",
+   "verdict": "WATCH",
+   "headline": "FQ1 profit -19%, gross margin down ~5 points after ACV deal",
+   "why": "Event checks 5 and 6: check the 10-Q for debt used for ACV (reported all cash, unconfirmed) and whether margin recovers in 2 quarters. Price above MOS.",
+   "sources": [
+    "https://finance.yahoo.com/markets/stocks/articles/copart-stocks-fall-3-65-184849587.html"
+   ]
+  },
   {
    "date": "2026-10-17",
    "verdict": "WATCH",
@@ -1012,6 +1030,15 @@
  ],
  "INTU": [
   {
+   "date": "2026-12-02",
+   "verdict": "WATCH",
+   "headline": "Target cut 13%, no business news",
+   "why": "Fear, not news (InvestED 249). Triggers (growth <6% two years, TurboTax units down) untested until Q2 FY27.",
+   "sources": [
+    "https://www.trefis.com/stock/intu/articles/630491/can-intuit-s-12-cash-yield-lift-it-to-410/2026-12-02"
+   ]
+  },
+  {
    "date": "2026-12-01",
    "verdict": "WATCH",
    "headline": "-13% in 5 days, only commentary; no sell trigger reported",
@@ -1191,6 +1218,13 @@
   }
  ],
  "LINC": [
+  {
+   "date": "2026-12-02",
+   "verdict": "NOISE",
+   "headline": "Insider bought $318,750; target cut 17%",
+   "why": "Insider buying is context, never a reason (METHOD 6).",
+   "sources": []
+  },
   {
    "date": "2026-12-01",
    "verdict": "NOISE",
@@ -2852,6 +2886,15 @@
   }
  ],
  "URBN": [
+  {
+   "date": "2026-12-02",
+   "verdict": "WATCH",
+   "headline": "-17% in 5 days is the earlier post-earnings drop",
+   "why": "Peak-earnings flag caps the Sticker. Check comps and guidance; no new event.",
+   "sources": [
+    "https://www.retaildive.com/news/anthroplogie-scrambles-fashion-urban-outfitters-q3-earnings/875757/"
+   ]
+  },
   {
    "date": "2026-12-01",
    "verdict": "WATCH",
