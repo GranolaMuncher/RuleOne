@@ -1,5 +1,5 @@
 {
- "date": "2026-11-29",
+ "date": "2026-12-03",
  "screen_run": "2026-11-28",
  "coverage": {
   "rows": 5750,
@@ -333,20 +333,17 @@
     "QFIN",
     "IVR"
    ],
-   "new": [
-    "AIOK",
-    "AVZO",
-    "CHA",
-    "NOAH",
-    "RBNE"
-   ],
+   "new": [],
    "recurring": [
     "ABR",
     "AD",
+    "AIOK",
     "AIV",
+    "AVZO",
     "BCAT",
     "BIRD",
     "CCIF",
+    "CHA",
     "CLM",
     "COHN",
     "CRF",
@@ -368,6 +365,7 @@
     "LX",
     "NHTC",
     "NLOP",
+    "NOAH",
     "OCCI",
     "OPNW",
     "ORC",
@@ -375,6 +373,7 @@
     "PDCC",
     "PNNT",
     "QFIN",
+    "RBNE",
     "RWT",
     "SAR",
     "SITC",
@@ -467,7 +466,8 @@
     "JJSF",
     "SMTK"
    ],
-   "new": [
+   "new": [],
+   "recurring": [
     "ADI",
     "ARMK",
     "GLD",
@@ -475,7 +475,6 @@
     "SMTK",
     "TFSL"
    ],
-   "recurring": [],
    "all": [
     "ADI",
     "GLD",
@@ -535,66 +534,66 @@
   }
  },
  "site": {
-  "files": 6435,
-  "bytes": 149091859,
-  "pages": 6363,
+  "files": 6437,
+  "bytes": 149226798,
+  "pages": 6365,
   "cf_file_limit": 20000,
-  "build_seconds": 17.0,
+  "build_seconds": 10.0,
   "checks": [
    {
     "path": "/",
     "status": 200,
-    "ms": 478
+    "ms": 144
    },
    {
     "path": "/stocks/",
     "status": 200,
-    "ms": 228
+    "ms": 139
    },
    {
     "path": "/radar/",
     "status": 200,
-    "ms": 252
+    "ms": 227
    },
    {
     "path": "/rulers/",
     "status": 200,
-    "ms": 194
+    "ms": 124
    },
    {
     "path": "/learn/",
     "status": 200,
-    "ms": 484
+    "ms": 146
    },
    {
     "path": "/rule1/",
     "status": 200,
-    "ms": 250
+    "ms": 137
    },
    {
     "path": "/holdings/",
     "status": 200,
-    "ms": 263
+    "ms": 138
    },
    {
     "path": "/data/universe.json",
     "status": 200,
-    "ms": 601
+    "ms": 341
    },
    {
     "path": "/stock/AAPL/",
     "status": 200,
-    "ms": 240
+    "ms": 136
    },
    {
     "path": "/stock/MSFT/",
     "status": 200,
-    "ms": 246
+    "ms": 141
    },
    {
     "path": "/stock/NVDA/",
     "status": 200,
-    "ms": 173
+    "ms": 214
    }
   ]
  },
@@ -608,7 +607,7 @@
   {
    "workflow": "radar.yml",
    "last": "success",
-   "last_at": "2026-11-28T04:01:00Z",
+   "last_at": "2026-12-02T17:37:53Z",
    "failures_of_last_5": 0
   },
   {
@@ -626,13 +625,13 @@
   {
    "workflow": "professor.yml",
    "last": "success",
-   "last_at": "2026-11-29T18:16:37Z",
+   "last_at": "2026-12-03T12:01:46Z",
    "failures_of_last_5": 0
   },
   {
    "workflow": "professor-book.yml",
    "last": "success",
-   "last_at": "2026-11-29T12:06:42Z",
+   "last_at": "2026-12-03T02:33:37Z",
    "failures_of_last_5": 0
   },
   {
@@ -643,7 +642,7 @@
   }
  ],
  "repo": {
-  "git_bytes": 18713611,
+  "git_bytes": 18759742,
   "lists_archive_bytes": 6798555,
   "archive_runs": 10
  },
