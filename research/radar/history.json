@@ -56,6 +56,15 @@
  ],
  "ADBE": [
   {
+   "date": "2026-12-03",
+   "verdict": "WATCH",
+   "headline": "Q4 results due; new-CEO 8-K/A unread",
+   "why": "Dossier trigger (guidance cut within 12 months of the new CEO) untested until results. Event check 6.",
+   "sources": [
+    "https://finance.yahoo.com/technology/ai/articles/adobe-q4-results-seen-matching-164237085.html"
+   ]
+  },
+  {
    "date": "2026-12-02",
    "verdict": "WATCH",
    "headline": "8-K/A item 5.02 as new CEO starts; contents unconfirmed",
@@ -146,15 +155,6 @@
    "why": "Downgrade is fear, not business news, but the press quotes 'meaningful cracks' and new recurring revenue needing to nearly double. That touches must-stay-true 1 (ARR growth 8-10%); no sell trigger yet (needs <6% two years). Reason unconfirmed by my search. Price $242 is below MOS $269, above tranche 1 $225.",
    "sources": [
     "https://stocktwits.com/news-articles/markets/equity/adbe-stock-tumbles-after-double-downgrade-must-double-new-recurring-revenue-to-hit-targets/cZxIXZbRB8B"
-   ]
-  },
-  {
-   "date": "2026-10-10",
-   "verdict": "WATCH",
-   "headline": "Green-card (PERM) freeze headlines continue; stock +4%",
-   "why": "Hiring and regulatory friction, not a moat breach; no dossier sell trigger (ARR growth, ROIC, net debt) is touched. Still unconfirmed for Adobe. Price $237.7 is above the first tranche at $225.",
-   "sources": [
-    "https://www.axios.com/2026/10/08/trumps-foreign-worker-crackdown-comes-for-microsoft-adobe-it-firms"
    ]
   }
  ],
@@ -389,6 +389,15 @@
  ],
  "BLBD": [
   {
+   "date": "2026-12-03",
+   "verdict": "WATCH",
+   "headline": "-25% on a beat; FY27 called an 'investment year'",
+   "why": "Event checks 3, 4 and 5: is the earnings drop temporary (\u22643 years) and fixed without new debt? Price $56.98 vs MOS $35.52. FY27 guidance figures unconfirmed.",
+   "sources": [
+    "https://www.fool.com/investing/2026/12/03/why-blue-bird-corporation-stock-crashed-today/"
+   ]
+  },
+  {
    "date": "2026-12-02",
    "verdict": "WATCH",
    "headline": "8-K item 5.02 director/officer change; contents unconfirmed",
@@ -510,6 +519,15 @@
   }
  ],
  "CPRT": [
+  {
+   "date": "2026-12-03",
+   "verdict": "WATCH",
+   "headline": "-14% in 5 days after FQ1 profit -19% and margin squeeze",
+   "why": "Event checks 5 and 6: check the 10-Q for debt used for ACV and whether margin recovers. Price $33.20 vs MOS $20.85.",
+   "sources": [
+    "https://www.fool.com/earnings/takeaways/2026/12/03/copart-3-key-takeaways-for-long-term-investors/"
+   ]
+  },
   {
    "date": "2026-12-02",
    "verdict": "WATCH",
@@ -726,6 +744,15 @@
    "sources": []
   }
  ],
+ "ELA": [
+  {
+   "date": "2026-12-03",
+   "verdict": "WATCH",
+   "headline": "-11% in a day, target cut 26%, no news found",
+   "why": "Event check 1: you must know the event. Cause unconfirmed. Price $12.53 vs MOS $9.24.",
+   "sources": []
+  }
+ ],
  "EME": [
   {
    "date": "2026-10-09",
@@ -868,6 +895,13 @@
   }
  ],
  "GRNT": [
+  {
+   "date": "2026-12-03",
+   "verdict": "WATCH",
+   "headline": "-5% with a 13D/A filed",
+   "why": "Check who is accumulating and why. Unconfirmed.",
+   "sources": []
+  },
   {
    "date": "2026-11-05",
    "verdict": "NOISE",
@@ -1029,6 +1063,13 @@
   }
  ],
  "INTU": [
+  {
+   "date": "2026-12-03",
+   "verdict": "WATCH",
+   "headline": "Target cut 13%, no business news",
+   "why": "Fear, not news (InvestED 249). Q2 FY27 guide of 6-7% growth is close to the dossier trigger.",
+   "sources": []
+  },
   {
    "date": "2026-12-02",
    "verdict": "WATCH",
@@ -1798,6 +1839,13 @@
  ],
  "NRDS": [
   {
+   "date": "2026-12-03",
+   "verdict": "WATCH",
+   "headline": "-7% in a day, target cut 17%, no news found",
+   "why": "Find the cause before judging. Unconfirmed. Price $8.21 below MOS $11.00.",
+   "sources": []
+  },
+  {
    "date": "2026-11-21",
    "verdict": "PROBLEM",
    "headline": "Stays PROBLEM until 10-Q read; target cut 17%",
@@ -2062,6 +2110,15 @@
   }
  ],
  "PARR": [
+  {
+   "date": "2026-12-03",
+   "verdict": "WATCH",
+   "headline": "8-K items 1.01 and 1.02: agreement entered and terminated",
+   "why": "Contents unconfirmed. Read the filing; event check 5 (does the fix need debt?). Price $60.92 below MOS $80.53.",
+   "sources": [
+    "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=821483&type=8-K"
+   ]
+  },
   {
    "date": "2026-10-30",
    "verdict": "NOISE",
@@ -2502,6 +2559,15 @@
  ],
  "SMCI": [
   {
+   "date": "2026-12-03",
+   "verdict": "WATCH",
+   "headline": "Senator letter asks Nvidia to retain partner records",
+   "why": "Dossier is AVOID. No adverse BIS/DOJ finding naming the company is confirmed, so that trigger is not tripped.",
+   "sources": [
+    "https://finance.yahoo.com/m/e517647f-ef9d-3236-951f-685a1b35ce80/scott-demands-nvidia-retain.html"
+   ]
+  },
+  {
    "date": "2026-12-01",
    "verdict": "WATCH",
    "headline": "No new facts since the Nvidia Asia shipment halt",
@@ -2586,15 +2652,6 @@
    "why": "Dossier trigger 'debt above 3x FCF' tripped (FCF negative); OCF-negative quarter 1 of 4; GM 12.7% above 9% trigger. METHOD 6, event check 5: fix needs debt. Keep AVOID.",
    "sources": [
     "https://www.sec.gov/Archives/edgar/data/0001375365/000137536526000026/exhibit991_20260930.htm"
-   ]
-  },
-  {
-   "date": "2026-11-04",
-   "verdict": "WATCH",
-   "headline": "trigger: Q1 revenue ~$20B but cash drains",
-   "why": "Dossier AVOID; sell trigger 'OCF negative four quarters' likely live. Confirm Q1 cash flow, gross margin vs 9% and export-control news. $32.95 vs MOS $10.87.",
-   "sources": [
-    "https://www.fool.com/investing/2026/08/12/super-micro-guided-fiscal-2027-revenue-16-billion/"
    ]
   }
  ],
@@ -2886,6 +2943,13 @@
   }
  ],
  "URBN": [
+  {
+   "date": "2026-12-03",
+   "verdict": "WATCH",
+   "headline": "-17% in 5 days after earnings",
+   "why": "Price $79.54 is near Ten Cap $82.79 but far above MOS $15.06. Check guidance and inventory.",
+   "sources": []
+  },
   {
    "date": "2026-12-02",
    "verdict": "WATCH",
