@@ -1,22 +1,25 @@
-{"date":"2026-12-03",
-"summary":"No dossier sell trigger confirmed tripped. Blue Bird fell 25% on a beat because management called FY27 an investment year; guidance numbers unconfirmed. Copart is still down after its margin squeeze. Par Pacific filed an 8-K (items 1.01 and 1.02); contents unconfirmed. ELA and NRDS fell with no news found. Most other signals are analyst target cuts. Not investment advice.",
-"items":[
-{"ticker":"BLBD","verdict":"WATCH","headline":"-25% on a beat; FY27 called an 'investment year'","why":"Event checks 3, 4 and 5: is the earnings drop temporary (≤3 years) and fixed without new debt? Price $56.98 vs MOS $35.52. FY27 guidance figures unconfirmed.","sources":["https://www.fool.com/investing/2026/12/03/why-blue-bird-corporation-stock-crashed-today/"]},
-{"ticker":"PARR","verdict":"WATCH","headline":"8-K items 1.01 and 1.02: agreement entered and terminated","why":"Contents unconfirmed. Read the filing; event check 5 (does the fix need debt?). Price $60.92 below MOS $80.53.","sources":["https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=821483&type=8-K"]},
-{"ticker":"CPRT","verdict":"WATCH","headline":"-14% in 5 days after FQ1 profit -19% and margin squeeze","why":"Event checks 5 and 6: check the 10-Q for debt used for ACV and whether margin recovers. Price $33.20 vs MOS $20.85.","sources":["https://www.fool.com/earnings/takeaways/2026/12/03/copart-3-key-takeaways-for-long-term-investors/"]},
-{"ticker":"ELA","verdict":"WATCH","headline":"-11% in a day, target cut 26%, no news found","why":"Event check 1: you must know the event. Cause unconfirmed. Price $12.53 vs MOS $9.24.","sources":[]},
-{"ticker":"NRDS","verdict":"WATCH","headline":"-7% in a day, target cut 17%, no news found","why":"Find the cause before judging. Unconfirmed. Price $8.21 below MOS $11.00.","sources":[]},
-{"ticker":"URBN","verdict":"WATCH","headline":"-17% in 5 days after earnings","why":"Price $79.54 is near Ten Cap $82.79 but far above MOS $15.06. Check guidance and inventory.","sources":[]},
-{"ticker":"ADBE","verdict":"WATCH","headline":"Q4 results due; new-CEO 8-K/A unread","why":"Dossier trigger (guidance cut within 12 months of the new CEO) untested until results. Event check 6.","sources":["https://finance.yahoo.com/technology/ai/articles/adobe-q4-results-seen-matching-164237085.html"]},
-{"ticker":"INTU","verdict":"WATCH","headline":"Target cut 13%, no business news","why":"Fear, not news (InvestED 249). Q2 FY27 guide of 6-7% growth is close to the dossier trigger.","sources":[]},
-{"ticker":"SMCI","verdict":"WATCH","headline":"Senator letter asks Nvidia to retain partner records","why":"Dossier is AVOID. No adverse BIS/DOJ finding naming the company is confirmed, so that trigger is not tripped.","sources":["https://finance.yahoo.com/m/e517647f-ef9d-3236-951f-685a1b35ce80/scott-demands-nvidia-retain.html"]},
-{"ticker":"GRNT","verdict":"WATCH","headline":"-5% with a 13D/A filed","why":"Check who is accumulating and why. Unconfirmed.","sources":[]}
-],
-"guru_moves":[
-{"guru":"Pabrai","ticker":"TRANSOCEAN","change":"added","weight":0.4121,"report":"2026-09-30"},
-{"guru":"Pabrai","ticker":"KSPI","change":"added","weight":0.0544,"report":"2026-09-30"},
-{"guru":"Klarman","ticker":"HONA","change":"new","weight":0.0348,"report":"2026-09-30"},
-{"guru":"Klarman","ticker":"SITE","change":"new","weight":0.0223,"report":"2026-09-30"},
-{"guru":"Li Lu","ticker":"TME","change":"added","weight":0.0311,"report":"2026-09-30"},
-{"guru":"Akre","ticker":"ABNB","change":"sold","weight":0,"report":"2026-09-30"}
-]}
+{"date": "2026-12-04",
+ "summary": "No dossier sell trigger confirmed tripped. Blue Bird fell ~25% on a beat after calling FY27 an investment year (WATCH, numbers unconfirmed). Par Pacific filed an 8-K ending one agreement and entering another (contents unconfirmed). Copart is still down on its margin squeeze. ELA, NRDS and URBN fell with no news found. Most other signals are analyst target cuts. Not investment advice.",
+ "items": [
+  {"ticker": "BLBD", "verdict": "WATCH", "headline": "Falls 25% on a beat; FY27 called an 'investment year'", "why": "Event checks 3-5: is the drop temporary, does the fix need no debt? No FY27 numbers or debt mention found; 78% decline is an analyst worry, unconfirmed. Price $56.98 vs MOS $35.52.", "sources": ["https://www.fool.com/investing/2026/12/03/why-blue-bird-corporation-stock-crashed-today/"]},
+  {"ticker": "PARR", "verdict": "WATCH", "headline": "8-K 1.01/1.02: agreement entered and terminated, contents unconfirmed", "why": "Event check 5: read the filing; is it a supply or financing deal? Price $60.92 below MOS $80.53.", "sources": ["https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=821483&type=8-K"]},
+  {"ticker": "AGX", "verdict": "NOISE", "headline": "Earnings beat, record revenue", "why": "Price far above MOS $24.60; no story change found.", "sources": ["https://finance.yahoo.com/markets/stocks/articles/argan-surges-crushing-q3-earnings-221741049.html"]},
+  {"ticker": "ELA", "verdict": "WATCH", "headline": "-11% in a day, target cut 26%, cause unconfirmed", "why": "Event check 1: you must know the event. Price $12.53 vs MOS $9.24.", "sources": []},
+  {"ticker": "NRDS", "verdict": "WATCH", "headline": "-7% in a day, target cut 17%, cause unconfirmed", "why": "Find the cause before judging. Price $8.21 below MOS $11.00.", "sources": []},
+  {"ticker": "URBN", "verdict": "WATCH", "headline": "-17% in 5 days, no headlines", "why": "Check guidance and inventory. Price $79.54 vs MOS $15.06.", "sources": []},
+  {"ticker": "GRNT", "verdict": "WATCH", "headline": "-5% with a 13D filed 12-03", "why": "Check who is accumulating and why. Unconfirmed.", "sources": []},
+  {"ticker": "CPRT", "verdict": "WATCH", "headline": "Still -14% in 5 days after profit drop and margin squeeze", "why": "Event checks 5, 6: check the 10-Q for debt and margin recovery. Price $33.20 vs MOS $20.85.", "sources": ["https://www.fool.com/earnings/takeaways/2026/12/03/copart-3-key-takeaways-for-long-term-investors/"]},
+  {"ticker": "INTU", "verdict": "WATCH", "headline": "Target cut 13%; AI hurting Credit Karma, per CFO", "why": "Q2 guide of 6-7% growth is close to the dossier trigger (<6% for two years); not tripped. Fear, not news (InvestED 249).", "sources": []},
+  {"ticker": "QFIN", "verdict": "WATCH", "headline": "+8% in a day after 22% target cut", "why": "Dossier is TOO HARD; no trigger news found.", "sources": []},
+  {"ticker": "APP", "verdict": "NOISE", "headline": "-6% in a day, no business news", "why": "Price far above MOS $222.75.", "sources": []}
+ ],
+ "guru_moves": [
+  {"guru": "Dalal Street (Mohnish Pabrai)", "ticker": "RIG", "change": "added", "weight": 0.4121, "report": "2026-09-30"},
+  {"guru": "Dalal Street (Mohnish Pabrai)", "ticker": "KSPI", "change": "added", "weight": 0.0544, "report": "2026-09-30"},
+  {"guru": "Baupost (Seth Klarman)", "ticker": "HONA", "change": "new", "weight": 0.0348, "report": "2026-09-30"},
+  {"guru": "Baupost (Seth Klarman)", "ticker": "SITE", "change": "new", "weight": 0.0223, "report": "2026-09-30"},
+  {"guru": "Himalaya Capital (Li Lu)", "ticker": "TME", "change": "added", "weight": 0.0311, "report": "2026-09-30"},
+  {"guru": "Baupost (Seth Klarman)", "ticker": "DNOW", "change": "sold", "weight": 0.0, "report": "2026-09-30"},
+  {"guru": "Baupost (Seth Klarman)", "ticker": "TFX", "change": "sold", "weight": 0.0, "report": "2026-09-30"},
+  {"guru": "Akre Capital", "ticker": "ABNB", "change": "sold", "weight": 0.0, "report": "2026-09-30"}
+ ]}

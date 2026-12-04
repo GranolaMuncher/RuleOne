@@ -160,6 +160,15 @@
  ],
  "AGX": [
   {
+   "date": "2026-12-04",
+   "verdict": "NOISE",
+   "headline": "Earnings beat, record revenue",
+   "why": "Price far above MOS $24.60; no story change found.",
+   "sources": [
+    "https://finance.yahoo.com/markets/stocks/articles/argan-surges-crushing-q3-earnings-221741049.html"
+   ]
+  },
+  {
    "date": "2026-11-21",
    "verdict": "NOISE",
    "headline": "-12% in a day; backlog fell",
@@ -256,6 +265,13 @@
   }
  ],
  "APP": [
+  {
+   "date": "2026-12-04",
+   "verdict": "NOISE",
+   "headline": "-6% in a day, no business news",
+   "why": "Price far above MOS $222.75.",
+   "sources": []
+  },
   {
    "date": "2026-11-06",
    "verdict": "NOISE",
@@ -389,6 +405,15 @@
  ],
  "BLBD": [
   {
+   "date": "2026-12-04",
+   "verdict": "WATCH",
+   "headline": "Falls 25% on a beat; FY27 called an 'investment year'",
+   "why": "Event checks 3-5: is the drop temporary, does the fix need no debt? No FY27 numbers or debt mention found; 78% decline is an analyst worry, unconfirmed. Price $56.98 vs MOS $35.52.",
+   "sources": [
+    "https://www.fool.com/investing/2026/12/03/why-blue-bird-corporation-stock-crashed-today/"
+   ]
+  },
+  {
    "date": "2026-12-03",
    "verdict": "WATCH",
    "headline": "-25% on a beat; FY27 called an 'investment year'",
@@ -519,6 +544,15 @@
   }
  ],
  "CPRT": [
+  {
+   "date": "2026-12-04",
+   "verdict": "WATCH",
+   "headline": "Still -14% in 5 days after profit drop and margin squeeze",
+   "why": "Event checks 5, 6: check the 10-Q for debt and margin recovery. Price $33.20 vs MOS $20.85.",
+   "sources": [
+    "https://www.fool.com/earnings/takeaways/2026/12/03/copart-3-key-takeaways-for-long-term-investors/"
+   ]
+  },
   {
    "date": "2026-12-03",
    "verdict": "WATCH",
@@ -746,6 +780,13 @@
  ],
  "ELA": [
   {
+   "date": "2026-12-04",
+   "verdict": "WATCH",
+   "headline": "-11% in a day, target cut 26%, cause unconfirmed",
+   "why": "Event check 1: you must know the event. Price $12.53 vs MOS $9.24.",
+   "sources": []
+  },
+  {
    "date": "2026-12-03",
    "verdict": "WATCH",
    "headline": "-11% in a day, target cut 26%, no news found",
@@ -895,6 +936,13 @@
   }
  ],
  "GRNT": [
+  {
+   "date": "2026-12-04",
+   "verdict": "WATCH",
+   "headline": "-5% with a 13D filed 12-03",
+   "why": "Check who is accumulating and why. Unconfirmed.",
+   "sources": []
+  },
   {
    "date": "2026-12-03",
    "verdict": "WATCH",
@@ -1063,6 +1111,13 @@
   }
  ],
  "INTU": [
+  {
+   "date": "2026-12-04",
+   "verdict": "WATCH",
+   "headline": "Target cut 13%; AI hurting Credit Karma, per CFO",
+   "why": "Q2 guide of 6-7% growth is close to the dossier trigger (<6% for two years); not tripped. Fear, not news (InvestED 249).",
+   "sources": []
+  },
   {
    "date": "2026-12-03",
    "verdict": "WATCH",
@@ -1839,6 +1894,13 @@
  ],
  "NRDS": [
   {
+   "date": "2026-12-04",
+   "verdict": "WATCH",
+   "headline": "-7% in a day, target cut 17%, cause unconfirmed",
+   "why": "Find the cause before judging. Price $8.21 below MOS $11.00.",
+   "sources": []
+  },
+  {
    "date": "2026-12-03",
    "verdict": "WATCH",
    "headline": "-7% in a day, target cut 17%, no news found",
@@ -2111,6 +2173,15 @@
  ],
  "PARR": [
   {
+   "date": "2026-12-04",
+   "verdict": "WATCH",
+   "headline": "8-K 1.01/1.02: agreement entered and terminated, contents unconfirmed",
+   "why": "Event check 5: read the filing; is it a supply or financing deal? Price $60.92 below MOS $80.53.",
+   "sources": [
+    "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=821483&type=8-K"
+   ]
+  },
+  {
    "date": "2026-12-03",
    "verdict": "WATCH",
    "headline": "8-K items 1.01 and 1.02: agreement entered and terminated",
@@ -2300,6 +2371,13 @@
  ],
  "QFIN": [
   {
+   "date": "2026-12-04",
+   "verdict": "WATCH",
+   "headline": "+8% in a day after 22% target cut",
+   "why": "Dossier is TOO HARD; no trigger news found.",
+   "sources": []
+  },
+  {
    "date": "2026-12-01",
    "verdict": "WATCH",
    "headline": "Class-action headline; target cut 22%",
@@ -2380,13 +2458,6 @@
    "verdict": "NOISE",
    "headline": "Down 8% in 5 days, no news",
    "why": "Dossier TOO HARD; no named trigger appeared. Watch regulatory flow.",
-   "sources": []
-  },
-  {
-   "date": "2026-10-09",
-   "verdict": "NOISE",
-   "headline": "Down 9% over 5 days with US-listed Chinese ADRs",
-   "why": "A market-wide move. Country and VIE risk is a standing checklist item for China ADRs (METHOD 2), not news.",
    "sources": []
   }
  ],
@@ -2943,6 +3014,13 @@
   }
  ],
  "URBN": [
+  {
+   "date": "2026-12-04",
+   "verdict": "WATCH",
+   "headline": "-17% in 5 days, no headlines",
+   "why": "Check guidance and inventory. Price $79.54 vs MOS $15.06.",
+   "sources": []
+  },
   {
    "date": "2026-12-03",
    "verdict": "WATCH",
