@@ -5,13 +5,13 @@ verdict: WATCH
 confidence: 3
 entry: [90, 70, 50]
 trim: 125
-updated: 2026-11-28
-price_at_update: 108.01
+updated: 2026-12-05
+price_at_update: 102.56
 summary: "A high-ROIC brand with net cash and a new CEO, but US sales are shrinking, street EPS falls again next year and TTM EPS is flattered by a tariff refund; wait for $90 or proof that the product fix works; the founder has now gone public with a board challenge."
 ---
 # LULU · lululemon athletica inc.
 
-> **Verdict: WATCH** (confidence 3/5) · price $108.01 on 2026-11-27 · tranches $90 / $70 / $50 · trim above $125
+> **Verdict: WATCH** (confidence 3/5) · price $102.56 on 2026-12-04 · tranches $90 / $70 / $50 · trim above $125
 > ROIC is 31–41% and the company has $1.39B net cash, but US comparable sales fell in Q2, the FY26 earnings guide was cut twice, and the street expects EPS to fall about 28% this year and a further 9% next year. The screen's TTM EPS of $12.15 overstates today's earnings: underlying is ~$8.75 after removing the tariff refund. At $108.01 the stock is ~12.3x that, fair at best, and 20% above tranche 1 ($90) after a 5% rise this week. The one new fact is founder Chip Wilson (about 8%) launching a public campaign for board changes on 27 Nov, reported without nominees and unconfirmed in detail; it adds governance noise and possible activist interest, but changes neither value nor the call. Q3 results (~3 Dec) are the next test. Research, not advice.
 
 ## R · Radar
@@ -22,6 +22,8 @@ summary: "A high-ROIC brand with net cash and a new CEO, but US sales are shrink
 - Leadership additions: Ben Hallam (ex-Four Seasons marketing) became Chief Brand Officer on 9 Nov and Emily Sunderland (ex-BCG partner) becomes Chief Strategy Officer on 23 Nov; CTO and Chief Communications roles are still open [10]. More turnover under the new CEO, which the "further CEO turnover" trigger does not cover (it is about the CEO), but it widens the changed-team risk.
 - Next report ~2026-12-03 on the screen (one calendar lists 10 Dec; unconfirmed).
 - **Street:** 29 analysts, rating 3.24/5 (1 buy, 30 hold, 5 sell, 1 strong sell in the data), targets $44 / $104.40 / $255 (as of 2026-11-28; no new actions in the data). Cantor Fitzgerald initiated at Neutral, target $121 (10 Nov). Earlier: Wolfe Underperform $75 on 22 Oct; Wells Fargo Equal-Weight, target $95→$90 on 19 Oct). The mean target ($104.40) is now ~3% *below* the price ($108.01). Street EPS growth is −29.7% this year and −7.6% next. Signal: contrarian. The street fears a longer reset than the screen assumes. My underlying EPS (~$8.75) already matches its path (~$9.5 this year, ~$8.65 next), so I do not see it as ahead of the street, only as agreeing with it on earnings and disagreeing on how long it lasts.
+
+- **Update 2026-12-05:** price $102.56 on 2026-12-04 (-5% in a week, 55% off the high), 14% above tranche 1 ($90). **Q3 results are not out yet**: the screen's next-report field now reads 2027-03-04 (which assumes Q3 has passed), but my search found no Q3 release, and calendars conflict (Zacks 8 Dec, another 10 Dec; unconfirmed). Q3 guide stays revenue $2.29-2.32B (-10% to -11%) and EPS $0.93-0.98. Founder Chip Wilson's public board challenge (Radar 28 Nov) is unchanged; a Radar note on 1 Dec says Black Friday store traffic was weak, which is unconfirmed [11]. Street: 29 analysts, mean $104.23, low $44, high $255, no new actions; EPS -29.8% this year and -8.9% next. The price is about level with the mean target.
 
 ## U · Understand
 - **The business in one sentence:** lululemon designs and sells premium athletic apparel and footwear, mostly through its own stores and website.
@@ -49,7 +51,7 @@ summary: "A high-ROIC brand with net cash and a new CEO, but US sales are shrink
 ## R · Reduce basis (tranches only, no options)
 | Tranche | Price | Basis | Status |
 |---|---|---|---|
-| 1 | $90 | ≈ Payback on normalised FCF (~$86–89) and ~10x underlying EPS. The corrected Sticker is only ~$46 and the MOS ~$23, so this tranche rests on cash-flow Payback and a P/E, not on the Sticker; I accept that because the Sticker's 12x exit P/E is harsh for a net-cash 30% ROIC brand, but tranche 3 ($50) is the level where the Sticker agrees | Not yet (price $108.01, 20% above) |
+| 1 | $90 | ≈ Payback on normalised FCF (~$86–89) and ~10x underlying EPS. The corrected Sticker is only ~$46 and the MOS ~$23, so this tranche rests on cash-flow Payback and a P/E, not on the Sticker; I accept that because the Sticker's 12x exit P/E is harsh for a net-cash 30% ROIC brand, but tranche 3 ($50) is the level where the Sticker agrees | Not yet (price $102.56, 14% above) |
 | 2 | $70 | ≈ 8x underlying EPS of $8.75 | Not triggered |
 | 3 | $50 | ≈ corrected Sticker ($46) and ~4x underlying EPS ex $12 of net cash per share | Not triggered |
 
@@ -115,6 +117,7 @@ No deep dive model exists for LULU.
 11. [Yahoo Finance: founder Chip Wilson launches a public challenge (27 Nov 2026)](https://finance.yahoo.com/markets/stocks/articles/lululemon-athletica-lulu-founder-chip-181455378.html) (read: ~8% stake, board-change demands, open to outside activists, no nominees named)
 
 ## Changelog
+- 2026-12-05: refreshed. Verdict stays WATCH (3/5); tranches $90 / $70 / $50 and trim $125 unchanged. Price $102.56 (-5% in a week, 55% off the high), 14% above tranche 1. Q3 not yet reported (date unconfirmed, 8-10 Dec; the screen's March date is wrong for now). Street mean $104.23, EPS -29.8% / -8.9%. Professor review (minor): (1) tranche 1 ($90) rests on normalised FCF of ~$1.1B; on the last fiscal FCF of $0.92B, 8-year Payback plus net cash is ~$72-74, so if FCF stays near $0.9B tranche 1 is too high and tranche 2 ($70) is the real Payback level. Q3 FCF and inventory are the check. (2) The corrected Sticker (~$46 at 6%) is an optimistic case because Street EPS is -29.8% / -8.9%; the lowest-year rule would give less, so I rely on the cash-flow methods and P/E and say so. (3) The 22 Oct 8-K (Items 5.02 / 7.01) is still unopened; I could not read it this run.
 - 2026-11-28: refreshed. Verdict stays WATCH (3/5); tranches $90 / $70 / $50 and trim $125 unchanged. Price $108.01 (+5% in a week, 52% off the high), 20% above tranche 1 and ~3% above the Street mean ($104.40; 29 analysts, EPS −29.7% / −7.6%, no new actions). New: founder Chip Wilson (~8%) launched a public board challenge on 27 Nov [11]; no nominees or filings found, and the status of the May cooperation agreement is unconfirmed. Professor review (minor): the Radar mean-target line now reads above-price correctly; InvestED 479 (a warranty cut to one year is a quality red flag; a lead, not a verdict) is noted in L; the 22 Oct 8-K is still unopened and Elliott's current stake still unconfirmed. Next check: Q3 results (~3 Dec; guide revenue −10% to −11%, EPS $0.93–0.98).
 - 2026-11-21: refreshed. Verdict stays WATCH (3/5); tranches $90 / $70 / $50 and trim $125 unchanged. Price $102.62 (−3% in a week, 55% off the high), 14% above tranche 1 and ~1.7% below the Street mean ($104.40, 29 analysts, EPS −29% / −9%, no new actions). New: Chief Brand Officer Ben Hallam (9 Nov) and Chief Strategy Officer Emily Sunderland (23 Nov) [10]; no new guidance or filings found. The 22 Oct 8-K (5.02, 7.01) is still unopened and Elliott's current stake is still unconfirmed. The screen still has no Sticker (rebase needed); Payback $94.87 and Ten Cap $178 are on TTM numbers inflated by the tariff refund, and my corrected ~$86 / ~$104 stand. Next check: Q3 results (~3 Dec; guide revenue −10% to −11%, EPS $0.93–0.98).
 - 2026-11-14: refreshed. Verdict stays WATCH (3/5); tranches $90 / $70 / $50 and trim $125 unchanged. Price $105.65 (−5% in a week, 53% off the high), 17% above tranche 1. Street: 29 analysts, mean $104.40, EPS −29% / −9%; Cantor initiated Neutral at $121 (10 Nov). Searches found no new company news. Professor review: the 22 Oct 8-K (Items 5.02 and 7.01) is now in R, but I could not open it (probably the third director promised by 1 Oct; unconfirmed), and Elliott's current stake is still unconfirmed (only 2025-26 reports). Next check: Q3 results ~2026-12-03 (guide: revenue −10% to −11%, EPS $0.93–0.98).

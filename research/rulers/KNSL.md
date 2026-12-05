@@ -5,13 +5,13 @@ verdict: WATCH
 confidence: 4
 entry: [160, 130, 90]
 trim: 285
-updated: 2026-11-28
-price_at_update: 416.04
+updated: 2026-12-05
+price_at_update: 411.32
 summary: "An exceptional specialty insurer (Q3 combined ratio 75.4%, ROIC 23%), but premiums are shrinking and the price is far above every earnings-based value once the 75% combined ratio is normalised (~$90–$160); wait for a much lower price."
 ---
 # KNSL · Kinsale Capital Group, Inc.
 
-> **Verdict: WATCH** (confidence 4/5) · price $416.04 on 2026-11-27 · tranches $160 / $130 / $90 · trim above $285
+> **Verdict: WATCH** (confidence 4/5) · price $411.32 on 2026-12-04 · tranches $160 / $130 / $90 · trim above $285
 > Q3 confirmed the business (combined ratio 75.4%, reserves still favourable) and also the slowdown (gross written premiums −4.8%, earned premium only +3.0%). The screen's BUY* (Sticker $688) uses 15% growth and operating cash flow that includes float. On the record-quarter run rate (operating EPS ~$22.80, 75% combined ratio) and 7% growth, Sticker is ~$155, Payback ~$234 and Ten Cap ~$229; but that run rate is probably a peak, and at an 85% combined ratio the same three methods give ~$110, ~$167 and ~$160. Even the optimistic 10% case is only ~$282. The price rose another 4.4% this week to $416.04 on no new company news I could find, so it is now 2.6x tranche 1 ($160) and above every tranche. The CFO retirement is planned, with an internal successor, so it is not a changed-story signal. Research, not advice.
 
 ## R · Radar
@@ -19,6 +19,8 @@ summary: "An exceptional specialty insurer (Q3 combined ratio 75.4%, ROIC 23%), 
 - Radar 2026-10-23 to 10-29: WATCH. Q3 combined ratio 75.4%, premiums −4.8%, CFO transition 8-K; the trigger "new CEO plus guidance cut" is not met.
 - Radar since 29 Oct: nothing new. No guru holders in the 13F data (lag ~4 months).
 - **Street:** 9 analysts, rating 3.17/5 (1 buy, 9 hold, 2 sell in the data; the counts sum to 12 against 9 analysts, a data oddity I leave as given), targets $285 / $354.56 / $405 (as of 2026-11-28; mean $355, no new actions this week; Wells Fargo Equal-Weight, target cut $377→$348 on 12 Oct, single secondary source). RBC kept Sector Perform and raised its target $375→$400; Cantor kept Neutral and raised $264→$285 (26 Oct). The mean target is now 15% *below* the price and about twice the screen's Sticker ($170). EPS growth is −0.5% next year and +13.0% this year; the lowest single year comes first (LESSONS 2026-11-21), so the rule rate is about 0%, and my 7% is an optimistic case, not the rule case. Signal: contrarian (the screen likes it, the street does not). The street sees a softening E&S property market and falling premiums; my corrected values agree with it, so I treat the screen's BUY* as the outlier.
+
+- **Update 2026-12-05:** price $411.32 on 2026-12-04 (-1.1% in a week, 2.5% off the high), 2.6x tranche 1 ($160). Street: 9 analysts, mean $354.56 (unchanged), low $285, high $405, no new actions; the mean is 14% below the price. EPS growth +13.1% this year and -0.8% next, so the rule rate stays ~0% and my 7% is still the optimistic case. No company news found this week (a web search returned only stale quotes). Radar: nothing new since 29 Oct. The next test is the Q4 report (~2027-01-21).
 
 ## U · Understand
 - **The business in one sentence:** Kinsale underwrites hard-to-place commercial insurance in the US excess & surplus (E&S) market, mostly small accounts sold through wholesale brokers, using its own technology to keep costs low.
@@ -56,7 +58,7 @@ The Q3 ratio is a record-class result: 2025's full year (EPS $21.65) and the nin
 
 | Tranche | Price | Basis | Status |
 |---|---|---|---|
-| 1 | $160 | 85% combined-ratio case: Ten Cap ~$160 and Payback ~$167 agree (two corrected methods); ~1.9x book ($85.25) | Not triggered (price $416.04, 2.6x) |
+| 1 | $160 | 85% combined-ratio case: Ten Cap ~$160 and Payback ~$167 agree (two corrected methods); ~1.9x book ($85.25) | Not triggered (price $411.32, 2.6x) |
 | 2 | $130 | 90% combined-ratio case: Ten Cap ~$130 and Payback ~$136 | Not triggered |
 | 3 | $90 | rule Sticker on the screen's peak-rebased EPS ($13.23) at 7% growth, ~1.1x book | Not triggered |
 
@@ -121,6 +123,7 @@ Deep dive model (`reports/model/KNSL.md`): 10-year DCF at 9.6% WACC gives **$402
 6. [Kinsale 10-Q for the quarter to 30 Sep 2026 (SEC EDGAR)](https://www.sec.gov/Archives/edgar/data/0001669162/000166916226000050/knsl-20260930.htm) (premium totals, cash-flow and investment notes read; the reserve-development text was cut off in my read, so the $19.7M figure still rests on the earnings release [1])
 
 ## Changelog
+- 2026-12-05: refreshed. Verdict stays WATCH (4/5); tranches $160 / $130 / $90 and trim $285 unchanged. Price $411.32 (-1.1% in a week, 2.5% off the high), 2.6x tranche 1. Street mean $354.56, no new actions; EPS growth +13.1% / -0.8%. No company news found; Radar nothing new. The 10-K and reserve-development text are still unread (carried from earlier versions); Q4 (~2027-01-21) is the next test.
 - 2026-11-28: refreshed. Verdict stays WATCH (4/5); tranches $160 / $130 / $90 and trim $285 unchanged. Price $416.04 (+4.4% in a week, 1.4% off the high), 2.6x tranche 1; the market now pays ~18x operating EPS and 4.9x book. Street: 9 analysts, mean $354.56 (15% below the price), no new actions. Searches found no new company news (a StockStory note dated 11 Nov quotes $397.95; other snapshots conflict, so I used the screen). Professor review (minor): Street growth now shows the lowest year first (-0.5%) and labels my 7% as optimistic; the 10-K and reserve-development text are still unread. Radar since 29 Oct: nothing new. The Q4 report (~2027-01-21) is the next test.
 - 2026-11-21: refreshed. Verdict stays WATCH (4/5); tranches $160 / $130 / $90 and trim $285 unchanged. Price $398.58 (+0.7% in a week, 5.5% off the high), 2.5x tranche 1; at that price the market pays ~17.5x operating EPS and 4.7x book. Street: 9 analysts, mean $354.56 (was $349), no new actions in the data; a secondary source lists Wells Fargo cutting to $348 on 12 Oct. Searches found no company news after the Q3 release and the CFO 8-K (a Zacks note repeats the Q3 beat and the competition, falling-premium and valuation risks); undated quote snapshots of ~$357-360 appeared in search results but conflict with the screen's $398.58 on 20 Nov, so I used the screen. Radar since 14 Nov: nothing new. The 10-K and reserve-development text are still unread; the Q4 report (~2027-01-21) is the next test.
 - 2026-11-14: refreshed. Verdict stays WATCH (4/5). Professor major issue fixed: tranche 1 no longer rests on Q3 x 4 at a 75.4% combined ratio. A combined-ratio sensitivity (75 / 85 / 90%) is added in Reduce basis and tranches are reset to $160 / $130 / $90 (was $230 / $190 / $155): tranche 1 is where Ten Cap and Payback on an 85% ratio agree, tranche 3 is the Sticker on the screen's rebased EPS $13.23 at 7%. Trim $285 unchanged. Price $395.89 (+3% in a week, 6% off the high; the screen flags cheap-without-an-event). Street mean $349, 9 analysts, no new actions. A search confirmed Q3 (combined ratio 75.4%, nine-month 76.1%, GWP -4.8%, property -19.3%, net income $98.1M after a $37.6M realised loss); nothing newer was found. The 10-K and reserve text were still not read. The screen's 22 Oct 8-K (5.02) is the CFO transition already covered. Next check: Q4 results ~2027-01-21.

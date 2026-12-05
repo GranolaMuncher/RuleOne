@@ -5,18 +5,18 @@ verdict: WATCH
 confidence: 4
 entry: [95, 71, 57]
 trim: 145
-updated: 2026-11-28
-price_at_update: 239.14
+updated: 2026-12-05
+price_at_update: 229.16
 summary: "A best-in-class auto insurer earning near the top of the cycle (nine-month net income $8.7B, $1.5B of favorable reserve release); on normalised EPS of ~$13.4 the stock is ~18x and fair value is $95-115, so wait."
 ---
 # PGR · Progressive Corporation
 
-> **Verdict: WATCH** (confidence 4/5 in the business) · price $239.14 on 2026-11-27 · tranches $95 / $71 / $57 · trim above $145
-> Progressive is a wonderful insurer: ROIC 23% a year on average, no dilution, 15/15 on the Big Five. But TTM EPS ($19.93) comes from a combined ratio of ~87.5 against a company target of 96. The screen's new Sticker ($109.54) already rebases to the 5-year-average EPS of $9.41, and my normalised figures ($115 at 8% growth, ~$175 at 10%) agree with it. Premium growth is 4%, average premium per policy is falling about 2%, the accident-year loss ratio is rising, and reserve releases hold the reported ratio down. October (reported 11-18) shows a combined ratio of 91.2 against 89.7 a year earlier, premiums written +1%, net income -2%: the cycle is still softening. The price is 2.18x the Sticker (2.5x tranche 1) and there is no event. Not investment advice.
+> **Verdict: WATCH** (confidence 4/5 in the business) · price $229.16 on 2026-12-04 · tranches $95 / $71 / $57 · trim above $145
+> Progressive is a wonderful insurer: ROIC 23% a year on average, no dilution, 15/15 on the Big Five. But TTM EPS ($19.93) comes from a combined ratio of ~87.5 against a company target of 96. The screen's new Sticker ($109.54) already rebases to the 5-year-average EPS of $9.41, and my normalised figures ($115 at 8% growth, ~$175 at 10%) agree with it. Premium growth is 4%, average premium per policy is falling about 2%, the accident-year loss ratio is rising, and reserve releases hold the reported ratio down. October (reported 11-18) shows a combined ratio of 91.2 against 89.7 a year earlier, premiums written +1%, net income -2%: the cycle is still softening. The price is 2.09x the Sticker (2.4x tranche 1) and there is no event; I found no new company news since the October results. Not investment advice.
 
 ## R · Radar
-On the list as BUY*, tier A, rank 2.5 (the Sticker was rebased from $361.85 to $109.54 on 2026-10-31), 2 of 3 methods agree (Payback $328, Ten Cap $301 this week). Both of those depend on operating cash flow that includes float (insurance premiums held before claims), so I don't trust them (see Numbers). Flags: financial (OCF tests less meaningful); peak earnings (TTM EPS 2.1x its 5-year average); cheap without an event (drawdown only -0.8%). Radar on 2026-10-15/16 was WATCH (nothing newer); the 2026-11-18 8-K was the October monthly release (Reg FD). No 13F guru holders in the data; no InvestED episode notes on this company. A deep-dive model exists (`reports/model/PGR.md`, price $210 as of 2026-10-02).
-**Street:** 21 analysts, 4 strong buy / 4 buy / 15 hold / 1 sell / 1 strong sell (rating 2.64/5), targets $194 / $234 / $265 (2026-11-28; the mean crept from $230.4 to $234.2 in five weeks; no new actions listed). The mean is 2.1% **below** the price. EPS growth +1.1% this year, **-13.0% next year**. The tag `contrarian` here means the Street is cautious on a name the screen still ranks BUY*. I think the Street is right: it sees the softening cycle and the screen's old 15% windage did not. The price ($239.14) is just above the mean target; the targets are not a value input (METHOD 6), and my MOS and Sticker are far below them.
+On the list as BUY*, tier A, rank 2.5 (the Sticker was rebased from $361.85 to $109.54 on 2026-10-31), 2 of 3 methods agree (Payback $328, Ten Cap $301 this week). Both of those depend on operating cash flow that includes float (insurance premiums held before claims), so I don't trust them (see Numbers). Flags: financial (OCF tests less meaningful); peak earnings (TTM EPS 2.1x its 5-year average); cheap without an event (drawdown only -4.9%). Radar on 2026-10-15/16 was WATCH; on 2026-12-01 it called an analyst-downgrade headline (price -3%) NOISE, with no story-change reason in the feed (its source link was a general downgrades article, so the downgrade itself is unconfirmed); the 2026-11-18 8-K was the October monthly release (Reg FD). No 13F guru holders in the data; no InvestED episode notes on this company. A deep-dive model exists (`reports/model/PGR.md`, price $210 as of 2026-10-02).
+**Street:** 21 analysts, 4 strong buy / 4 buy / 15 hold / 1 sell / 1 strong sell (rating 2.64/5), targets $194 / $234 / $265 (2026-12-05; the mean has been $231.7-234.2 since early November; no new actions listed). The mean is 2.1% **above** the price. EPS growth +1.1% this year, **-13.3% next year**. The tag `contrarian` here means the Street is cautious on a name the screen still ranks BUY*. I think the Street is right: it sees the softening cycle and the screen's old 15% windage did not. The price ($229.16) is just below the mean target; the targets are not a value input (METHOD 6), and my MOS and Sticker are far below them.
 
 ## U · Understand
 - **The business in one sentence:** Progressive sells auto (and some home and commercial) insurance, priced finely by risk, direct and through agents, and invests the float.
@@ -28,7 +28,7 @@ On the list as BUY*, tier A, rank 2.5 (the Sticker was rebased from $361.85 to $
 - **Moat:** cost advantage (a secondary source [3] quotes a nine-month expense ratio of 20.3 against 21.6, but **my arithmetic from the Q3 10-Q statements [8] gives about 21.7% against 21.4%**, so I no longer claim the edge is widening; peer ratios unconfirmed) plus data and pricing skill. *Statement:* Progressive can price risk more finely than rivals at a lower expense base, so it grows while holding margins. *Replication test:* a rival with the same market cap would need years to match the data and telematics. *Disappears test:* drivers would switch quickly, so this is cost and skill, not switching costs. *Pricing power:* limited; insurance is bought on price. A brand isn't automatically a moat (METHOD 3). ROIC: 12.7% (2015), 33.5% (2020), 4.5% (2022), 37.3% (2025). High but volatile; it collapsed in 2022 when claims inflation outran rates.
 - **Management:** shares flat (587M in 2021, 588M in 2025). **Correction to my 2026-10-24 dossier:** debt is not $2.7B (that was 2015 data). The Q2 2026 10-Q shows debt of $8.39B, up from $6.90B at year-end 2025, against shareholders' equity of $34.3B (about 20% debt-to-capital) [4]. That's 0.5 years of FCF, still low, but rising. Nine-month 2026 dividends paid were $8.09B (the annual variable dividend) and buybacks $1.49B [8]; debt at 30 September is still $8.39B against equity of $34.5B (about 20% debt-to-capital). Candid, rule-based reporting (a 96 combined ratio target, monthly results). Proxy pay and insider trading not read.
 - **Values:** an insurer with no obvious conflict; the owner decides.
-- **Would I buy the whole company at this price?** At a $138B market cap against normalised net income of ~$8B (my estimate), that's ~17-18x for a cyclical business. No at $239.14; yes at about $135 (10x).
+- **Would I buy the whole company at this price?** At a $134B market cap against normalised net income of ~$8B (my estimate), that's ~17x for a cyclical business. No at $229.16; yes at about $135 (10x).
 
 ## E · Event
 - **What happened:** Q3 2026 (reported 2026-10-14): net income $2.54B (-3%), combined ratio 88.7 against 89.5; the stock rose ~5% [1][2]. Per the secondary analysis [3] (the author's derivations from cumulative tables, not company figures): nine-month accident-year loss ratio 69.6 against 67.5; $1.54B of favorable prior-year development (2.4 points), about $534M of it in Q3; the nine-month reported ratio of 87.5 would be ~89.9 without it. The Q3 10-Q ([8]; read in part) shows, in $M: debt 8,389 (unchanged from Q2), equity 34,485, investments 99,197, net premiums earned 21,869 (Q3) and 64,410 (nine months), net income 2,542 (Q3) and 8,671 (nine months), dividends paid 8,088 and buybacks 1,490 (nine months). Nine-month favorable prior-year development is $1,536M against $1,068M a year earlier, mostly from accident years 2025 ($975M) and 2024 ($325M) (from a search summary of the filing). Reserve releases are larger than last year, so the reported ratio is flattered more. My own arithmetic from the statements (re-checked this week) gives a Q3 combined ratio of 90.1 (Q3 2025: 86.4 excluding a $950M policyholder credit expense booked in 2025) and 88.9 for nine months (87.2 a year earlier on the same basis); the Q3 loss and LAE ratio is 68.2% against 64.5%. Net premiums earned grew 4.9% in Q3 and 6.3% for nine months. The monthly release said 88.7. The like-for-like ratio is about 4 points worse in Q3, which supports the softening-cycle reading. The MD&A (segment ratios, accident-year ratio) is still cut off in every fetch.
@@ -39,12 +39,12 @@ On the list as BUY*, tier A, rank 2.5 (the Sticker was rebased from $361.85 to $
   4. Resolves within ~3 years — ? the cycle will normalise in 2-3 years, but that's a risk to earnings, not a cure.
   5. No new debt needed — ✔.
   6. Own it for life — ✔ the franchise is one of the few insurers I'd own.
-- **Event or problem?** No event: "cheap without an event". The 11.9x TTM P/E is on peak earnings. The value-trap check says the price isn't cheap on normalised earnings.
+- **Event or problem?** No event: "cheap without an event". The 11.5x TTM P/E is on peak earnings. The value-trap check says the price isn't cheap on normalised earnings.
 
 ## R · Reduce basis (tranches only, no options)
 | Tranche | Price | Basis | Status |
 |---|---|---|---|
-| 1 | $95 | Sticker at 6% growth on normalised EPS $13.4, P/E 16: the rule's lower-of-two (Street EPS +1.1% this year, **-13.0% next**; METHOD 6). This is the rule Sticker, so tranche 1 no longer sits above it. The screen's $109.54 (EPS $9.41, 10%) and my 8% case ($114) are optimistic bounds, not tranches. No second method corrects to this level (Payback is n/a for an insurer; the Ten Cap after debt, ~$120, is a cross-check only) | Not triggered (price $239.14, 2.5x) |
+| 1 | $95 | Sticker at 6% growth on normalised EPS $13.4, P/E 16: the rule's lower-of-two (Street EPS +1.1% this year, **-13.0% next**; METHOD 6). This is the rule Sticker, so tranche 1 no longer sits above it. The screen's $109.54 (EPS $9.41, 10%) and my 8% case ($114) are optimistic bounds, not tranches. No second method corrects to this level (Payback is n/a for an insurer; the Ten Cap after debt, ~$120, is a cross-check only) | Not triggered (price $229.16, 2.4x) |
 | 2 | $71 | The same Sticker at 6% growth but a 12x future P/E (a cyclical's trough multiple): $13.4 × 1.06^10 = $24.0 × 12 = $288 ÷ 4.046. A downside case of one method, set in advance for a deeper fall | Not triggered |
 | 3 | $57 | MOS of the 8% Sticker ($114 ÷ 2) | Not triggered |
 
@@ -76,14 +76,14 @@ Banks and insurers fit the OCF markers poorly (float; MARKERS note). I read book
 - ✔ recession_tested: 2020 ROIC 33%. Confirmed, though 2020 was a low-claims year, so not a clean test.
 
 ## Numbers
-| Item | Screen (2026-11-28) | My view |
+| Item | Screen (2026-12-05) | My view |
 |---|---|---|
 | Sticker | $109.54 (EPS rebased to $9.41, growth capped at 10%; unchanged this week) | ~$95 at 6% (EPS $13.4 × 1.06^10 = $24.0 × P/E 16 = $384 ÷ 4.046); ~$114 at 8% on normalised EPS $13.4, future P/E 16; ~$173 at 10% and P/E 20; $145 if EPS is $17 (combined ratio 90) at 8% |
 | MOS | $54.77 | ~$57 (8% case); ~$87 (10% case) |
 | Payback | $327.59 | Not meaningful: OCF and FCF of $16B include float growth, not owner earnings |
 | Ten Cap | $300.59 | Same flaw (owner earnings $19.1B against net income $11.7B). On normalised net income: ~$134, ~$120 after debt |
 | Windage | 10% (capped) | 8%: policies +6%, premiums +4%, Street EPS -13.0% next year, +1.1% this year (lowest single year first). Both are below the screen's 10% |
-| P/E | TTM 12.0 (EPS $19.85) | Median 18.2 on volatile EPS; ~18x on normalised $13.4 |
+| P/E | TTM 11.5 (EPS $19.85) | Median 18.2 on volatile EPS; ~18x on normalised $13.4 |
 | Owner earnings | $18.40B | |
 | Net debt | $8.23B | Debt $8.39B (Q2 10-Q) |
 | Cash conversion | 1.32 | Float effect |
@@ -125,6 +125,7 @@ The screen's $9.41 is close to the 96 case. At 87.5 the price is 12.0x; at a 93 
 7. [SEC EDGAR filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=80661&type=10-K). The 10-K and the proxy were **not read**; the Q3 10-Q was read only in part.
 
 ## Changelog
+- 2026-12-05: updated. Price $229.16 (was $239.14, -4.2%); screen Sticker unchanged at $109.54, so the price is 2.09x it (2.4x tranche 1). Street mean $234.0 is now 2.1% above the price; EPS growth +1.1% / -13.3%. Radar 12-01 NOISE (downgrade headline, unconfirmed). Searched for news: nothing newer than the October results (November results are due mid-December). Ladder ($95 / $71 / $57), trim and verdict unchanged (WATCH). Still unread: 10-Q MD&A, 10-K, proxy.
 - 2026-11-28: updated. Price $239.14 (was $235.78); screen Sticker unchanged at $109.54 (2.18x). Fixed the major review: tranche 1 cut to $95 (the 6% lower-of-two Sticker), ladder now $95 / $71 / $57, stop-buying $95; the combined-ratio base is explained (reserve release, October 91.2). New data: October results (combined 91.2 vs 89.7, NPW +1%, net income -2%); Street mean $234.2, EPS growth -13.0% next year. Verdict unchanged (WATCH). Still unread: 10-Q MD&A, 10-K, proxy.
 - 2026-11-14: updated. Price $235.78 (was $227.77, +3.5%); screen Sticker unchanged at $109.54, so the price is 2.15x it. TTM EPS $19.85 (was $19.93). Street mean $232.4, now below the price; Street EPS growth -12.1% next year. Re-derived Q3 ratios from the 10-Q: combined 90.1 against 86.4 like-for-like, so the "expense edge widening" claim was dropped. Tranche 1 relabelled as one method (Sticker). Ladder, trim and verdict unchanged (WATCH). Still unread: 10-Q MD&A, 10-K, proxy.
 - 2026-11-07: updated. Price $227.77 (was $231.28); screen Sticker unchanged at $109.54. Fixed the review: tranche 1 lowered to $110 (two methods agree), a 6% lower-of-two case added ($95), tranches now $110 / $95 / $57 (was $135 / $115 / $87), trim $145 (was $175). Read the Q3 10-Q balance sheet and cash-flow lines: debt $8.39B unchanged, nine-month reserve release $1.54B (up from $1.07B). Street mean flat at $232. Verdict unchanged (WATCH). Still to do: the 10-Q MD&A and the 10-K.

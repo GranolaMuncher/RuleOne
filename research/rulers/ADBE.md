@@ -5,13 +5,13 @@ verdict: WATCH
 confidence: 3
 entry: [190, 165, 145]
 trim: 330
-updated: 2026-11-28
-price_at_update: 234.79
-summary: "A high-ROIC software franchise at ~9x non-GAAP earnings, but generative-AI disruption, a CEO handover (1 Dec) and an interim CFO leave the story unproven; the price ($234.79) is 24% above tranche 1 ($190) after an 8% bounce, with no company news behind it."
+updated: 2026-12-05
+price_at_update: 218.60
+summary: "A high-ROIC software franchise at ~9x non-GAAP earnings, but generative-AI disruption, a CEO handover (1 Dec) and an interim CFO leave the story unproven; the price ($218.60) is 15% above tranche 1 ($190); Q4 results are due 9 Dec."
 ---
 # ADBE · Adobe Inc.
 
-> **Verdict: WATCH** (confidence 3/5) · price $234.79 on 2026-11-27 · tranches $190 / $165 / $145 · trim above $330
+> **Verdict: WATCH** (confidence 3/5) · price $218.60 on 2026-12-04 · tranches $190 / $165 / $145 · trim above $330
 > Adobe still looks like a wonderful business (ROIC ~40%, cash conversion 1.45, debt 0.6 years of FCF) at ~13x GAAP and ~9.6x non-GAAP earnings. The stock bounced 8% this week ($217.71 to $234.79, 35% off the high) and I found no company news behind it; last week's fall and this week's bounce both look like sector and rate moves, which are price, not value (METHOD 7). The price is 24% above tranche 1 ($190), 24% above the 9% Sticker (~$189), 12% above the flat-FCF Payback (~$210), 2% above the 10% Sticker (~$230) and 9% below the SBC-adjusted Ten Cap (~$259). The corrected methods still straddle the price, so there is no margin of safety yet. The screen's Sticker ($537) and Payback ($415) assume 15% growth and I still do not accept them. The open questions are unchanged: whether generative AI turns a toll bridge into a commodity, the CEO handover on 1 Dec and the Q4 print (screen estimate ~22 Dec; one calendar says 9 Dec, unconfirmed). Research, not advice.
 
 ## R · Radar
@@ -21,6 +21,8 @@ summary: "A high-ROIC software franchise at ~9x non-GAAP earnings, but generativ
 - Radar 2026-11-21: WATCH (-9% in five days, software AI fears, no company news); 2026-11-28: NOISE (Black Friday forecasts and an analyst note only). Radar 2026-11-05 to 11-10: WATCH. Citi's Sell call, then a Disney multi-year AI alliance (10 Nov); Radar reads the downgrades as fear, not a story change (InvestED 249), and no sell trigger is hit. No dossier trigger has been touched.
 - Gurus: none in the 13F data (13F lag ~4 months).
 - Next report ~2026-12-22 on the screen's estimate (a calendar site says 9 Dec; unconfirmed); the new CEO Anil Chakravarthy starts 1 Dec, per Adobe's own announcement [12]. InvestED 275/429 (check whether the story has changed) and 414 (verify AI research) apply here: Citi's reason is a secondary summary and I have not verified it.
+
+- **Update 2026-12-05:** price $218.60 on 2026-12-04 (-7% in a week, 40% off the high), 15% above tranche 1 ($190). **Q4 and FY26 results are confirmed for Wednesday 9 December after the close** (call 2:00pm PT) [13]; the screen's 22 Dec estimate was wrong, so the open date question is closed. Anil Chakravarthy became CEO on 1 Dec (Adobe's release [12]). Radar logged an 8-K/A under Item 5.02 on 2 Dec whose contents I have not read, so I make no claim about it. I found no company news behind this week's fall (a web search returned only older articles), so I treat it as price, not value. Street: mean $264.64 (was $266.91), 33 analysts, low $140, high $373, no new actions; signal contrarian. Radar 2 and 3 Dec: WATCH, no sell trigger touched (the 'guidance cut within 12 months of the new CEO' trigger is untested until the 9 Dec guide).
 
 ## U · Understand
 - **The business in one sentence:** Adobe sells subscription software that creative, marketing and document workers use to make, edit, sign and manage digital content.
@@ -50,7 +52,7 @@ summary: "A high-ROIC software franchise at ~9x non-GAAP earnings, but generativ
 ## R · Reduce basis (tranches only, no options)
 | Tranche | Price | Basis | Status |
 |---|---|---|---|
-| 1 | $190 | = the 9% Sticker ($189), and below flat-FCF Payback ($210) and the SBC-adjusted Ten Cap ($259), so all three corrected methods sit at or above it (LESSONS 2026-10-31: tranche 1 must not exceed the rule Sticker) | Not triggered (price $234.79, 24% above) |
+| 1 | $190 | = the 9% Sticker ($189), and below flat-FCF Payback ($210) and the SBC-adjusted Ten Cap ($259), so all three corrected methods sit at or above it (LESSONS 2026-10-31: tranche 1 must not exceed the rule Sticker) | Not triggered (price $218.60, 15% above) |
 | 2 | $165 | ~9x GAAP EPS of $17.91, midway to tranche 3 | Not triggered |
 | 3 | $145 | ≈ 8x GAAP EPS of $17.91; room for an AI-erosion case | Not triggered |
 
@@ -117,7 +119,10 @@ Deep dive model (`reports/model/ADBE.md`): a 10-year DCF at 10.5% WACC gives **$
 11. [StockStory: software shares fall, 17 Nov 2026 (Adobe −3.5%; yields, Fed, fund-manager survey)](https://stockstory.org/us/stocks/nasdaq/adbe/news/why-up-down/adobe-docusign-intuit-mongodb-and-workday-shares-are-falling-what-you-need-to-know)
 12. [Adobe: Anil Chakravarthy to become President and CEO on 1 Dec 2026](https://news.adobe.com/news/2026/09/adobe-announces-anil-chakravarthy-to-become-president-and-ceo)
 
+13. [Adobe to announce Q4 and FY2026 results on 9 Dec 2026](https://investingnews.com/adobe-to-announce-q4-fy2026-earnings-results-on-dec-9-2026/) (also [Finviz copy](https://finviz.com/news/428037/adobe-to-announce-q4-fy2026-earnings-results-on-dec-9-2026))
+
 ## Changelog
+- 2026-12-05: refreshed. Verdict stays WATCH (3/5); tranches $190 / $165 / $145 and trim $330 unchanged. Price $218.60 (-7% in a week, 40% off the high), 15% above tranche 1. Q4 results confirmed for 9 Dec [13] (the screen's 22 Dec was wrong). Street mean $264.64, no new actions. No company news found for the fall; the 8-K/A (Item 5.02, 2 Dec) is unread. Professor review (minor): tranche 1's support is two methods, not three: the 9% Sticker ($189) and flat-FCF Payback ($210, about $172 after stock pay); the SBC-adjusted Ten Cap ($259) sits above tranche 1 but is not independent support for it. FY25 SBC (~$1.94B) is still an aggregator figure. Next check: the 9 Dec print, in particular the FY27 guide and net new ARR.
 - 2026-11-28: refreshed. Verdict stays WATCH (3/5); tranches $190 / $165 / $145 and trim $330 unchanged. Price $234.79 (+8% in a week, 35% off the high), 24% above tranche 1. Searches found no company news this week; Radar logged only noise. Street unchanged (mean $266.91, 33 analysts, EPS +16.9% / +12.0%). Professor review (minor): the CEO name and 1 Dec date are now sourced to Adobe's release [12]; I read the FY25 10-K's equity statement (FY24 SBC $1,833M) but the FY25 SBC line was cut off in my reads, so ~$1.94B stays an aggregator figure; event check 6 stays "?" and the whole-company answer now says "tentatively yes, on price alone". Next checks: CEO starts 1 Dec; Q4 print (~22 Dec on the screen's estimate).
 - 2026-11-21: refreshed. Verdict stays WATCH (3/5); tranches $190 / $165 / $145 and trim $330 unchanged. Price $217.71 (−10% in a week, 40% off the high), now 15% above tranche 1 and 15% above the 9% Sticker (~$189), about level with flat-FCF Payback (~$210), below the 10% Sticker (~$230) and the SBC-adjusted Ten Cap (~$259). I found no company news; the one confirmed driver is the 17 Nov software sell-off on rising yields [11]. I did not move the ladder: a price fall is not a change in value, and tranche 1 still stands on the 9% Sticker. Street: mean $266.91, 33 analysts, no new actions in the data. Radar since 14 Nov: nothing new. The 10-K and proxy (SBC, incentives) were still not re-read, so SBC is an aggregator figure. Next checks: new CEO 1 Dec; Q4 print (22 Dec on the screen's estimate; one calendar says 9 Dec).
 - 2026-11-14: refreshed. Verdict stays WATCH (3/5). Price $243.08 (+1.6% in a week, 33% off the high). Tranches lowered to $190 / $165 / $145 (was $210 / $190 / $145) so tranche 1 equals the 9% rule Sticker ($189) instead of sitting above it (Professor review, LESSONS 2026-10-31); the price is 28% above it. Street: mean $266.91, 33 analysts, rating 2.97; RBC kept Outperform ($315) on 11 Nov; no new downgrades found. Summary price fixed ($264 to $243). Searches found no new company news; the CEO handover (1 Dec, Anil Chakravarthy; one report says Creative head David Wadhwani is also leaving) and the Q4 print (~22 Dec) are the next tests. SBC is still an aggregator figure; the 10-K and proxy were not re-read. "Seat counts" stays a trigger only if Adobe discloses them.
