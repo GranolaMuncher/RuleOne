@@ -1,25 +1,108 @@
-{"date": "2026-12-04",
- "summary": "No dossier sell trigger confirmed tripped. Blue Bird fell ~25% on a beat after calling FY27 an investment year (WATCH, numbers unconfirmed). Par Pacific filed an 8-K ending one agreement and entering another (contents unconfirmed). Copart is still down on its margin squeeze. ELA, NRDS and URBN fell with no news found. Most other signals are analyst target cuts. Not investment advice.",
+{
+ "date": "2026-12-05",
+ "summary": "No sell trigger tripped today. Intuit cut FY27 revenue growth to 8-9% on Credit Karma weakness; TurboTax thesis intact but the Q2 guide sits close to the dossier trigger. Blue Bird fell 26% on a softer FY27 outlook and the cause is unconfirmed. PARR and CNM have 8-K or deal items to read for debt. An AI-linked selloff (MSFT, NVDA, AVGO, AMAT) moved price, not value.",
  "items": [
-  {"ticker": "BLBD", "verdict": "WATCH", "headline": "Falls 25% on a beat; FY27 called an 'investment year'", "why": "Event checks 3-5: is the drop temporary, does the fix need no debt? No FY27 numbers or debt mention found; 78% decline is an analyst worry, unconfirmed. Price $56.98 vs MOS $35.52.", "sources": ["https://www.fool.com/investing/2026/12/03/why-blue-bird-corporation-stock-crashed-today/"]},
-  {"ticker": "PARR", "verdict": "WATCH", "headline": "8-K 1.01/1.02: agreement entered and terminated, contents unconfirmed", "why": "Event check 5: read the filing; is it a supply or financing deal? Price $60.92 below MOS $80.53.", "sources": ["https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=821483&type=8-K"]},
-  {"ticker": "AGX", "verdict": "NOISE", "headline": "Earnings beat, record revenue", "why": "Price far above MOS $24.60; no story change found.", "sources": ["https://finance.yahoo.com/markets/stocks/articles/argan-surges-crushing-q3-earnings-221741049.html"]},
-  {"ticker": "ELA", "verdict": "WATCH", "headline": "-11% in a day, target cut 26%, cause unconfirmed", "why": "Event check 1: you must know the event. Price $12.53 vs MOS $9.24.", "sources": []},
-  {"ticker": "NRDS", "verdict": "WATCH", "headline": "-7% in a day, target cut 17%, cause unconfirmed", "why": "Find the cause before judging. Price $8.21 below MOS $11.00.", "sources": []},
-  {"ticker": "URBN", "verdict": "WATCH", "headline": "-17% in 5 days, no headlines", "why": "Check guidance and inventory. Price $79.54 vs MOS $15.06.", "sources": []},
-  {"ticker": "GRNT", "verdict": "WATCH", "headline": "-5% with a 13D filed 12-03", "why": "Check who is accumulating and why. Unconfirmed.", "sources": []},
-  {"ticker": "CPRT", "verdict": "WATCH", "headline": "Still -14% in 5 days after profit drop and margin squeeze", "why": "Event checks 5, 6: check the 10-Q for debt and margin recovery. Price $33.20 vs MOS $20.85.", "sources": ["https://www.fool.com/earnings/takeaways/2026/12/03/copart-3-key-takeaways-for-long-term-investors/"]},
-  {"ticker": "INTU", "verdict": "WATCH", "headline": "Target cut 13%; AI hurting Credit Karma, per CFO", "why": "Q2 guide of 6-7% growth is close to the dossier trigger (<6% for two years); not tripped. Fear, not news (InvestED 249).", "sources": []},
-  {"ticker": "QFIN", "verdict": "WATCH", "headline": "+8% in a day after 22% target cut", "why": "Dossier is TOO HARD; no trigger news found.", "sources": []},
-  {"ticker": "APP", "verdict": "NOISE", "headline": "-6% in a day, no business news", "why": "Price far above MOS $222.75.", "sources": []}
+  {
+   "ticker": "INTU",
+   "verdict": "WATCH",
+   "headline": "FY27 revenue cut to 8-9% (Credit Karma 3-7%); stock -13%, target cut 13%",
+   "why": "Cut is all Credit Karma, not TurboTax; dossier must-stay-true (1) 8-9% FY27 still holds. Q2 guide 6-7% is near the <6% trigger but not tripped. Price 271.94 under trim 282, above entry 192. Fear, InvestED 249.",
+   "sources": [
+    "https://www.tikr.com/blog/intuit-sinks-13-on-revenue-guidance-cut-as-ceo-calls-ai-tools-new-front-doors-for-discovery",
+    "https://stocktwits.com/news-articles/markets/equity/intu-stock-draws-multiple-price-target-cuts-after-lowering-fy-27-revenue-outlook/cNbSiPrR9KH"
+   ]
+  },
+  {
+   "ticker": "BLBD",
+   "verdict": "WATCH",
+   "headline": "Down 26% in a day after FY27 outlook; target cut 20%",
+   "why": "Event checks 3-5 unanswered: reason for the softer FY27 outlook and any new debt unconfirmed. Price 56.98 vs MOS 35.52 (Ten Cap 60.34). Flag: owner earnings <75% of net income (marker).",
+   "sources": [
+    "https://finance.yahoo.com/markets/stocks/articles/blue-bird-blbd-stock-fair-031537726.html"
+   ]
+  },
+  {
+   "ticker": "PARR",
+   "verdict": "WATCH",
+   "headline": "8-K 1.01/1.02: agreement entered and terminated, contents unconfirmed",
+   "why": "Event check 5: read the 8-K; is it a supply/financing deal? Price 60.92 below MOS 80.53. A search found no coverage of the filing.",
+   "sources": [
+    "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=821483&type=8-K"
+   ]
+  },
+  {
+   "ticker": "CNM",
+   "verdict": "WATCH",
+   "headline": "Down 6%; Bain sells Harrington to Core & Main for $2.05B",
+   "why": "Event check 5: how is the deal funded? Flag: debt >3 years of FCF and an 8-K with 3.02 equity sale. Price 44.64, MOS 24.41, above Ten Cap 28.91. Check the financing.",
+   "sources": [
+    "https://finance.yahoo.com/markets/stocks/articles/bain-capital-announces-2-05-170000369.html"
+   ]
+  },
+  {
+   "ticker": "POWL",
+   "verdict": "NOISE",
+   "headline": "Down 7%, target cut 18%, no business news",
+   "why": "Analyst cut is fear (InvestED 249). Price 158.57 is above MOS 64.79 and Ten Cap 134.10, so no buy case.",
+   "sources": []
+  },
+  {
+   "ticker": "ELA",
+   "verdict": "NOISE",
+   "headline": "Down 8%, target cut 26% on thin coverage (2 analysts)",
+   "why": "No headlines. Price 12.53 vs MOS 9.24; micro-cap, not enough to judge.",
+   "sources": []
+  },
+  {
+   "ticker": "MSFT",
+   "verdict": "NOISE",
+   "headline": "Down 6% on the OpenAI revenue miss, market-wide AI selloff",
+   "why": "Market-wide AI move; price not value (METHOD 7). Same for NVDA, AVGO, AMAT, CLS, FN: all above sticker or no sticker.",
+   "sources": []
+  }
  ],
  "guru_moves": [
-  {"guru": "Dalal Street (Mohnish Pabrai)", "ticker": "RIG", "change": "added", "weight": 0.4121, "report": "2026-09-30"},
-  {"guru": "Dalal Street (Mohnish Pabrai)", "ticker": "KSPI", "change": "added", "weight": 0.0544, "report": "2026-09-30"},
-  {"guru": "Baupost (Seth Klarman)", "ticker": "HONA", "change": "new", "weight": 0.0348, "report": "2026-09-30"},
-  {"guru": "Baupost (Seth Klarman)", "ticker": "SITE", "change": "new", "weight": 0.0223, "report": "2026-09-30"},
-  {"guru": "Himalaya Capital (Li Lu)", "ticker": "TME", "change": "added", "weight": 0.0311, "report": "2026-09-30"},
-  {"guru": "Baupost (Seth Klarman)", "ticker": "DNOW", "change": "sold", "weight": 0.0, "report": "2026-09-30"},
-  {"guru": "Baupost (Seth Klarman)", "ticker": "TFX", "change": "sold", "weight": 0.0, "report": "2026-09-30"},
-  {"guru": "Akre Capital", "ticker": "ABNB", "change": "sold", "weight": 0.0, "report": "2026-09-30"}
- ]}
+  {
+   "guru": "Dalal Street (Mohnish Pabrai)",
+   "ticker": "KSPI",
+   "change": "added",
+   "weight": 0.0544,
+   "report": "2026-09-30"
+  },
+  {
+   "guru": "Baupost (Seth Klarman)",
+   "ticker": "SITE",
+   "change": "new",
+   "weight": 0.0223,
+   "report": "2026-09-30"
+  },
+  {
+   "guru": "Himalaya Capital (Li Lu)",
+   "ticker": "TME",
+   "change": "added",
+   "weight": 0.0311,
+   "report": "2026-09-30"
+  },
+  {
+   "guru": "Pershing Square (Bill Ackman)",
+   "ticker": "MSFT",
+   "change": "new",
+   "weight": 0.1526,
+   "report": "2026-03-31"
+  },
+  {
+   "guru": "Baupost (Seth Klarman)",
+   "ticker": "TFX",
+   "change": "sold",
+   "weight": 0.0,
+   "report": "2026-09-30"
+  },
+  {
+   "guru": "Akre Capital",
+   "ticker": "ABNB",
+   "change": "sold",
+   "weight": 0.0,
+   "report": "2026-09-30"
+  }
+ ]
+}

@@ -405,6 +405,15 @@
  ],
  "BLBD": [
   {
+   "date": "2026-12-05",
+   "verdict": "WATCH",
+   "headline": "Down 26% in a day after FY27 outlook; target cut 20%",
+   "why": "Event checks 3-5 unanswered: reason for the softer FY27 outlook and any new debt unconfirmed. Price 56.98 vs MOS 35.52 (Ten Cap 60.34). Flag: owner earnings <75% of net income (marker).",
+   "sources": [
+    "https://finance.yahoo.com/markets/stocks/articles/blue-bird-blbd-stock-fair-031537726.html"
+   ]
+  },
+  {
    "date": "2026-12-04",
    "verdict": "WATCH",
    "headline": "Falls 25% on a beat; FY27 called an 'investment year'",
@@ -541,6 +550,17 @@
    "headline": "Fell 8% in the AI-hardware sell-off",
    "why": "Market-wide (METHOD 7).",
    "sources": []
+  }
+ ],
+ "CNM": [
+  {
+   "date": "2026-12-05",
+   "verdict": "WATCH",
+   "headline": "Down 6%; Bain sells Harrington to Core & Main for $2.05B",
+   "why": "Event check 5: how is the deal funded? Flag: debt >3 years of FCF and an 8-K with 3.02 equity sale. Price 44.64, MOS 24.41, above Ten Cap 28.91. Check the financing.",
+   "sources": [
+    "https://finance.yahoo.com/markets/stocks/articles/bain-capital-announces-2-05-170000369.html"
+   ]
   }
  ],
  "CPRT": [
@@ -779,6 +799,13 @@
   }
  ],
  "ELA": [
+  {
+   "date": "2026-12-05",
+   "verdict": "NOISE",
+   "headline": "Down 8%, target cut 26% on thin coverage (2 analysts)",
+   "why": "No headlines. Price 12.53 vs MOS 9.24; micro-cap, not enough to judge.",
+   "sources": []
+  },
   {
    "date": "2026-12-04",
    "verdict": "WATCH",
@@ -1111,6 +1138,16 @@
   }
  ],
  "INTU": [
+  {
+   "date": "2026-12-05",
+   "verdict": "WATCH",
+   "headline": "FY27 revenue cut to 8-9% (Credit Karma 3-7%); stock -13%, target cut 13%",
+   "why": "Cut is all Credit Karma, not TurboTax; dossier must-stay-true (1) 8-9% FY27 still holds. Q2 guide 6-7% is near the <6% trigger but not tripped. Price 271.94 under trim 282, above entry 192. Fear, InvestED 249.",
+   "sources": [
+    "https://www.tikr.com/blog/intuit-sinks-13-on-revenue-guidance-cut-as-ceo-calls-ai-tools-new-front-doors-for-discovery",
+    "https://stocktwits.com/news-articles/markets/equity/intu-stock-draws-multiple-price-target-cuts-after-lowering-fy-27-revenue-outlook/cNbSiPrR9KH"
+   ]
+  },
   {
    "date": "2026-12-04",
    "verdict": "WATCH",
@@ -1679,6 +1716,15 @@
    "sources": []
   }
  ],
+ "MSFT": [
+  {
+   "date": "2026-12-05",
+   "verdict": "NOISE",
+   "headline": "Down 6% on the OpenAI revenue miss, market-wide AI selloff",
+   "why": "Market-wide AI move; price not value (METHOD 7). Same for NVDA, AVGO, AMAT, CLS, FN: all above sticker or no sticker.",
+   "sources": []
+  }
+ ],
  "MTDR": [
   {
    "date": "2026-11-26",
@@ -2173,6 +2219,15 @@
  ],
  "PARR": [
   {
+   "date": "2026-12-05",
+   "verdict": "WATCH",
+   "headline": "8-K 1.01/1.02: agreement entered and terminated, contents unconfirmed",
+   "why": "Event check 5: read the 8-K; is it a supply/financing deal? Price 60.92 below MOS 80.53. A search found no coverage of the filing.",
+   "sources": [
+    "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=821483&type=8-K"
+   ]
+  },
+  {
    "date": "2026-12-04",
    "verdict": "WATCH",
    "headline": "8-K 1.01/1.02: agreement entered and terminated, contents unconfirmed",
@@ -2343,6 +2398,13 @@
   }
  ],
  "POWL": [
+  {
+   "date": "2026-12-05",
+   "verdict": "NOISE",
+   "headline": "Down 7%, target cut 18%, no business news",
+   "why": "Analyst cut is fear (InvestED 249). Price 158.57 is above MOS 64.79 and Ten Cap 134.10, so no buy case.",
+   "sources": []
+  },
   {
    "date": "2026-11-26",
    "verdict": "NOISE",
