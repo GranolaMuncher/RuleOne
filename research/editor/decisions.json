@@ -1,15 +1,18 @@
-{"date": "2026-11-28",
- "summary": "Seventeen dossiers exist and none is a buy: fourteen WATCH, SMCI AVOID, OPFI and QFIN TOO HARD. Big falls in INTU, NTES, ADBE and ORCL are story questions, and only CARG sits under its tranche 1 with the story still open. The Professor found one major (KNSL tranche 1 above its own Sticker) and Radar has no PROBLEM.",
- "decisions": [
-  {"ticker": "CARG", "question": "Wait for the 10-Q read before any tranche 1 at $34?", "why": "Price $33.04 is under tranche 1, but users are down 5%, Q4 growth is slowing and event checks 1-2 fail.", "link": "/rulers/CARG/"},
-  {"ticker": "NTES", "question": "Wait for Q4 games revenue before tranche 1 at $98?", "why": "Q3 games revenue fell 1.7%, quarter one of two on the sell trigger; price $99.85 is about at tranche 1.", "link": "/rulers/NTES/"},
-  {"ticker": "KNSL", "question": "If you hold it, keep holding above $285 until the analyst resets tranche 1?", "why": "Professor major: tranche 1 $160 is above the $110 rule Sticker. Price $416; trim only above Sticker with a better home.", "link": "/rulers/KNSL/"},
-  {"ticker": "LULU", "question": "Wait until after the 3 Dec report before acting on the founder's board challenge?", "why": "Price $108 vs tranche 1 $90; the CEO-turnover trigger is not met and the Q3 gross margin is unread.", "link": "/rulers/LULU/"}
- ],
- "actions": [
-  {"ticker": "CARG", "action": "review story", "reason": "3% under tranche 1 but traffic is falling and the 10-Q is unread."},
-  {"ticker": "KNSL", "action": "pass", "reason": "$416 vs tranche 1 $160; Professor major on tranche 1."},
-  {"ticker": "NTES", "action": "review story", "reason": "About at tranche 1; Q4 games revenue is the test."},
-  {"ticker": "INTU", "action": "review story", "reason": "-13% on the Credit Karma cut; no trigger; above an 8%-growth Sticker."},
-  {"ticker": "LULU", "action": "review story", "reason": "Reports 3 Dec at $108 vs tranche 1 $90; founder board challenge."}
- ]}
+{
+  "date": "2026-12-05",
+  "summary": "Seventeen dossiers exist and none is a buy: fourteen WATCH, SMCI AVOID, OPFI and QFIN TOO HARD. CARG is the only dossier name under its tranche 1 and its story is still open. The Professor's KNSL major is unchanged for a second week, and Radar has no PROBLEM.",
+  "decisions": [
+    {"ticker": "CARG", "question": "Wait for the 10-Q read before any tranche 1 at $34?", "why": "Price $32.64 is under tranche 1, but users are down 5%, Q4 growth is slowing and event checks 1-2 fail.", "link": "/rulers/CARG/"},
+    {"ticker": "ADBE", "question": "Wait for Q4 results before any tranche 1 at $190?", "why": "Price $218.60 is 15% above tranche 1; new CEO, interim CFO, and the report date (9 or 22 Dec) is unresolved.", "link": "/rulers/ADBE/"},
+    {"ticker": "INTU", "question": "Wait for the Q2 FY27 growth figure before reading the guide cut as a non-event?", "why": "The cut is all Credit Karma, but the Q2 guide of 6-7% is near the <6% sell trigger. Price $272 vs tranche 1 $192.", "link": "/rulers/INTU/"},
+    {"ticker": "KNSL", "question": "If you hold it, keep holding above $285 until the analyst resets tranche 1?", "why": "Professor major open two weeks: tranche 1 $160 is above the $110 rule Sticker. Price $411; trim only above Sticker with a better home.", "link": "/rulers/KNSL/"},
+    {"ticker": "BLBD", "question": "Hold off until a dossier shows why FY27 is an investment year and whether it needs debt?", "why": "Screen BUY after a 26% one-day fall; checks 3-5 unanswered and the cash-not-real flag stands.", "link": "/radar/"}
+  ],
+  "actions": [
+    {"ticker": "CARG", "action": "review story", "reason": "4% under tranche 1 but traffic is falling and the 10-Q is unread."},
+    {"ticker": "ADBE", "action": "review story", "reason": "15% above tranche 1; Q4 results and CEO handover decide it."},
+    {"ticker": "INTU", "action": "review story", "reason": "Guide cut to 8-9%, no trigger tripped; still above an 8%-growth Sticker."},
+    {"ticker": "KNSL", "action": "pass", "reason": "$411 vs tranche 1 $160; Professor major open for a second week."},
+    {"ticker": "BLBD", "action": "review story", "reason": "Fell 26% on FY27 outlook; cause and debt unconfirmed. Added to watchlist."}
+  ]
+}
