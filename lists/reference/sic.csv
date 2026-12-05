@@ -27,13 +27,13 @@ cik,sic,industry,sector,updated
 6207,6552,Land Subdividers & Developers (No Cemeteries),Real Estate,2026-11-28
 6281,3674,Semiconductors & Related Devices,Information Technology,2026-11-28
 6845,3231,"Glass Products, Made of  Purchased Glass",Materials,2026-11-28
-6951,3674,Semiconductors & Related Devices,Information Technology,2026-10-04
-6955,3590,Misc Industrial & Commercial Machinery & Equipment,Industrials,2026-10-04
-7084,2070,Fats & Oils,Consumer Staples,2026-10-04
-7323,4911,Electric Services,Utilities,2026-10-04
-7431,3089,"Plastics Products, NEC",Materials,2026-10-04
-7536,5065,"Wholesale-Electronic Parts & Equipment, NEC",Industrials,2026-10-04
-7623,3523,Farm Machinery & Equipment,Industrials,2026-10-04
+6951,3674,Semiconductors & Related Devices,Information Technology,2026-12-05
+6955,3590,Misc Industrial & Commercial Machinery & Equipment,Industrials,2026-12-05
+7084,2070,Fats & Oils,Consumer Staples,2026-12-05
+7323,4911,Electric Services,Utilities,2026-12-05
+7431,3089,"Plastics Products, NEC",Materials,2026-12-05
+7536,5065,"Wholesale-Electronic Parts & Equipment, NEC",Industrials,2026-12-05
+7623,3523,Farm Machinery & Equipment,Industrials,2026-12-05
 7789,6022,State Commercial Banks,Financials,2026-10-04
 8063,3728,"Aircraft Parts & Auxiliary Equipment, NEC",Industrials,2026-10-04
 8177,6311,Life Insurance,Financials,2026-10-04
@@ -96,8 +96,8 @@ cik,sic,industry,sector,updated
 23194,1311,Crude Petroleum & Natural Gas,Energy,2026-11-28
 23197,3663,Radio & Tv Broadcasting & Communications Equipment,Information Technology,2026-11-28
 23217,2000,Food and Kindred Products,Consumer Staples,2026-11-28
-23795,6798,Real Estate Investment Trusts,Real Estate,2026-10-04
-24090,6311,Life Insurance,Financials,2026-10-04
+23795,6798,Real Estate Investment Trusts,Real Estate,2026-12-05
+24090,6311,Life Insurance,Financials,2026-12-05
 24545,2082,Malt Beverages,Consumer Staples,2026-10-04
 24741,3357,Drawing & Insulating of  Nonferrous Wire,Materials,2026-10-04
 25232,6798,Real Estate Investment Trusts,Real Estate,2026-10-04
@@ -161,11 +161,11 @@ cik,sic,industry,sector,updated
 39263,6021,National Commercial Banks,Financials,2026-10-04
 39311,6022,State Commercial Banks,Financials,2026-11-28
 39368,2891,Adhesives & Sealants,Materials,2026-11-28
-39911,5651,Retail-Family Clothing Stores,Consumer Discretionary,2026-10-04
-40211,4700,Transportation Services,Industrials,2026-10-04
-40417,0000,,Other,2026-10-04
-40533,3730,Ship & Boat Building & Repairing,Industrials,2026-10-04
-40545,3600,Electronic & Other Electrical Equipment (No Computer Equip),Information Technology,2026-10-04
+39911,5651,Retail-Family Clothing Stores,Consumer Discretionary,2026-12-05
+40211,4700,Transportation Services,Industrials,2026-12-05
+40417,0000,,Other,2026-12-05
+40533,3730,Ship & Boat Building & Repairing,Industrials,2026-12-05
+40545,3600,Electronic & Other Electrical Equipment (No Computer Equip),Information Technology,2026-12-05
 40570,7361,Services-Employment Agencies,Industrials,2026-10-04
 40704,2040,Grain Mill Products,Consumer Staples,2026-10-04
 40729,6022,State Commercial Banks,Financials,2026-10-04
@@ -211,10 +211,10 @@ cik,sic,industry,sector,updated
 55529,3821,Laboratory Apparatus & Furniture,Information Technology,2026-11-28
 55785,2670,Converted Paper & Paperboard Prods (No Contaners/Boxes),Materials,2026-11-28
 56047,4400,Water Transportation,Industrials,2026-11-28
-56679,7361,Services-Employment Agencies,Industrials,2026-10-04
-56701,3651,Household Audio & Video Equipment,Information Technology,2026-10-04
-56868,1311,Crude Petroleum & Natural Gas,Energy,2026-10-04
-56873,5411,Retail-Grocery Stores,Consumer Staples,2026-10-04
+56679,7361,Services-Employment Agencies,Industrials,2026-12-05
+56701,3651,Household Audio & Video Equipment,Information Technology,2026-12-05
+56868,1311,Crude Petroleum & Natural Gas,Energy,2026-12-05
+56873,5411,Retail-Grocery Stores,Consumer Staples,2026-12-05
 56978,3674,Semiconductors & Related Devices,Information Technology,2026-10-04
 57131,2510,Household Furniture,Consumer Discretionary,2026-10-04
 57515,2030,"Canned, Frozen & Preservd Fruit, Veg & Food Specialties",Consumer Staples,2026-10-04
@@ -279,14 +279,14 @@ cik,sic,industry,sector,updated
 71829,7350,Services-Miscellaneous Equipment Rental & Leasing,Industrials,2026-11-28
 72162,2810,Industrial Inorganic Chemicals,Materials,2026-11-28
 72331,3569,"General Industrial Machinery & Equipment, NEC",Industrials,2026-11-28
-72573,3873,"Watches, Clocks, Clockwork Operated Devices/Parts",Consumer Discretionary,2026-10-04
-72633,6792,Oil Royalty Traders,Financials,2026-10-04
-72741,4911,Electric Services,Utilities,2026-10-04
-72903,4931,Electric & Other Services Combined,Utilities,2026-10-04
-72971,6021,National Commercial Banks,Financials,2026-10-04
-73124,6022,State Commercial Banks,Financials,2026-10-04
-73290,2835,In Vitro & In Vivo Diagnostic Substances,Health Care,2026-10-04
-73309,3312,"Steel Works, Blast Furnaces & Rolling Mills (Coke Ovens)",Materials,2026-10-04
+72573,3873,"Watches, Clocks, Clockwork Operated Devices/Parts",Consumer Discretionary,2026-12-05
+72633,6792,Oil Royalty Traders,Financials,2026-12-05
+72741,4911,Electric Services,Utilities,2026-12-05
+72903,4931,Electric & Other Services Combined,Utilities,2026-12-05
+72971,6021,National Commercial Banks,Financials,2026-12-05
+73124,6022,State Commercial Banks,Financials,2026-12-05
+73290,2835,In Vitro & In Vivo Diagnostic Substances,Health Care,2026-12-05
+73309,3312,"Steel Works, Blast Furnaces & Rolling Mills (Coke Ovens)",Materials,2026-12-05
 73756,1389,"Oil & Gas Field Services, NEC",Energy,2026-10-04
 74046,3990,Miscellaneous Manufacturing Industries,Consumer Discretionary,2026-10-04
 74208,6798,Real Estate Investment Trusts,Real Estate,2026-10-04
@@ -332,10 +332,10 @@ cik,sic,industry,sector,updated
 87347,1389,"Oil & Gas Field Services, NEC",Energy,2026-11-21
 88121,5150,Wholesale-Farm Product Raw Materials,Industrials,2026-11-28
 88205,3540,Metalworkg Machinery & Equipment,Industrials,2026-11-28
-88941,3674,Semiconductors & Related Devices,Information Technology,2026-10-04
-88948,2033,"Canned, Fruits, Veg, Preserves, Jams & Jellies",Consumer Staples,2026-10-04
-89089,7200,Services-Personal Services,Consumer Discretionary,2026-10-04
-89439,3350,Rolling Drawing & Extruding of  Nonferrous Metals,Materials,2026-10-04
+88941,3674,Semiconductors & Related Devices,Information Technology,2026-12-05
+88948,2033,"Canned, Fruits, Veg, Preserves, Jams & Jellies",Consumer Staples,2026-12-05
+89089,7200,Services-Personal Services,Consumer Discretionary,2026-12-05
+89439,3350,Rolling Drawing & Extruding of  Nonferrous Metals,Materials,2026-12-05
 89800,5200,"Retail-Building Materials, Hardware, Garden Supply",Consumer Discretionary,2026-10-04
 90168,3724,Aircraft Engines & Engine Parts,Industrials,2026-10-04
 90498,6021,National Commercial Banks,Financials,2026-10-04
@@ -407,12 +407,12 @@ cik,sic,industry,sector,updated
 104918,4931,Electric & Other Services Combined,Utilities,2026-11-28
 105016,5070,Wholesale-Hardware & Plumbing & Heating Equipment & Supplies,Industrials,2026-11-28
 105132,2890,Miscellaneous Chemical Products,Materials,2026-11-28
-105319,7200,Services-Personal Services,Consumer Discretionary,2026-10-04
-105418,5411,Retail-Grocery Stores,Consumer Staples,2026-10-04
-105634,1731,Electrical Work,Industrials,2026-10-04
-105744,1311,Crude Petroleum & Natural Gas,Energy,2026-10-04
-105770,3841,Surgical & Medical Instruments & Apparatus,Health Care,2026-10-04
-106040,3572,Computer Storage Devices,Information Technology,2026-10-04
+105319,7200,Services-Personal Services,Consumer Discretionary,2026-12-05
+105418,5411,Retail-Grocery Stores,Consumer Staples,2026-12-05
+105634,1731,Electrical Work,Industrials,2026-12-05
+105744,1311,Crude Petroleum & Natural Gas,Energy,2026-12-05
+105770,3841,Surgical & Medical Instruments & Apparatus,Health Care,2026-12-05
+106040,3572,Computer Storage Devices,Information Technology,2026-12-05
 106532,5130,"Wholesale-Apparel, Piece Goods & Notions",Industrials,2026-10-04
 106535,6798,Real Estate Investment Trusts,Real Estate,2026-10-04
 106640,3630,Household Appliances,Consumer Discretionary,2026-10-04
@@ -432,7 +432,7 @@ cik,sic,industry,sector,updated
 110621,2851,"Paints, Varnishes, Lacquers, Enamels & Allied Prods",Materials,2026-10-04
 200406,2834,Pharmaceutical Preparations,Health Care,2026-11-07
 202058,3812,"Search, Detection, Navigation, Guidance, Aeronautical Sys",Industrials,2026-11-21
-203596,6021,National Commercial Banks,Financials,2026-10-04
+203596,6021,National Commercial Banks,Financials,2026-12-05
 215466,1040,Gold and Silver Ores,Materials,2026-10-24
 216085,5712,Retail-Furniture Stores,Consumer Discretionary,2026-10-31
 216228,3561,Pumps & Pumping Equipment,Industrials,2026-10-31
@@ -479,10 +479,10 @@ cik,sic,industry,sector,updated
 317540,2086,Bottled & Canned Soft Drinks & Carbonated Waters,Consumer Staples,2026-11-28
 317788,6794,Patent Owners & Lessors,Financials,2026-11-28
 318154,2836,"Biological Products, (No Diagnostic Substances)",Health Care,2026-11-28
-318300,6022,State Commercial Banks,Financials,2026-10-04
-318306,2834,Pharmaceutical Preparations,Health Care,2026-10-04
-318673,6199,Finance Services,Financials,2026-10-04
-318833,7600,Services-Miscellaneous Repair Services,Other,2026-10-04
+318300,6022,State Commercial Banks,Financials,2026-12-05
+318306,2834,Pharmaceutical Preparations,Health Care,2026-12-05
+318673,6199,Finance Services,Financials,2026-12-05
+318833,7600,Services-Miscellaneous Repair Services,Other,2026-12-05
 319201,3827,Optical Instruments & Lenses,Information Technology,2026-10-04
 319654,6792,Oil Royalty Traders,Financials,2026-10-04
 319655,6792,Oil Royalty Traders,Financials,2026-10-04
@@ -494,7 +494,7 @@ cik,sic,industry,sector,updated
 350698,5500,Retail-Auto Dealers & Gasoline Stations,Consumer Discretionary,2026-11-28
 350852,6022,State Commercial Banks,Financials,2026-11-28
 350894,6211,"Security Brokers, Dealers & Flotation Companies",Financials,2026-11-28
-351569,6022,State Commercial Banks,Financials,2026-10-04
+351569,6022,State Commercial Banks,Financials,2026-12-05
 351998,3825,Instruments For Meas & Testing of  Electricity & Elec Signals,Information Technology,2026-10-04
 352541,4931,Electric & Other Services Combined,Utilities,2026-10-04
 352825,5051,Wholesale-Metals Service Centers & of fices,Industrials,2026-10-04
@@ -543,8 +543,8 @@ cik,sic,industry,sector,updated
 710752,6792,Oil Royalty Traders,Financials,2026-11-28
 711377,2835,In Vitro & In Vivo Diagnostic Substances,Health Care,2026-11-28
 711404,3851,Ophthalmic Goods,Health Care,2026-11-28
-711669,6022,State Commercial Banks,Financials,2026-10-04
-712034,2780,"Blankbooks, Looseleaf Binders & Bookbindg & Relatd Work",Communication Services,2026-10-04
+711669,6022,State Commercial Banks,Financials,2026-12-05
+712034,2780,"Blankbooks, Looseleaf Binders & Bookbindg & Relatd Work",Communication Services,2026-12-05
 712534,6021,National Commercial Banks,Financials,2026-10-04
 712537,6021,National Commercial Banks,Financials,2026-10-04
 712770,6798,Real Estate Investment Trusts,Real Estate,2026-10-04
@@ -585,6 +585,7 @@ cik,sic,industry,sector,updated
 720672,6211,"Security Brokers, Dealers & Flotation Companies",Financials,2026-10-04
 720858,6361,Title Insurance,Financials,2026-10-04
 721371,5122,"Wholesale-Drugs, Proprietaries & Druggists' Sundries",Health Care,2026-10-10
+721693,7389,"Services-Business Services, NEC",Industrials,2026-12-05
 721994,6022,State Commercial Banks,Financials,2026-10-17
 722313,3679,"Electronic Components, NEC",Information Technology,2026-10-17
 722572,3661,Telephone & Telegraph Apparatus,Information Technology,2026-10-17
@@ -603,9 +604,9 @@ cik,sic,industry,sector,updated
 726854,6021,National Commercial Banks,Financials,2026-11-21
 726958,5500,Retail-Auto Dealers & Gasoline Stations,Consumer Discretionary,2026-11-21
 727273,4941,Water Supply,Utilities,2026-11-28
-728385,3829,"Measuring & Controlling Devices, NEC",Information Technology,2026-10-04
-728387,2834,Pharmaceutical Preparations,Health Care,2026-10-04
-728535,4213,Trucking (No Local),Industrials,2026-10-04
+728385,3829,"Measuring & Controlling Devices, NEC",Information Technology,2026-12-05
+728387,2834,Pharmaceutical Preparations,Health Care,2026-12-05
+728535,4213,Trucking (No Local),Industrials,2026-12-05
 729580,3677,"Electronic Coils, Transformers & Other Inductors",Information Technology,2026-10-04
 729986,6022,State Commercial Banks,Financials,2026-10-04
 730263,3716,Motor Homes,Consumer Discretionary,2026-10-04
@@ -635,7 +636,7 @@ cik,sic,industry,sector,updated
 743367,6022,State Commercial Banks,Financials,2026-11-21
 744187,2860,Industrial Organic Chemicals,Materials,2026-11-28
 744218,2835,In Vitro & In Vivo Diagnostic Substances,Health Care,2026-11-28
-744825,8071,Services-Medical Laboratories,Health Care,2026-10-04
+744825,8071,Services-Medical Laboratories,Health Care,2026-12-05
 745308,6552,Land Subdividers & Developers (No Cemeteries),Real Estate,2026-10-04
 745732,5651,Retail-Family Clothing Stores,Consumer Discretionary,2026-10-04
 746210,7370,"Services-Computer Programming, Data Processing, Etc.",Information Technology,2026-10-04
@@ -735,11 +736,11 @@ cik,sic,industry,sector,updated
 792987,3531,Construction Machinery & Equip,Industrials,2026-11-28
 793040,0000,,Other,2026-11-28
 793074,4213,Trucking (No Local),Industrials,2026-11-28
-793524,6794,Patent Owners & Lessors,Financials,2026-10-04
-793628,1040,Gold and Silver Ores,Materials,2026-10-04
-793733,4512,"Air Transportation, Scheduled",Industrials,2026-10-04
-793952,3751,"Motorcycles, Bicycles & Parts",Consumer Discretionary,2026-10-04
-794170,1531,Operative Builders,Industrials,2026-10-04
+793524,6794,Patent Owners & Lessors,Financials,2026-12-05
+793628,1040,Gold and Silver Ores,Materials,2026-12-05
+793733,4512,"Air Transportation, Scheduled",Industrials,2026-12-05
+793952,3751,"Motorcycles, Bicycles & Parts",Consumer Discretionary,2026-12-05
+794170,1531,Operative Builders,Industrials,2026-12-05
 794367,5311,Retail-Department Stores,Consumer Discretionary,2026-10-04
 794685,,,,2026-10-04
 795266,1531,Operative Builders,Industrials,2026-10-04
@@ -785,8 +786,8 @@ cik,sic,industry,sector,updated
 809173,,,,2026-11-28
 809559,,,,2026-11-28
 809708,,,,2026-11-28
-810136,3674,Semiconductors & Related Devices,Information Technology,2026-10-04
-810332,4512,"Air Transportation, Scheduled",Industrials,2026-10-04
+810136,3674,Semiconductors & Related Devices,Information Technology,2026-12-05
+810332,4512,"Air Transportation, Scheduled",Industrials,2026-12-05
 810766,,,,2026-10-04
 810943,0000,,Other,2026-10-04
 810958,6022,State Commercial Banks,Financials,2026-10-04
@@ -841,9 +842,9 @@ cik,sic,industry,sector,updated
 825324,5812,Retail-Eating  Places,Consumer Discretionary,2026-11-21
 825542,2870,Agricultural Chemicals,Materials,2026-11-28
 826020,,,,2026-11-28
-826154,6022,State Commercial Banks,Financials,2026-10-04
-826675,6798,Real Estate Investment Trusts,Real Estate,2026-10-04
-826735,,,,2026-10-04
+826154,6022,State Commercial Banks,Financials,2026-12-05
+826675,6798,Real Estate Investment Trusts,Real Estate,2026-12-05
+826735,,,,2026-12-05
 827052,4911,Electric Services,Utilities,2026-10-04
 827054,3674,Semiconductors & Related Devices,Information Technology,2026-10-04
 827773,,,,2026-10-04
@@ -889,9 +890,9 @@ cik,sic,industry,sector,updated
 842162,3714,Motor Vehicle Parts & Accessories,Consumer Discretionary,2026-11-28
 842180,6029,"Commercial Banks, NEC",Financials,2026-11-28
 842517,6022,State Commercial Banks,Financials,2026-11-28
-842633,3460,Metal Forgings & Stampings,Industrials,2026-10-04
-842717,6022,State Commercial Banks,Financials,2026-10-04
-843006,8742,Services-Management Consulting Services,Industrials,2026-10-04
+842633,3460,Metal Forgings & Stampings,Industrials,2026-12-05
+842717,6022,State Commercial Banks,Financials,2026-12-05
+843006,8742,Services-Management Consulting Services,Industrials,2026-12-05
 844059,6500,Real Estate,Real Estate,2026-10-04
 844150,6029,"Commercial Banks, NEC",Financials,2026-10-04
 844551,1311,Crude Petroleum & Natural Gas,Energy,2026-10-04
@@ -929,7 +930,7 @@ cik,sic,industry,sector,updated
 858446,7011,Hotels & Motels,Consumer Discretionary,2026-11-28
 858706,0000,,Other,2026-11-28
 858877,3576,Computer Communications Equipment,Information Technology,2026-11-28
-859070,6022,State Commercial Banks,Financials,2026-10-04
+859070,6022,State Commercial Banks,Financials,2026-12-05
 859796,,,,2026-10-04
 860413,6022,State Commercial Banks,Financials,2026-10-04
 860489,,,,2026-10-04
@@ -979,11 +980,11 @@ cik,sic,industry,sector,updated
 874766,6331,"Fire, Marine & Casualty Insurance",Financials,2026-11-28
 874866,6411,"Insurance Agents, Brokers & Service",Financials,2026-11-28
 875045,2836,"Biological Products, (No Diagnostic Substances)",Health Care,2026-11-28
-875320,2834,Pharmaceutical Preparations,Health Care,2026-10-04
-875355,0100,Agricultural Production-Crops,Consumer Staples,2026-10-04
-875357,6021,National Commercial Banks,Financials,2026-10-04
-875582,3470,"Coating, Engraving & Allied Services",Industrials,2026-10-04
-875657,3690,"Miscellaneous Electrical Machinery, Equipment & Supplies",Information Technology,2026-10-04
+875320,2834,Pharmaceutical Preparations,Health Care,2026-12-05
+875355,0100,Agricultural Production-Crops,Consumer Staples,2026-12-05
+875357,6021,National Commercial Banks,Financials,2026-12-05
+875582,3470,"Coating, Engraving & Allied Services",Industrials,2026-12-05
+875657,3690,"Miscellaneous Electrical Machinery, Equipment & Supplies",Information Technology,2026-12-05
 876167,7372,Services-Prepackaged Software,Information Technology,2026-10-04
 876343,2836,"Biological Products, (No Diagnostic Substances)",Health Care,2026-10-04
 876427,7500,"Services-Automotive Repair, Services & Parking",Consumer Discretionary,2026-10-04
@@ -1096,7 +1097,7 @@ cik,sic,industry,sector,updated
 891478,6029,"Commercial Banks, NEC",Financials,2026-11-28
 891482,7011,Hotels & Motels,Consumer Discretionary,2026-11-28
 891532,4955,Hazardous Waste Management,Industrials,2026-11-28
-892450,4813,Telephone Communications (No Radiotelephone),Communication Services,2026-10-04
+892450,4813,Telephone Communications (No Radiotelephone),Communication Services,2026-12-05
 892992,,,,2026-10-04
 893538,1311,Crude Petroleum & Natural Gas,Energy,2026-10-04
 893847,6021,National Commercial Banks,Financials,2026-10-04
@@ -1163,10 +1164,10 @@ cik,sic,industry,sector,updated
 907254,6798,Real Estate Investment Trusts,Real Estate,2026-11-28
 907471,6021,National Commercial Banks,Financials,2026-11-28
 907654,2834,Pharmaceutical Preparations,Health Care,2026-11-28
-908187,,,,2026-10-04
-908255,3714,Motor Vehicle Parts & Accessories,Consumer Discretionary,2026-10-04
-908311,6798,Real Estate Investment Trusts,Real Estate,2026-10-04
-908315,5900,Retail-Miscellaneous Retail,Consumer Discretionary,2026-10-04
+908187,,,,2026-12-05
+908255,3714,Motor Vehicle Parts & Accessories,Consumer Discretionary,2026-12-05
+908311,6798,Real Estate Investment Trusts,Real Estate,2026-12-05
+908315,5900,Retail-Miscellaneous Retail,Consumer Discretionary,2026-12-05
 908937,4832,Radio Broadcasting Stations,Communication Services,2026-10-04
 908993,,,,2026-10-04
 909037,1400,Mining & Quarrying of  Nonmetallic Minerals (No Fuels),Materials,2026-10-04
@@ -1264,11 +1265,11 @@ cik,sic,industry,sector,updated
 923796,1520,General Bldg Contractors - Residential Bldgs,Industrials,2026-11-28
 924168,3640,Electric Lighting & Wiring Equipment,Information Technology,2026-11-28
 924383,3651,Household Audio & Video Equipment,Information Technology,2026-11-28
-924613,3663,Radio & Tv Broadcasting & Communications Equipment,Information Technology,2026-10-04
-924719,3272,"Concrete Products, Except Block & Brick",Materials,2026-10-04
-924805,6211,"Security Brokers, Dealers & Flotation Companies",Financials,2026-10-04
-924822,3713,Truck & Bus Bodies,Consumer Discretionary,2026-10-04
-925261,2086,Bottled & Canned Soft Drinks & Carbonated Waters,Consumer Staples,2026-10-04
+924613,3663,Radio & Tv Broadcasting & Communications Equipment,Information Technology,2026-12-05
+924719,3272,"Concrete Products, Except Block & Brick",Materials,2026-12-05
+924805,6211,"Security Brokers, Dealers & Flotation Companies",Financials,2026-12-05
+924822,3713,Truck & Bus Bodies,Consumer Discretionary,2026-12-05
+925261,2086,Bottled & Canned Soft Drinks & Carbonated Waters,Consumer Staples,2026-12-05
 925528,5080,"Wholesale-Machinery, Equipment & Supplies",Industrials,2026-10-04
 925683,,,,2026-10-04
 925741,2836,"Biological Products, (No Diagnostic Substances)",Health Care,2026-10-04
@@ -1317,9 +1318,9 @@ cik,sic,industry,sector,updated
 937966,3559,"Special Industry Machinery, NEC",Industrials,2026-11-07
 938323,2731,Books: Publishing or  Publishing & Printing,Communication Services,2026-11-14
 939767,2836,"Biological Products, (No Diagnostic Substances)",Health Care,2026-11-21
-940942,4731,Arrangement of  Transportation of  Freight & Cargo,Industrials,2026-10-04
-940944,5812,Retail-Eating  Places,Consumer Discretionary,2026-10-04
-941221,2870,Agricultural Chemicals,Materials,2026-10-04
+940942,4731,Arrangement of  Transportation of  Freight & Cargo,Industrials,2026-12-05
+940944,5812,Retail-Eating  Places,Consumer Discretionary,2026-12-05
+941221,2870,Agricultural Chemicals,Materials,2026-12-05
 943452,3743,Railroad Equipment,Industrials,2026-10-04
 943819,3841,Surgical & Medical Instruments & Apparatus,Health Care,2026-10-04
 944075,3571,Electronic Computers,Information Technology,2026-10-04
@@ -1387,9 +1388,9 @@ cik,sic,industry,sector,updated
 1005817,6022,State Commercial Banks,Financials,2026-11-28
 1006045,3845,Electromedical & Electrotherapeutic Apparatus,Health Care,2026-11-28
 1006281,2836,"Biological Products, (No Diagnostic Substances)",Health Care,2026-11-28
-1006655,1311,Crude Petroleum & Natural Gas,Energy,2026-10-04
-1006837,3440,Fabricated Structural Metal Products,Industrials,2026-10-04
-1007019,2090,Miscellaneous Food Preparations & Kindred Products,Consumer Staples,2026-10-04
+1006655,1311,Crude Petroleum & Natural Gas,Energy,2026-12-05
+1006837,3440,Fabricated Structural Metal Products,Industrials,2026-12-05
+1007019,2090,Miscellaneous Food Preparations & Kindred Products,Consumer Staples,2026-12-05
 1007587,4899,"Communications Services, NEC",Communication Services,2026-10-04
 1009001,1090,Miscellaneous Metal Ores,Materials,2026-10-04
 1009759,3510,Engines & Turbines,Industrials,2026-10-04
@@ -1440,14 +1441,14 @@ cik,sic,industry,sector,updated
 1022408,5045,Wholesale-Computers & Peripheral Equipment & Software,Information Technology,2026-11-28
 1022652,3669,"Communications Equipment, NEC",Information Technology,2026-11-28
 1022671,3312,"Steel Works, Blast Furnaces & Rolling Mills (Coke Ovens)",Materials,2026-11-28
-1022837,6029,"Commercial Banks, NEC",Financials,2026-10-04
-1023024,2834,Pharmaceutical Preparations,Health Care,2026-10-04
-1023128,5500,Retail-Auto Dealers & Gasoline Stations,Consumer Discretionary,2026-10-04
-1023313,8700,"Services-Engineering, Accounting, Research, Management",Industrials,2026-10-04
+1022837,6029,"Commercial Banks, NEC",Financials,2026-12-05
+1023024,2834,Pharmaceutical Preparations,Health Care,2026-12-05
+1023128,5500,Retail-Auto Dealers & Gasoline Stations,Consumer Discretionary,2026-12-05
+1023313,8700,"Services-Engineering, Accounting, Research, Management",Industrials,2026-12-05
 1023459,7373,Services-Computer Integrated Systems Design,Information Technology,2026-10-04
-1023512,1040,Gold and Silver Ores,Materials,2026-10-04
-1023514,1040,Gold and Silver Ores,Materials,2026-10-04
-1023549,2834,Pharmaceutical Preparations,Health Care,2026-10-04
+1023512,1040,Gold and Silver Ores,Materials,2026-12-05
+1023514,1040,Gold and Silver Ores,Materials,2026-12-05
+1023549,2834,Pharmaceutical Preparations,Health Care,2026-12-05
 1023731,7374,Services-Computer Processing & Data Preparation,Information Technology,2026-10-04
 1023994,5030,Wholesale-Lumber & Other Construction Materials,Industrials,2026-10-04
 1024305,2844,"Perfumes, Cosmetics & Other Toilet Preparations",Consumer Staples,2026-10-04
@@ -1503,10 +1504,10 @@ cik,sic,industry,sector,updated
 1038683,4512,"Air Transportation, Scheduled",Industrials,2026-11-28
 1038773,6021,National Commercial Banks,Financials,2026-11-28
 1039065,3674,Semiconductors & Related Devices,Information Technology,2026-11-28
-1039280,7372,Services-Prepackaged Software,Information Technology,2026-10-04
-1039399,3674,Semiconductors & Related Devices,Information Technology,2026-10-04
-1039684,4923,Natural Gas Transmisison & Distribution,Utilities,2026-10-04
-1039765,6029,"Commercial Banks, NEC",Financials,2026-10-04
+1039280,7372,Services-Prepackaged Software,Information Technology,2026-12-05
+1039399,3674,Semiconductors & Related Devices,Information Technology,2026-12-05
+1039684,4923,Natural Gas Transmisison & Distribution,Utilities,2026-12-05
+1039765,6029,"Commercial Banks, NEC",Financials,2026-12-05
 1040130,5912,Retail-Drug Stores and Proprietary Stores,Consumer Staples,2026-10-04
 1040161,7372,Services-Prepackaged Software,Information Technology,2026-10-04
 1040470,3825,Instruments For Meas & Testing of  Electricity & Elec Signals,Information Technology,2026-10-04
@@ -1583,9 +1584,9 @@ cik,sic,industry,sector,updated
 1053988,,,,2026-11-21
 1054905,2800,Chemicals & Allied Products,Materials,2026-11-28
 1055160,6798,Real Estate Investment Trusts,Real Estate,2026-11-28
-1055726,2834,Pharmaceutical Preparations,Health Care,2026-10-04
-1056288,6282,Investment Advice,Financials,2026-10-04
-1056358,2833,Medicinal Chemicals & Botanical Products,Health Care,2026-10-04
+1055726,2834,Pharmaceutical Preparations,Health Care,2026-12-05
+1056288,6282,Investment Advice,Financials,2026-12-05
+1056358,2833,Medicinal Chemicals & Botanical Products,Health Care,2026-12-05
 1056696,7372,Services-Prepackaged Software,Information Technology,2026-10-04
 1056903,4941,Water Supply,Utilities,2026-10-04
 1056943,6021,National Commercial Banks,Financials,2026-10-04
@@ -1660,7 +1661,7 @@ cik,sic,industry,sector,updated
 1071321,4813,Telephone Communications (No Radiotelephone),Communication Services,2026-11-28
 1071438,2860,Industrial Organic Chemicals,Materials,2026-11-28
 1071739,6324,Hospital & Medical Service Plans,Financials,2026-11-28
-1072627,6331,"Fire, Marine & Casualty Insurance",Financials,2026-10-04
+1072627,6331,"Fire, Marine & Casualty Insurance",Financials,2026-12-05
 1073404,3310,"Steel Works, Blast Furnaces & Rolling & Finishing Mills",Materials,2026-10-04
 1074540,,,,2026-10-04
 1074692,,,,2026-10-04
@@ -1708,9 +1709,9 @@ cik,sic,industry,sector,updated
 1086888,6311,Life Insurance,Financials,2026-11-21
 1087294,2834,Pharmaceutical Preparations,Health Care,2026-11-21
 1088034,6099,"Functions Related To Depository Banking, NEC",Financials,2026-11-28
-1088856,2834,Pharmaceutical Preparations,Health Care,2026-10-04
-1089063,5940,Retail-Miscellaneous Shopping Goods Stores,Consumer Discretionary,2026-10-04
-1089113,6035,"Savings Institution, Federally Chartered",Financials,2026-10-04
+1088856,2834,Pharmaceutical Preparations,Health Care,2026-12-05
+1089063,5940,Retail-Miscellaneous Shopping Goods Stores,Consumer Discretionary,2026-12-05
+1089113,6035,"Savings Institution, Federally Chartered",Financials,2026-12-05
 1089872,7812,Services-Motion Picture & Video Tape Production,Communication Services,2026-10-04
 1089907,6159,Miscellaneous Business Credit Institution,Financials,2026-10-04
 1090009,6021,National Commercial Banks,Financials,2026-10-04
@@ -1764,7 +1765,7 @@ cik,sic,industry,sector,updated
 1104485,1311,Crude Petroleum & Natural Gas,Energy,2026-11-28
 1104506,2834,Pharmaceutical Preparations,Health Care,2026-11-28
 1104657,3460,Metal Forgings & Stampings,Industrials,2026-11-28
-1105101,7370,"Services-Computer Programming, Data Processing, Etc.",Information Technology,2026-10-04
+1105101,7370,"Services-Computer Programming, Data Processing, Etc.",Information Technology,2026-12-05
 1106644,2834,Pharmaceutical Preparations,Health Care,2026-10-04
 1107421,2834,Pharmaceutical Preparations,Health Care,2026-10-04
 1107843,7372,Services-Prepackaged Software,Information Technology,2026-10-04
@@ -1809,9 +1810,9 @@ cik,sic,industry,sector,updated
 1120370,3360,Nonferrous Foundries (Castings),Materials,2026-11-28
 1120914,7372,Services-Prepackaged Software,Information Technology,2026-11-28
 1120970,2860,Industrial Organic Chemicals,Materials,2026-11-28
-1121404,2834,Pharmaceutical Preparations,Health Care,2026-10-04
-1121484,3533,Oil & Gas Field Machinery & Equipment,Industrials,2026-10-04
-1121788,3812,"Search, Detection, Navigation, Guidance, Aeronautical Sys",Industrials,2026-10-04
+1121404,2834,Pharmaceutical Preparations,Health Care,2026-12-05
+1121484,3533,Oil & Gas Field Machinery & Equipment,Industrials,2026-12-05
+1121788,3812,"Search, Detection, Navigation, Guidance, Aeronautical Sys",Industrials,2026-12-05
 1122411,3674,Semiconductors & Related Devices,Information Technology,2026-10-04
 1122904,3576,Computer Communications Equipment,Information Technology,2026-10-04
 1122976,2821,"Plastic Materials, Synth Resins & Nonvulcan Elastomers",Materials,2026-10-04
@@ -1858,10 +1859,10 @@ cik,sic,industry,sector,updated
 1136869,3842,"Orthopedic, Prosthetic & Surgical Appliances & Supplies",Health Care,2026-11-28
 1136893,7389,"Services-Business Services, NEC",Industrials,2026-11-28
 1137091,3510,Engines & Turbines,Industrials,2026-11-28
-1137774,6311,Life Insurance,Financials,2026-10-04
-1137789,3572,Computer Storage Devices,Information Technology,2026-10-04
-1137887,,,,2026-10-04
-1138118,6500,Real Estate,Real Estate,2026-10-04
+1137774,6311,Life Insurance,Financials,2026-12-05
+1137789,3572,Computer Storage Devices,Information Technology,2026-12-05
+1137887,,,,2026-12-05
+1138118,6500,Real Estate,Real Estate,2026-12-05
 1138723,3841,Surgical & Medical Instruments & Apparatus,Health Care,2026-10-04
 1139685,8734,Services-Testing Laboratories,Industrials,2026-10-04
 1140102,7363,Services-Help Supply Services,Industrials,2026-10-04
@@ -1934,9 +1935,9 @@ cik,sic,industry,sector,updated
 1169561,7372,Services-Prepackaged Software,Information Technology,2026-11-28
 1169770,6021,National Commercial Banks,Financials,2026-11-28
 1170010,5500,Retail-Auto Dealers & Gasoline Stations,Consumer Discretionary,2026-11-28
-1170299,,,,2026-10-04
-1170311,,,,2026-10-04
-1170858,4941,Water Supply,Utilities,2026-10-04
+1170299,,,,2026-12-05
+1170311,,,,2026-12-05
+1170858,4941,Water Supply,Utilities,2026-12-05
 1171155,4731,Arrangement of  Transportation of  Freight & Cargo,Industrials,2026-10-04
 1171471,,,,2026-10-04
 1171486,1221,Bituminous Coal & Lignite Surface Mining,Energy,2026-10-04
@@ -1990,7 +1991,7 @@ cik,sic,industry,sector,updated
 1199004,,,,2026-10-31
 1200375,2860,Industrial Organic Chemicals,Materials,2026-11-14
 1201792,8200,Services-Educational Services,Consumer Discretionary,2026-11-21
-1203464,1040,Gold and Silver Ores,Materials,2026-10-04
+1203464,1040,Gold and Silver Ores,Materials,2026-12-05
 1206264,2510,Household Furniture,Consumer Discretionary,2026-10-04
 1207179,4400,Water Transportation,Industrials,2026-10-04
 1210123,,,,2026-10-04
@@ -2008,8 +2009,8 @@ cik,sic,industry,sector,updated
 1217234,8071,Services-Medical Laboratories,Health Care,2026-11-14
 1218683,6199,Finance Services,Financials,2026-11-28
 1219120,,,,2026-11-28
-1219360,,,,2026-10-04
-1219601,3411,Metal Cans,Industrials,2026-10-04
+1219360,,,,2026-12-05
+1219601,3411,Metal Cans,Industrials,2026-12-05
 1221029,3241,"Cement, Hydraulic",Materials,2026-10-04
 1222333,6221,Commodity Contracts Brokers & Dealers,Financials,2026-10-04
 1222401,,,,2026-10-04
@@ -2040,8 +2041,8 @@ cik,sic,industry,sector,updated
 1233681,,,,2026-11-14
 1234006,6519,"Lessors of  Real Property, NEC",Real Estate,2026-11-21
 1235468,7389,"Services-Business Services, NEC",Industrials,2026-11-28
-1235912,3841,Surgical & Medical Instruments & Apparatus,Health Care,2026-10-04
-1236275,5030,Wholesale-Lumber & Other Construction Materials,Industrials,2026-10-04
+1235912,3841,Surgical & Medical Instruments & Apparatus,Health Care,2026-12-05
+1236275,5030,Wholesale-Lumber & Other Construction Materials,Industrials,2026-12-05
 1237831,3841,Surgical & Medical Instruments & Apparatus,Health Care,2026-10-04
 1243429,3312,"Steel Works, Blast Furnaces & Rolling Mills (Coke Ovens)",Materials,2026-10-04
 1244183,,,,2026-10-04
@@ -2077,10 +2078,10 @@ cik,sic,industry,sector,updated
 1267332,6189,Asset-Backed Securities,Financials,2026-11-21
 1267565,2834,Pharmaceutical Preparations,Health Care,2026-11-21
 1267902,,,,2026-11-28
-1268533,,,,2026-10-04
-1268884,,,,2026-10-04
-1269026,3841,Surgical & Medical Instruments & Apparatus,Health Care,2026-10-04
-1269238,7389,"Services-Business Services, NEC",Industrials,2026-10-04
+1268533,,,,2026-12-05
+1268884,,,,2026-12-05
+1269026,3841,Surgical & Medical Instruments & Apparatus,Health Care,2026-12-05
+1269238,7389,"Services-Business Services, NEC",Industrials,2026-12-05
 1270131,,,,2026-10-04
 1270436,6211,"Security Brokers, Dealers & Flotation Companies",Financials,2026-10-04
 1270523,,,,2026-10-04
@@ -2120,6 +2121,7 @@ cik,sic,industry,sector,updated
 1281895,2834,Pharmaceutical Preparations,Health Care,2026-11-07
 1281926,,,,2026-11-07
 1282224,7200,Services-Personal Services,Consumer Discretionary,2026-11-07
+1282631,3674,Semiconductors & Related Devices,Information Technology,2026-12-05
 1282637,2860,Industrial Organic Chemicals,Materials,2026-11-14
 1282648,1311,Crude Petroleum & Natural Gas,Energy,2026-11-14
 1282957,,,,2026-11-14
@@ -2128,8 +2130,8 @@ cik,sic,industry,sector,updated
 1283699,4812,Radiotelephone Communications,Communication Services,2026-11-21
 1284143,6189,Asset-Backed Securities,Financials,2026-11-28
 1284812,6282,Investment Advice,Financials,2026-11-28
-1285550,3841,Surgical & Medical Instruments & Apparatus,Health Care,2026-10-04
-1285650,,,,2026-10-04
+1285550,3841,Surgical & Medical Instruments & Apparatus,Health Care,2026-12-05
+1285650,,,,2026-12-05
 1285785,2870,Agricultural Chemicals,Materials,2026-10-04
 1285819,2834,Pharmaceutical Preparations,Health Care,2026-10-04
 1285890,,,,2026-10-04
@@ -2188,7 +2190,7 @@ cik,sic,industry,sector,updated
 1299969,6500,Real Estate,Real Estate,2026-11-21
 1300391,,,,2026-11-21
 1300514,7011,Hotels & Motels,Consumer Discretionary,2026-11-28
-1301787,5031,"Wholesale-Lumber, Plywood, Millwork & Wood Panels",Industrials,2026-10-04
+1301787,5031,"Wholesale-Lumber, Plywood, Millwork & Wood Panels",Industrials,2026-12-05
 1302215,6282,Investment Advice,Financials,2026-10-04
 1302387,6035,"Savings Institution, Federally Chartered",Financials,2026-10-04
 1303523,2111,Cigarettes,Consumer Staples,2026-10-04
@@ -2219,12 +2221,12 @@ cik,sic,industry,sector,updated
 1315399,6022,State Commercial Banks,Financials,2026-11-14
 1316463,,,,2026-11-21
 1316835,5211,Retail-Lumber & Other Building Materials Dealers,Consumer Discretionary,2026-11-21
-1317685,3580,Refrigeration & Service Industry Machinery,Industrials,2026-10-04
-1317945,3430,"Heating Equip, Except Elec & Warm Air; & Plumbing Fixtures",Industrials,2026-10-04
-1318008,5600,Retail-Apparel & Accessory Stores,Consumer Discretionary,2026-10-04
-1318025,,,,2026-10-04
-1318220,4953,Refuse Systems,Industrials,2026-10-04
-1318484,5600,Retail-Apparel & Accessory Stores,Consumer Discretionary,2026-10-04
+1317685,3580,Refrigeration & Service Industry Machinery,Industrials,2026-12-05
+1317945,3430,"Heating Equip, Except Elec & Warm Air; & Plumbing Fixtures",Industrials,2026-12-05
+1318008,5600,Retail-Apparel & Accessory Stores,Consumer Discretionary,2026-12-05
+1318025,,,,2026-12-05
+1318220,4953,Refuse Systems,Industrials,2026-12-05
+1318484,5600,Retail-Apparel & Accessory Stores,Consumer Discretionary,2026-12-05
 1318605,3711,Motor Vehicles & Passenger Car Bodies,Consumer Discretionary,2026-10-04
 1318885,4412,Deep Sea Foreign Transportation of  Freight,Industrials,2026-10-04
 1319161,7900,Services-Amusement & Recreation Services,Consumer Discretionary,2026-10-04
@@ -2289,8 +2291,8 @@ cik,sic,industry,sector,updated
 1333822,3674,Semiconductors & Related Devices,Information Technology,2026-11-28
 1333986,6411,"Insurance Agents, Brokers & Service",Financials,2026-11-28
 1334036,3021,Rubber & Plastics Footwear,Consumer Discretionary,2026-11-28
-1334325,3812,"Search, Detection, Navigation, Guidance, Aeronautical Sys",Industrials,2026-10-04
-1334388,1311,Crude Petroleum & Natural Gas,Energy,2026-10-04
+1334325,3812,"Search, Detection, Navigation, Guidance, Aeronautical Sys",Industrials,2026-12-05
+1334388,1311,Crude Petroleum & Natural Gas,Energy,2026-12-05
 1334933,1090,Miscellaneous Metal Ores,Materials,2026-10-04
 1334978,7310,Services-Advertising,Communication Services,2026-10-04
 1335105,2834,Pharmaceutical Preparations,Health Care,2026-10-04
@@ -2338,9 +2340,9 @@ cik,sic,industry,sector,updated
 1348952,4911,Electric Services,Utilities,2026-11-21
 1349436,1311,Crude Petroleum & Natural Gas,Energy,2026-11-21
 1350102,3674,Semiconductors & Related Devices,Information Technology,2026-11-28
-1350593,3490,Miscellaneous Fabricated Metal Products,Industrials,2026-10-04
-1350653,3841,Surgical & Medical Instruments & Apparatus,Health Care,2026-10-04
-1350869,,,,2026-10-04
+1350593,3490,Miscellaneous Fabricated Metal Products,Industrials,2026-12-05
+1350653,3841,Surgical & Medical Instruments & Apparatus,Health Care,2026-12-05
+1350869,,,,2026-12-05
 1351636,7372,Services-Prepackaged Software,Information Technology,2026-10-04
 1352010,7371,Services-Computer Programming Services,Information Technology,2026-10-04
 1353226,6189,Asset-Backed Securities,Financials,2026-10-04
@@ -2382,9 +2384,9 @@ cik,sic,industry,sector,updated
 1364954,8200,Services-Educational Services,Consumer Discretionary,2026-11-14
 1365135,7389,"Services-Business Services, NEC",Industrials,2026-11-21
 1365767,3576,Computer Communications Equipment,Information Technology,2026-11-21
-1366868,4899,"Communications Services, NEC",Communication Services,2026-10-04
-1367083,3841,Surgical & Medical Instruments & Apparatus,Health Care,2026-10-04
-1367644,2834,Pharmaceutical Preparations,Health Care,2026-10-04
+1366868,4899,"Communications Services, NEC",Communication Services,2026-12-05
+1367083,3841,Surgical & Medical Instruments & Apparatus,Health Care,2026-12-05
+1367644,2834,Pharmaceutical Preparations,Health Care,2026-12-05
 1367859,6035,"Savings Institution, Federally Chartered",Financials,2026-10-04
 1368265,4932,Gas & Other Services Combined,Utilities,2026-10-04
 1368458,5990,"Retail-Retail Stores, NEC",Consumer Discretionary,2026-10-04
@@ -2453,11 +2455,11 @@ cik,sic,industry,sector,updated
 1383084,6221,Commodity Contracts Brokers & Dealers,Financials,2026-11-28
 1383149,6221,Commodity Contracts Brokers & Dealers,Financials,2026-11-28
 1383151,6221,Commodity Contracts Brokers & Dealers,Financials,2026-11-28
-1383312,7389,"Services-Business Services, NEC",Industrials,2026-10-04
-1383395,3674,Semiconductors & Related Devices,Information Technology,2026-10-04
-1383414,,,,2026-10-04
-1383441,,,,2026-10-04
-1383650,4924,Natural Gas Distribution,Utilities,2026-10-04
+1383312,7389,"Services-Business Services, NEC",Industrials,2026-12-05
+1383395,3674,Semiconductors & Related Devices,Information Technology,2026-12-05
+1383414,,,,2026-12-05
+1383441,,,,2026-12-05
+1383650,4924,Natural Gas Distribution,Utilities,2026-12-05
 1384101,8071,Services-Medical Laboratories,Health Care,2026-10-04
 1384195,1311,Crude Petroleum & Natural Gas,Energy,2026-10-04
 1384905,7374,Services-Computer Processing & Data Preparation,Information Technology,2026-10-04
@@ -2516,7 +2518,7 @@ cik,sic,industry,sector,updated
 1398733,2834,Pharmaceutical Preparations,Health Care,2026-11-21
 1398805,3690,"Miscellaneous Electrical Machinery, Equipment & Supplies",Information Technology,2026-11-28
 1399520,5812,Retail-Eating  Places,Consumer Discretionary,2026-11-28
-1400118,2834,Pharmaceutical Preparations,Health Care,2026-10-04
+1400118,2834,Pharmaceutical Preparations,Health Care,2026-12-05
 1400438,1400,Mining & Quarrying of  Nonmetallic Minerals (No Fuels),Materials,2026-10-04
 1400810,6331,"Fire, Marine & Casualty Insurance",Financials,2026-10-04
 1400891,4832,Radio Broadcasting Stations,Communication Services,2026-10-04
@@ -2629,7 +2631,7 @@ cik,sic,industry,sector,updated
 1431567,6022,State Commercial Banks,Financials,2026-11-28
 1431852,1040,Gold and Silver Ores,Materials,2026-11-28
 1432133,7372,Services-Prepackaged Software,Information Technology,2026-11-28
-1432364,4512,"Air Transportation, Scheduled",Industrials,2026-10-04
+1432364,4512,"Air Transportation, Scheduled",Industrials,2026-12-05
 1433195,7372,Services-Prepackaged Software,Information Technology,2026-10-04
 1433270,1311,Crude Petroleum & Natural Gas,Energy,2026-10-04
 1433607,3841,Surgical & Medical Instruments & Apparatus,Health Care,2026-10-04
@@ -2686,7 +2688,7 @@ cik,sic,industry,sector,updated
 1447669,7372,Services-Prepackaged Software,Information Technology,2026-11-21
 1448397,4412,Deep Sea Foreign Transportation of  Freight,Industrials,2026-11-28
 1448431,7389,"Services-Business Services, NEC",Industrials,2026-11-28
-1448893,6351,Surety Insurance,Financials,2026-10-04
+1448893,6351,Surety Insurance,Financials,2026-12-05
 1449792,3690,"Miscellaneous Electrical Machinery, Equipment & Supplies",Information Technology,2026-10-04
 1450445,,,,2026-10-04
 1450704,4953,Refuse Systems,Industrials,2026-10-04
@@ -2722,7 +2724,7 @@ cik,sic,industry,sector,updated
 1464521,3841,Surgical & Medical Instruments & Apparatus,Health Care,2026-11-28
 1464591,1311,Crude Petroleum & Natural Gas,Energy,2026-11-28
 1464790,6282,Investment Advice,Financials,2026-11-28
-1465128,6798,Real Estate Investment Trusts,Real Estate,2026-10-04
+1465128,6798,Real Estate Investment Trusts,Real Estate,2026-12-05
 1465740,6798,Real Estate Investment Trusts,Real Estate,2026-10-04
 1466026,6022,State Commercial Banks,Financials,2026-10-04
 1466085,6798,Real Estate Investment Trusts,Real Estate,2026-10-04
@@ -2796,9 +2798,9 @@ cik,sic,industry,sector,updated
 1479615,2834,Pharmaceutical Preparations,Health Care,2026-11-14
 1479681,7389,"Services-Business Services, NEC",Industrials,2026-11-14
 1481241,4412,Deep Sea Foreign Transportation of  Freight,Industrials,2026-11-28
-1481513,3674,Semiconductors & Related Devices,Information Technology,2026-10-04
-1481582,5051,Wholesale-Metals Service Centers & of fices,Industrials,2026-10-04
-1481792,2750,Commercial Printing,Communication Services,2026-10-04
+1481513,3674,Semiconductors & Related Devices,Information Technology,2026-12-05
+1481582,5051,Wholesale-Metals Service Centers & of fices,Industrials,2026-12-05
+1481792,2750,Commercial Printing,Communication Services,2026-12-05
 1482512,6500,Real Estate,Real Estate,2026-10-04
 1482541,0700,Agricultural Services,Consumer Staples,2026-10-04
 1482981,2080,Beverages,Consumer Staples,2026-10-04
@@ -2856,9 +2858,9 @@ cik,sic,industry,sector,updated
 1497253,2836,"Biological Products, (No Diagnostic Substances)",Health Care,2026-11-28
 1497645,6798,Real Estate Investment Trusts,Real Estate,2026-11-28
 1497770,6199,Finance Services,Financials,2026-11-28
-1498382,2834,Pharmaceutical Preparations,Health Care,2026-10-04
-1498403,2834,Pharmaceutical Preparations,Health Care,2026-10-04
-1498612,,,,2026-10-04
+1498382,2834,Pharmaceutical Preparations,Health Care,2026-12-05
+1498403,2834,Pharmaceutical Preparations,Health Care,2026-12-05
+1498612,,,,2026-12-05
 1499422,6022,State Commercial Banks,Financials,2026-10-04
 1499494,6199,Finance Services,Financials,2026-10-04
 1499505,0100,Agricultural Production-Crops,Consumer Staples,2026-10-04
@@ -2933,13 +2935,13 @@ cik,sic,industry,sector,updated
 1513761,4400,Water Transportation,Industrials,2026-11-28
 1513845,7370,"Services-Computer Programming, Data Processing, Etc.",Information Technology,2026-11-28
 1514183,2834,Pharmaceutical Preparations,Health Care,2026-11-28
-1514281,6798,Real Estate Investment Trusts,Real Estate,2026-10-04
-1514416,7372,Services-Prepackaged Software,Information Technology,2026-10-04
-1514490,,,,2026-10-04
-1514597,1040,Gold and Silver Ores,Materials,2026-10-04
-1514705,3312,"Steel Works, Blast Furnaces & Rolling Mills (Coke Ovens)",Materials,2026-10-04
+1514281,6798,Real Estate Investment Trusts,Real Estate,2026-12-05
+1514416,7372,Services-Prepackaged Software,Information Technology,2026-12-05
+1514490,,,,2026-12-05
+1514597,1040,Gold and Silver Ores,Materials,2026-12-05
+1514705,3312,"Steel Works, Blast Furnaces & Rolling Mills (Coke Ovens)",Materials,2026-12-05
 1514860,1000,Metal Mining,Materials,2026-11-07
-1514991,4841,Cable & Other Pay Television Services,Communication Services,2026-10-04
+1514991,4841,Cable & Other Pay Television Services,Communication Services,2026-12-05
 1515156,2890,Miscellaneous Chemical Products,Materials,2026-10-04
 1515324,,,,2026-10-04
 1515671,,,,2026-10-04
@@ -3022,15 +3024,15 @@ cik,sic,industry,sector,updated
 1529864,6141,Personal Credit Institutions,Financials,2026-11-28
 1530238,7374,Services-Computer Processing & Data Preparation,Information Technology,2026-11-28
 1530249,6036,"Savings Institutions, Not Federally Chartered",Financials,2026-11-28
-1530721,3100,Leather & Leather Products,Consumer Discretionary,2026-10-04
-1530766,6200,"Security & Commodity Brokers, Dealers, Exchanges & Services",Financials,2026-10-04
-1530804,2810,Industrial Inorganic Chemicals,Materials,2026-10-04
-1530950,2040,Grain Mill Products,Consumer Staples,2026-10-04
-1530979,5961,Retail-Catalog & Mail-Order Houses,Consumer Discretionary,2026-10-04
-1531031,6029,"Commercial Banks, NEC",Financials,2026-10-04
-1531152,5331,Retail-Variety Stores,Consumer Discretionary,2026-10-04
-1531177,3841,Surgical & Medical Instruments & Apparatus,Health Care,2026-10-04
-1531193,6022,State Commercial Banks,Financials,2026-10-04
+1530721,3100,Leather & Leather Products,Consumer Discretionary,2026-12-05
+1530766,6200,"Security & Commodity Brokers, Dealers, Exchanges & Services",Financials,2026-12-05
+1530804,2810,Industrial Inorganic Chemicals,Materials,2026-12-05
+1530950,2040,Grain Mill Products,Consumer Staples,2026-12-05
+1530979,5961,Retail-Catalog & Mail-Order Houses,Consumer Discretionary,2026-12-05
+1531031,6029,"Commercial Banks, NEC",Financials,2026-12-05
+1531152,5331,Retail-Variety Stores,Consumer Discretionary,2026-12-05
+1531177,3841,Surgical & Medical Instruments & Apparatus,Health Care,2026-12-05
+1531193,6022,State Commercial Banks,Financials,2026-12-05
 1532286,1389,"Oil & Gas Field Services, NEC",Energy,2026-10-04
 1532619,6798,Real Estate Investment Trusts,Real Estate,2026-10-04
 1533040,2834,Pharmaceutical Preparations,Health Care,2026-10-04
@@ -3086,8 +3088,8 @@ cik,sic,industry,sector,updated
 1546417,5812,Retail-Eating  Places,Consumer Discretionary,2026-11-28
 1546429,,,,2026-11-28
 1546652,6221,Commodity Contracts Brokers & Dealers,Financials,2026-11-28
-1547459,5411,Retail-Grocery Stores,Consumer Staples,2026-10-04
-1547546,6798,Real Estate Investment Trusts,Real Estate,2026-10-04
+1547459,5411,Retail-Grocery Stores,Consumer Staples,2026-12-05
+1547546,6798,Real Estate Investment Trusts,Real Estate,2026-12-05
 1547903,6351,Surety Insurance,Financials,2026-10-04
 1548536,1040,Gold and Silver Ores,Materials,2026-10-04
 1548717,,,,2026-10-04
@@ -3148,10 +3150,10 @@ cik,sic,industry,sector,updated
 1562818,,,,2026-11-28
 1563190,6531,Real Estate Agents & Managers (For Others),Real Estate,2026-11-28
 1563411,3341,Secondary Smelting & Refining of  Nonferrous Metals,Materials,2026-11-28
-1563568,3714,Motor Vehicle Parts & Accessories,Consumer Discretionary,2026-10-04
-1563696,,,,2026-10-04
-1563880,2834,Pharmaceutical Preparations,Health Care,2026-10-04
-1564180,4400,Water Transportation,Industrials,2026-10-04
+1563568,3714,Motor Vehicle Parts & Accessories,Consumer Discretionary,2026-12-05
+1563696,,,,2026-12-05
+1563880,2834,Pharmaceutical Preparations,Health Care,2026-12-05
+1564180,4400,Water Transportation,Industrials,2026-12-05
 1564408,7370,"Services-Computer Programming, Data Processing, Etc.",Information Technology,2026-10-04
 1564708,2711,Newspapers: Publishing or  Publishing & Printing,Communication Services,2026-10-04
 1564902,7990,Services-Miscellaneous Amusement & Recreation,Consumer Discretionary,2026-10-04
@@ -3220,11 +3222,11 @@ cik,sic,industry,sector,updated
 1579428,2834,Pharmaceutical Preparations,Health Care,2026-11-28
 1579684,2711,Newspapers: Publishing or  Publishing & Printing,Communication Services,2026-11-28
 1579733,2000,Food and Kindred Products,Consumer Staples,2026-11-28
-1579877,6798,Real Estate Investment Trusts,Real Estate,2026-10-04
-1579878,7372,Services-Prepackaged Software,Information Technology,2026-10-04
-1580149,2834,Pharmaceutical Preparations,Health Care,2026-10-04
-1580345,,,,2026-10-04
-1580560,7389,"Services-Business Services, NEC",Industrials,2026-10-04
+1579877,6798,Real Estate Investment Trusts,Real Estate,2026-12-05
+1579878,7372,Services-Prepackaged Software,Information Technology,2026-12-05
+1580149,2834,Pharmaceutical Preparations,Health Care,2026-12-05
+1580345,,,,2026-12-05
+1580560,7389,"Services-Business Services, NEC",Industrials,2026-12-05
 1580670,1531,Operative Builders,Industrials,2026-10-04
 1580808,3576,Computer Communications Equipment,Information Technology,2026-10-04
 1580864,5500,Retail-Auto Dealers & Gasoline Stations,Consumer Discretionary,2026-10-04
@@ -3294,11 +3296,11 @@ cik,sic,industry,sector,updated
 1595527,6798,Real Estate Investment Trusts,Real Estate,2026-11-28
 1595761,7370,"Services-Computer Programming, Data Processing, Etc.",Information Technology,2026-11-28
 1595974,7370,"Services-Computer Programming, Data Processing, Etc.",Information Technology,2026-11-28
-1596532,3576,Computer Communications Equipment,Information Technology,2026-10-04
-1596812,2834,Pharmaceutical Preparations,Health Care,2026-10-04
-1596961,7371,Services-Computer Programming Services,Information Technology,2026-10-04
-1596967,6282,Investment Advice,Financials,2026-10-04
-1596993,4412,Deep Sea Foreign Transportation of  Freight,Industrials,2026-10-04
+1596532,3576,Computer Communications Equipment,Information Technology,2026-12-05
+1596812,6199,Finance Services,Financials,2026-12-05
+1596961,7371,Services-Computer Programming Services,Information Technology,2026-12-05
+1596967,6282,Investment Advice,Financials,2026-12-05
+1596993,4412,Deep Sea Foreign Transportation of  Freight,Industrials,2026-12-05
 1597033,7370,"Services-Computer Programming, Data Processing, Etc.",Information Technology,2026-10-04
 1597095,4700,Transportation Services,Industrials,2026-10-04
 1597672,2611,Pulp Mills,Materials,2026-10-04
@@ -3375,10 +3377,10 @@ cik,sic,industry,sector,updated
 1611747,2836,"Biological Products, (No Diagnostic Substances)",Health Care,2026-11-21
 1611842,3841,Surgical & Medical Instruments & Apparatus,Health Care,2026-11-28
 1612042,2834,Pharmaceutical Preparations,Health Care,2026-11-28
-1612630,6794,Patent Owners & Lessors,Financials,2026-10-04
-1612720,4923,Natural Gas Transmisison & Distribution,Utilities,2026-10-04
-1612940,2834,Pharmaceutical Preparations,Health Care,2026-10-04
-1613103,3845,Electromedical & Electrotherapeutic Apparatus,Health Care,2026-10-04
+1612630,6794,Patent Owners & Lessors,Financials,2026-12-05
+1612720,4923,Natural Gas Transmisison & Distribution,Utilities,2026-12-05
+1612940,2834,Pharmaceutical Preparations,Health Care,2026-12-05
+1613103,3845,Electromedical & Electrotherapeutic Apparatus,Health Care,2026-12-05
 1613780,2836,"Biological Products, (No Diagnostic Substances)",Health Care,2026-10-04
 1614178,7374,Services-Computer Processing & Data Preparation,Information Technology,2026-10-04
 1614744,2834,Pharmaceutical Preparations,Health Care,2026-10-04
@@ -3447,8 +3449,8 @@ cik,sic,industry,sector,updated
 1628369,6500,Real Estate,Real Estate,2026-11-28
 1628808,3841,Surgical & Medical Instruments & Apparatus,Health Care,2026-11-28
 1628908,8741,Services-Management Services,Industrials,2026-11-28
-1629019,6022,State Commercial Banks,Financials,2026-10-04
-1629210,1000,Metal Mining,Materials,2026-10-04
+1629019,6022,State Commercial Banks,Financials,2026-12-05
+1629210,1000,Metal Mining,Materials,2026-12-05
 1630212,7371,Services-Computer Programming Services,Information Technology,2026-10-04
 1630472,6798,Real Estate Investment Trusts,Real Estate,2026-10-04
 1630627,3841,Surgical & Medical Instruments & Apparatus,Health Care,2026-10-04
@@ -3516,9 +3518,9 @@ cik,sic,industry,sector,updated
 1644771,,,,2026-11-28
 1644903,2844,"Perfumes, Cosmetics & Other Toilet Preparations",Consumer Staples,2026-11-28
 1645113,3841,Surgical & Medical Instruments & Apparatus,Health Care,2026-11-28
-1645460,2834,Pharmaceutical Preparations,Health Care,2026-10-04
-1645469,2834,Pharmaceutical Preparations,Health Care,2026-10-04
-1645590,3570,Computer & office Equipment,Information Technology,2026-10-04
+1645460,2834,Pharmaceutical Preparations,Health Care,2026-12-05
+1645469,2834,Pharmaceutical Preparations,Health Care,2026-12-05
+1645590,3570,Computer & office Equipment,Information Technology,2026-12-05
 1646188,3663,Radio & Tv Broadcasting & Communications Equipment,Information Technology,2026-10-04
 1646972,5411,Retail-Grocery Stores,Consumer Staples,2026-10-04
 1647088,7350,Services-Miscellaneous Equipment Rental & Leasing,Industrials,2026-10-04
@@ -3591,7 +3593,7 @@ cik,sic,industry,sector,updated
 1661053,3841,Surgical & Medical Instruments & Apparatus,Health Care,2026-11-28
 1661059,2834,Pharmaceutical Preparations,Health Care,2026-11-28
 1661181,2834,Pharmaceutical Preparations,Health Care,2026-11-28
-1661998,2834,Pharmaceutical Preparations,Health Care,2026-10-04
+1661998,2834,Pharmaceutical Preparations,Health Care,2026-12-05
 1662579,2836,"Biological Products, (No Diagnostic Substances)",Health Care,2026-10-04
 1662684,3670,Electronic Components & Accessories,Information Technology,2026-10-04
 1662774,2836,"Biological Products, (No Diagnostic Substances)",Health Care,2026-10-04
@@ -3656,8 +3658,8 @@ cik,sic,industry,sector,updated
 1677576,6500,Real Estate,Real Estate,2026-11-28
 1677703,7389,"Services-Business Services, NEC",Industrials,2026-11-28
 1677940,2834,Pharmaceutical Preparations,Health Care,2026-11-28
-1678130,,,,2026-10-04
-1678660,2834,Pharmaceutical Preparations,Health Care,2026-10-04
+1678130,,,,2026-12-05
+1678660,2834,Pharmaceutical Preparations,Health Care,2026-12-05
 1679049,4400,Water Transportation,Industrials,2026-10-04
 1679268,1389,"Oil & Gas Field Services, NEC",Energy,2026-10-04
 1679273,2030,"Canned, Frozen & Preservd Fruit, Veg & Food Specialties",Consumer Staples,2026-10-04
@@ -3730,7 +3732,7 @@ cik,sic,industry,sector,updated
 1693736,7359,"Services-Equipment Rental & Leasing, NEC",Industrials,2026-11-28
 1694028,1389,"Oil & Gas Field Services, NEC",Energy,2026-11-28
 1694426,2911,Petroleum Refining,Energy,2026-11-28
-1695295,5190,Wholesale-Miscellaneous Nondurable Goods,Industrials,2026-10-04
+1695295,5190,Wholesale-Miscellaneous Nondurable Goods,Industrials,2026-12-05
 1696556,2000,Food and Kindred Products,Consumer Staples,2026-10-04
 1696558,2300,Apparel & Other Finishd Prods of  Fabrics & Similar Matl,Consumer Discretionary,2026-10-04
 1697500,3533,Oil & Gas Field Machinery & Equipment,Industrials,2026-10-04
@@ -3811,10 +3813,10 @@ cik,sic,industry,sector,updated
 1710366,1220,Silver Ores,Energy,2026-11-28
 1710482,6022,State Commercial Banks,Financials,2026-11-28
 1710680,,,,2026-11-28
-1711012,7510,Services-Auto Rental & Leasing (No Drivers),Consumer Discretionary,2026-10-04
-1711269,4931,Electric & Other Services Combined,Utilities,2026-10-04
-1711279,2836,"Biological Products, (No Diagnostic Substances)",Health Care,2026-10-04
-1711375,3241,"Cement, Hydraulic",Materials,2026-10-04
+1711012,7510,Services-Auto Rental & Leasing (No Drivers),Consumer Discretionary,2026-12-05
+1711269,4931,Electric & Other Services Combined,Utilities,2026-12-05
+1711279,2836,"Biological Products, (No Diagnostic Substances)",Health Care,2026-12-05
+1711375,3241,"Cement, Hydraulic",Materials,2026-12-05
 1711754,2836,"Biological Products, (No Diagnostic Substances)",Health Care,2026-10-04
 1711786,2834,Pharmaceutical Preparations,Health Care,2026-10-04
 1712178,5990,"Retail-Retail Stores, NEC",Consumer Discretionary,2026-10-04
@@ -3899,7 +3901,7 @@ cik,sic,industry,sector,updated
 1726445,3826,Laboratory Analytical Instruments,Information Technology,2026-11-21
 1726978,6411,"Insurance Agents, Brokers & Service",Financials,2026-11-28
 1727196,2836,"Biological Products, (No Diagnostic Substances)",Health Care,2026-11-28
-1727263,7340,Services-To Dwellings & Other Buildings,Industrials,2026-10-04
+1727263,7340,Services-To Dwellings & Other Buildings,Industrials,2026-12-05
 1728117,2834,Pharmaceutical Preparations,Health Care,2026-10-04
 1728190,7370,"Services-Computer Programming, Data Processing, Etc.",Information Technology,2026-10-04
 1728328,2834,Pharmaceutical Preparations,Health Care,2026-10-04
@@ -3967,13 +3969,13 @@ cik,sic,industry,sector,updated
 1742770,3630,Household Appliances,Consumer Discretionary,2026-11-21
 1743102,6199,Finance Services,Financials,2026-11-28
 1743340,7389,"Services-Business Services, NEC",Industrials,2026-11-28
-1743725,7372,Services-Prepackaged Software,Information Technology,2026-10-04
-1743745,5099,"Wholesale-Durable Goods, NEC",Industrials,2026-10-04
-1743759,3577,"Computer Peripheral Equipment, NEC",Information Technology,2026-10-04
-1743881,2834,Pharmaceutical Preparations,Health Care,2026-10-04
-1743905,3743,Railroad Equipment,Industrials,2026-10-04
-1743971,7389,"Services-Business Services, NEC",Industrials,2026-10-04
-1744489,7990,Services-Miscellaneous Amusement & Recreation,Consumer Discretionary,2026-10-04
+1743725,7372,Services-Prepackaged Software,Information Technology,2026-12-05
+1743745,5099,"Wholesale-Durable Goods, NEC",Industrials,2026-12-05
+1743759,3577,"Computer Peripheral Equipment, NEC",Information Technology,2026-12-05
+1743881,2834,Pharmaceutical Preparations,Health Care,2026-12-05
+1743905,3743,Railroad Equipment,Industrials,2026-12-05
+1743971,7389,"Services-Business Services, NEC",Industrials,2026-12-05
+1744489,7990,Services-Miscellaneous Amusement & Recreation,Consumer Discretionary,2026-12-05
 1744676,4832,Radio Broadcasting Stations,Communication Services,2026-10-04
 1744781,3711,Motor Vehicles & Passenger Car Bodies,Consumer Discretionary,2026-10-04
 1745059,,,,2026-10-04
@@ -4058,9 +4060,9 @@ cik,sic,industry,sector,updated
 1759774,6798,Real Estate Investment Trusts,Real Estate,2026-11-28
 1759783,3728,"Aircraft Parts & Auxiliary Equipment, NEC",Industrials,2026-11-28
 1759824,5084,Wholesale-Industrial Machinery & Equipment,Industrials,2026-11-28
-1760233,5961,Retail-Catalog & Mail-Order Houses,Consumer Discretionary,2026-10-04
-1760689,3690,"Miscellaneous Electrical Machinery, Equipment & Supplies",Information Technology,2026-10-04
-1760854,2834,Pharmaceutical Preparations,Health Care,2026-10-04
+1760233,5961,Retail-Catalog & Mail-Order Houses,Consumer Discretionary,2026-12-05
+1760689,3690,"Miscellaneous Electrical Machinery, Equipment & Supplies",Information Technology,2026-12-05
+1760854,2834,Pharmaceutical Preparations,Health Care,2026-12-05
 1760903,2844,"Perfumes, Cosmetics & Other Toilet Preparations",Consumer Staples,2026-10-04
 1760965,2320,"Men's & Boys' Furnishgs, Work Clothg, & Allied Garments",Consumer Discretionary,2026-10-04
 1761312,6331,"Fire, Marine & Casualty Insurance",Financials,2026-10-04
@@ -4126,9 +4128,9 @@ cik,sic,industry,sector,updated
 1775898,4899,"Communications Services, NEC",Communication Services,2026-11-28
 1776067,7380,Services-Miscellaneous Business Services,Industrials,2026-11-28
 1776111,2834,Pharmaceutical Preparations,Health Care,2026-11-28
-1776661,7389,"Services-Business Services, NEC",Industrials,2026-10-04
-1776909,7812,Services-Motion Picture & Video Tape Production,Communication Services,2026-10-04
-1776985,2836,"Biological Products, (No Diagnostic Substances)",Health Care,2026-10-04
+1776661,7389,"Services-Business Services, NEC",Industrials,2026-12-05
+1776909,7812,Services-Motion Picture & Video Tape Production,Communication Services,2026-12-05
+1776985,2836,"Biological Products, (No Diagnostic Substances)",Health Care,2026-12-05
 1777319,8742,Services-Management Consulting Services,Industrials,2026-10-04
 1777393,3690,"Miscellaneous Electrical Machinery, Equipment & Supplies",Information Technology,2026-10-04
 1777835,6199,Finance Services,Financials,2026-10-04
@@ -4234,9 +4236,9 @@ cik,sic,industry,sector,updated
 1792580,1311,Crude Petroleum & Natural Gas,Energy,2026-11-28
 1792781,5600,Retail-Apparel & Accessory Stores,Consumer Discretionary,2026-11-28
 1792789,7389,"Services-Business Services, NEC",Industrials,2026-11-28
-1792849,1381,Drilling Oil & Gas Wells,Energy,2026-10-04
-1793129,,,,2026-10-04
-1793229,7389,"Services-Business Services, NEC",Industrials,2026-10-04
+1792849,1381,Drilling Oil & Gas Wells,Energy,2026-12-05
+1793129,,,,2026-12-05
+1793229,7389,"Services-Business Services, NEC",Industrials,2026-12-05
 1793659,7990,Services-Miscellaneous Amusement & Recreation,Consumer Discretionary,2026-10-04
 1793663,7372,Services-Prepackaged Software,Information Technology,2026-10-04
 1793855,,,,2026-10-04
@@ -4325,15 +4327,15 @@ cik,sic,industry,sector,updated
 1808898,2834,Pharmaceutical Preparations,Health Care,2026-11-28
 1808997,3949,"Sporting & Athletic Goods, NEC",Consumer Discretionary,2026-11-28
 1809104,7389,"Services-Business Services, NEC",Industrials,2026-11-28
-1809196,2836,"Biological Products, (No Diagnostic Substances)",Health Care,2026-10-04
-1809519,7374,Services-Computer Processing & Data Preparation,Information Technology,2026-10-04
-1809541,,,,2026-10-04
-1809587,6531,Real Estate Agents & Managers (For Others),Real Estate,2026-10-04
-1809616,2834,Pharmaceutical Preparations,Health Care,2026-10-04
-1809691,6199,Finance Services,Financials,2026-10-04
-1809750,0100,Agricultural Production-Crops,Consumer Staples,2026-10-04
-1809987,3829,"Measuring & Controlling Devices, NEC",Information Technology,2026-10-04
-1810019,7370,"Services-Computer Programming, Data Processing, Etc.",Information Technology,2026-10-04
+1809196,2836,"Biological Products, (No Diagnostic Substances)",Health Care,2026-12-05
+1809519,7374,Services-Computer Processing & Data Preparation,Information Technology,2026-12-05
+1809541,,,,2026-12-05
+1809587,6531,Real Estate Agents & Managers (For Others),Real Estate,2026-12-05
+1809616,2834,Pharmaceutical Preparations,Health Care,2026-12-05
+1809691,6199,Finance Services,Financials,2026-12-05
+1809750,0100,Agricultural Production-Crops,Consumer Staples,2026-12-05
+1809987,3829,"Measuring & Controlling Devices, NEC",Information Technology,2026-12-05
+1810019,7370,"Services-Computer Programming, Data Processing, Etc.",Information Technology,2026-12-05
 1810182,2834,Pharmaceutical Preparations,Health Care,2026-10-04
 1810467,6199,Finance Services,Financials,2026-10-04
 1810523,,,,2026-10-04
@@ -4467,13 +4469,13 @@ cik,sic,industry,sector,updated
 1825088,1531,Operative Builders,Industrials,2026-11-28
 1825349,2000,Food and Kindred Products,Consumer Staples,2026-11-28
 1825452,7374,Services-Computer Processing & Data Preparation,Information Technology,2026-11-28
-1825570,6282,Investment Advice,Financials,2026-10-04
-1825875,3621,Motors & Generators,Information Technology,2026-10-04
-1826011,7372,Services-Prepackaged Software,Information Technology,2026-10-04
-1826168,4813,Telephone Communications (No Radiotelephone),Communication Services,2026-10-04
-1826286,6282,Investment Advice,Financials,2026-10-04
-1826376,8200,Services-Educational Services,Consumer Discretionary,2026-10-04
-1826397,6199,Finance Services,Financials,2026-10-04
+1825570,6282,Investment Advice,Financials,2026-12-05
+1825875,3621,Motors & Generators,Information Technology,2026-12-05
+1826011,7372,Services-Prepackaged Software,Information Technology,2026-12-05
+1826168,4813,Telephone Communications (No Radiotelephone),Communication Services,2026-12-05
+1826286,6282,Investment Advice,Financials,2026-12-05
+1826376,8200,Services-Educational Services,Consumer Discretionary,2026-12-05
+1826397,6199,Finance Services,Financials,2026-12-05
 1826457,2836,"Biological Products, (No Diagnostic Substances)",Health Care,2026-10-04
 1826470,5990,"Retail-Retail Stores, NEC",Consumer Discretionary,2026-10-04
 1826600,4932,Gas & Other Services Combined,Utilities,2026-10-04
@@ -4617,13 +4619,13 @@ cik,sic,industry,sector,updated
 1841675,6199,Finance Services,Financials,2026-11-28
 1841761,5961,Retail-Catalog & Mail-Order Houses,Consumer Discretionary,2026-11-28
 1841925,3674,Semiconductors & Related Devices,Information Technology,2026-11-28
-1841968,6282,Investment Advice,Financials,2026-10-04
-1842022,4922,Natural Gas Transmission,Utilities,2026-10-04
-1842279,4932,Gas & Other Services Combined,Utilities,2026-10-04
-1842295,2836,"Biological Products, (No Diagnostic Substances)",Health Care,2026-10-04
-1842556,1311,Crude Petroleum & Natural Gas,Energy,2026-10-04
-1842566,7372,Services-Prepackaged Software,Information Technology,2026-10-04
-1842731,7370,"Services-Computer Programming, Data Processing, Etc.",Information Technology,2026-10-04
+1841968,6282,Investment Advice,Financials,2026-12-05
+1842022,4922,Natural Gas Transmission,Utilities,2026-12-05
+1842279,4932,Gas & Other Services Combined,Utilities,2026-12-05
+1842295,2836,"Biological Products, (No Diagnostic Substances)",Health Care,2026-12-05
+1842556,1311,Crude Petroleum & Natural Gas,Energy,2026-12-05
+1842566,7372,Services-Prepackaged Software,Information Technology,2026-12-05
+1842731,7370,"Services-Computer Programming, Data Processing, Etc.",Information Technology,2026-12-05
 1842827,7370,"Services-Computer Programming, Data Processing, Etc.",Information Technology,2026-10-04
 1842952,2834,Pharmaceutical Preparations,Health Care,2026-10-04
 1843162,,,,2026-10-04
@@ -4748,11 +4750,11 @@ cik,sic,industry,sector,updated
 1857816,5961,Retail-Catalog & Mail-Order Houses,Consumer Discretionary,2026-11-28
 1857853,3630,Household Appliances,Consumer Discretionary,2026-11-28
 1858258,6221,Commodity Contracts Brokers & Dealers,Financials,2026-11-28
-1858681,6282,Investment Advice,Financials,2026-10-04
-1858685,2834,Pharmaceutical Preparations,Health Care,2026-10-04
-1858724,4210,Trucking & Courier Services (No Air),Industrials,2026-10-04
-1858848,2836,"Biological Products, (No Diagnostic Substances)",Health Care,2026-10-04
-1858985,3021,Rubber & Plastics Footwear,Consumer Discretionary,2026-10-04
+1858681,6282,Investment Advice,Financials,2026-12-05
+1858685,2834,Pharmaceutical Preparations,Health Care,2026-12-05
+1858724,4210,Trucking & Courier Services (No Air),Industrials,2026-12-05
+1858848,2836,"Biological Products, (No Diagnostic Substances)",Health Care,2026-12-05
+1858985,3021,Rubber & Plastics Footwear,Consumer Discretionary,2026-12-05
 1859199,6500,Real Estate,Real Estate,2026-10-04
 1859392,6211,"Security Brokers, Dealers & Flotation Companies",Financials,2026-10-04
 1859690,7372,Services-Prepackaged Software,Information Technology,2026-10-04
@@ -4851,12 +4853,12 @@ cik,sic,industry,sector,updated
 1874178,3711,Motor Vehicles & Passenger Car Bodies,Consumer Discretionary,2026-11-28
 1874252,2834,Pharmaceutical Preparations,Health Care,2026-11-28
 1874315,3663,Radio & Tv Broadcasting & Communications Equipment,Information Technology,2026-11-28
-1874875,5961,Retail-Catalog & Mail-Order Houses,Consumer Discretionary,2026-10-04
-1875016,3949,"Sporting & Athletic Goods, NEC",Consumer Discretionary,2026-10-04
-1875091,2834,Pharmaceutical Preparations,Health Care,2026-10-04
-1875444,5712,Retail-Furniture Stores,Consumer Discretionary,2026-10-04
-1875547,7370,"Services-Computer Programming, Data Processing, Etc.",Information Technology,2026-10-04
-1875558,2834,Pharmaceutical Preparations,Health Care,2026-10-04
+1874875,5961,Retail-Catalog & Mail-Order Houses,Consumer Discretionary,2026-12-05
+1875016,3949,"Sporting & Athletic Goods, NEC",Consumer Discretionary,2026-12-05
+1875091,2834,Pharmaceutical Preparations,Health Care,2026-12-05
+1875444,5712,Retail-Furniture Stores,Consumer Discretionary,2026-12-05
+1875547,7370,"Services-Computer Programming, Data Processing, Etc.",Information Technology,2026-12-05
+1875558,2834,Pharmaceutical Preparations,Health Care,2026-12-05
 1875609,7389,"Services-Business Services, NEC",Industrials,2026-10-04
 1876042,6199,Finance Services,Financials,2026-10-04
 1876183,4812,Radiotelephone Communications,Communication Services,2026-10-04
@@ -4916,8 +4918,8 @@ cik,sic,industry,sector,updated
 1889539,6311,Life Insurance,Financials,2026-11-21
 1889823,7372,Services-Prepackaged Software,Information Technology,2026-11-21
 1891027,7310,Services-Advertising,Communication Services,2026-11-28
-1891101,2080,Beverages,Consumer Staples,2026-10-04
-1891856,5812,Retail-Eating  Places,Consumer Discretionary,2026-10-04
+1891101,2080,Beverages,Consumer Staples,2026-12-05
+1891856,5812,Retail-Eating  Places,Consumer Discretionary,2026-12-05
 1891944,7340,Services-To Dwellings & Other Buildings,Industrials,2026-10-04
 1892292,5411,Retail-Grocery Stores,Consumer Staples,2026-10-04
 1892322,7374,Services-Computer Processing & Data Preparation,Information Technology,2026-10-04
@@ -4984,8 +4986,8 @@ cik,sic,industry,sector,updated
 1907184,1400,Mining & Quarrying of  Nonmetallic Minerals (No Fuels),Materials,2026-11-28
 1907223,2836,"Biological Products, (No Diagnostic Substances)",Health Care,2026-11-28
 1907709,3841,Surgical & Medical Instruments & Apparatus,Health Care,2026-11-14
-1907909,1040,Gold and Silver Ores,Materials,2026-10-04
-1907982,7374,Services-Computer Processing & Data Preparation,Information Technology,2026-10-04
+1907909,1040,Gold and Silver Ores,Materials,2026-12-05
+1907982,7374,Services-Computer Processing & Data Preparation,Information Technology,2026-12-05
 1908705,7374,Services-Computer Processing & Data Preparation,Information Technology,2026-10-04
 1910139,7372,Services-Prepackaged Software,Information Technology,2026-10-04
 1911545,7370,"Services-Computer Programming, Data Processing, Etc.",Information Technology,2026-10-04
@@ -5015,8 +5017,8 @@ cik,sic,industry,sector,updated
 1922097,2300,Apparel & Other Finishd Prods of  Fabrics & Similar Matl,Consumer Discretionary,2026-11-14
 1922446,1311,Crude Petroleum & Natural Gas,Energy,2026-11-21
 1922641,4911,Electric Services,Utilities,2026-11-21
-1923891,4911,Electric Services,Utilities,2026-10-04
-1924482,2080,Beverages,Consumer Staples,2026-10-04
+1923891,4911,Electric Services,Utilities,2026-12-05
+1924482,2080,Beverages,Consumer Staples,2026-12-05
 1925062,6022,State Commercial Banks,Financials,2026-10-04
 1925283,6282,Investment Advice,Financials,2026-10-04
 1926293,3585,Air-Cond & Warm Air Heatg Equip & Comm & Indl Refrig Equip,Industrials,2026-10-04
@@ -5070,9 +5072,9 @@ cik,sic,industry,sector,updated
 1939780,3690,"Miscellaneous Electrical Machinery, Equipment & Supplies",Information Technology,2026-11-28
 1939965,6199,Finance Services,Financials,2026-11-28
 1940177,7370,"Services-Computer Programming, Data Processing, Etc.",Information Technology,2026-11-28
-1940674,3590,Misc Industrial & Commercial Machinery & Equipment,Industrials,2026-10-04
-1940941,7371,Services-Computer Programming Services,Information Technology,2026-10-04
-1941029,8071,Services-Medical Laboratories,Health Care,2026-10-04
+1940674,3590,Misc Industrial & Commercial Machinery & Equipment,Industrials,2026-12-05
+1940941,7371,Services-Computer Programming Services,Information Technology,2026-12-05
+1941029,8071,Services-Medical Laboratories,Health Care,2026-12-05
 1941131,4412,Deep Sea Foreign Transportation of  Freight,Industrials,2026-10-04
 1941158,4100,Local & Suburban Transit & Interurban Hwy Passenger Trans,Industrials,2026-10-04
 1941365,2511,"Wood Household Furniture, (No Upholstered)",Consumer Discretionary,2026-10-04
@@ -5132,14 +5134,14 @@ cik,sic,industry,sector,updated
 1955520,1400,Mining & Quarrying of  Nonmetallic Minerals (No Fuels),Materials,2026-11-21
 1956166,1700,Construction - Special Trade Contractors,Industrials,2026-11-28
 1956439,7990,Services-Miscellaneous Amusement & Recreation,Consumer Discretionary,2026-11-28
-1956648,6770,Blank Checks,Financials,2026-10-04
-1956741,2842,"Specialty Cleaning, Polishing and Sanitation Preparations",Consumer Staples,2026-10-04
-1956744,6199,Finance Services,Financials,2026-10-04
-1956827,2834,Pharmaceutical Preparations,Health Care,2026-10-04
-1956955,3663,Radio & Tv Broadcasting & Communications Equipment,Information Technology,2026-10-04
-1957001,3634,Electric Housewares & Fans,Consumer Discretionary,2026-10-04
-1957132,3630,Household Appliances,Consumer Discretionary,2026-10-04
-1957413,3711,Motor Vehicles & Passenger Car Bodies,Consumer Discretionary,2026-10-04
+1956648,6770,Blank Checks,Financials,2026-12-05
+1956741,2842,"Specialty Cleaning, Polishing and Sanitation Preparations",Consumer Staples,2026-12-05
+1956744,6199,Finance Services,Financials,2026-12-05
+1956827,2834,Pharmaceutical Preparations,Health Care,2026-12-05
+1956955,3663,Radio & Tv Broadcasting & Communications Equipment,Information Technology,2026-12-05
+1957001,3634,Electric Housewares & Fans,Consumer Discretionary,2026-12-05
+1957132,3630,Household Appliances,Consumer Discretionary,2026-12-05
+1957413,3711,Motor Vehicles & Passenger Car Bodies,Consumer Discretionary,2026-12-05
 1957489,5960,Retail-Nonstore Retailers,Consumer Discretionary,2026-10-04
 1957538,4953,Refuse Systems,Industrials,2026-10-04
 1958086,1389,"Oil & Gas Field Services, NEC",Energy,2026-10-04
@@ -5206,10 +5208,10 @@ cik,sic,industry,sector,updated
 1972074,3670,Electronic Components & Accessories,Information Technology,2026-11-21
 1972234,3590,Misc Industrial & Commercial Machinery & Equipment,Industrials,2026-11-28
 1972529,4220,Public Warehousing & Storage,Industrials,2026-11-28
-1973062,7372,Services-Prepackaged Software,Information Technology,2026-10-04
-1973239,3674,Semiconductors & Related Devices,Information Technology,2026-10-04
-1973266,7900,Services-Amusement & Recreation Services,Consumer Discretionary,2026-10-04
-1973832,1040,Gold and Silver Ores,Materials,2026-10-04
+1973062,7372,Services-Prepackaged Software,Information Technology,2026-12-05
+1973239,3674,Semiconductors & Related Devices,Information Technology,2026-12-05
+1973266,7900,Services-Amusement & Recreation Services,Consumer Discretionary,2026-12-05
+1973832,1040,Gold and Silver Ores,Materials,2026-12-05
 1974044,7389,"Services-Business Services, NEC",Industrials,2026-10-04
 1974138,3578,Calculating & Accounting Machines (No Electronic Computers),Information Technology,2026-10-04
 1975641,2834,Pharmaceutical Preparations,Health Care,2026-10-04
@@ -5266,7 +5268,7 @@ cik,sic,industry,sector,updated
 1988494,6798,Real Estate Investment Trusts,Real Estate,2026-11-21
 1988776,7011,Hotels & Motels,Consumer Discretionary,2026-11-28
 1988894,2300,Apparel & Other Finishd Prods of  Fabrics & Similar Matl,Consumer Discretionary,2026-11-28
-1989930,1700,Construction - Special Trade Contractors,Industrials,2026-10-04
+1989930,1700,Construction - Special Trade Contractors,Industrials,2026-12-05
 1990251,7372,Services-Prepackaged Software,Information Technology,2026-10-04
 1990354,7373,Services-Computer Integrated Systems Design,Information Technology,2026-10-04
 1991261,1623,"Water, Sewer, Pipeline, Comm & Power Line Construction",Industrials,2026-10-04
@@ -5339,7 +5341,7 @@ cik,sic,industry,sector,updated
 2004024,7372,Services-Prepackaged Software,Information Technology,2026-11-14
 2004489,8011,Services-Offices & Clinics of  Doctors of  Medicine,Health Care,2026-11-21
 2004711,7370,"Services-Computer Programming, Data Processing, Etc.",Information Technology,2026-11-21
-2005951,2650,Paperboard Containers & Boxes,Materials,2026-10-04
+2005951,2650,Paperboard Containers & Boxes,Materials,2026-12-05
 2006960,3390,Miscellaneous Primary Metal Products,Materials,2026-10-04
 2006986,3841,Surgical & Medical Instruments & Apparatus,Health Care,2026-10-04
 2007191,2834,Pharmaceutical Preparations,Health Care,2026-10-04
@@ -5391,6 +5393,7 @@ cik,sic,industry,sector,updated
 2015947,6770,Blank Checks,Financials,2026-10-04
 2015955,6770,Blank Checks,Financials,2026-10-10
 2016072,6770,Blank Checks,Financials,2026-10-10
+2016221,7389,"Services-Business Services, NEC",Industrials,2026-12-05
 2016337,5172,Wholesale-Petroleum & Petroleum Products (No Bulk Stations),Industrials,2026-10-17
 2017206,6500,Real Estate,Real Estate,2026-10-24
 2017526,8071,Services-Medical Laboratories,Health Care,2026-10-24
@@ -5416,10 +5419,10 @@ cik,sic,industry,sector,updated
 2021688,5172,Wholesale-Petroleum & Petroleum Products (No Bulk Stations),Industrials,2026-11-28
 2021728,3674,Semiconductors & Related Devices,Information Technology,2026-11-28
 2021880,3533,Oil & Gas Field Machinery & Equipment,Industrials,2026-11-28
-2022308,8200,Services-Educational Services,Consumer Discretionary,2026-10-04
-2022416,2836,"Biological Products, (No Diagnostic Substances)",Health Care,2026-10-04
-2022626,2834,Pharmaceutical Preparations,Health Care,2026-10-04
-2023016,2834,Pharmaceutical Preparations,Health Care,2026-10-04
+2022308,8200,Services-Educational Services,Consumer Discretionary,2026-12-05
+2022416,2836,"Biological Products, (No Diagnostic Substances)",Health Care,2026-12-05
+2022626,2834,Pharmaceutical Preparations,Health Care,2026-12-05
+2023016,2834,Pharmaceutical Preparations,Health Care,2026-12-05
 2023153,5712,Retail-Furniture Stores,Consumer Discretionary,2026-10-04
 2023311,2834,Pharmaceutical Preparations,Health Care,2026-10-04
 2023554,3572,Computer Storage Devices,Information Technology,2026-10-04
@@ -5501,9 +5504,9 @@ cik,sic,industry,sector,updated
 2037427,6221,Commodity Contracts Brokers & Dealers,Financials,2026-11-21
 2038378,8742,Services-Management Consulting Services,Industrials,2026-11-28
 2038439,7372,Services-Prepackaged Software,Information Technology,2026-11-28
-2039060,4412,Deep Sea Foreign Transportation of  Freight,Industrials,2026-10-04
+2039060,4412,Deep Sea Foreign Transportation of  Freight,Industrials,2026-12-05
 2039072,3841,Surgical & Medical Instruments & Apparatus,Health Care,2026-10-24
-2039273,1000,Metal Mining,Materials,2026-10-04
+2039273,1000,Metal Mining,Materials,2026-12-05
 2039458,6199,Finance Services,Financials,2026-11-21
 2039461,6221,Commodity Contracts Brokers & Dealers,Financials,2026-10-24
 2039497,6199,Finance Services,Financials,2026-10-04
@@ -5561,9 +5564,9 @@ cik,sic,industry,sector,updated
 2053791,6221,Commodity Contracts Brokers & Dealers,Financials,2026-10-04
 2054507,7011,Hotels & Motels,Consumer Discretionary,2026-11-28
 2054696,7370,"Services-Computer Programming, Data Processing, Etc.",Information Technology,2026-11-28
-2055116,6331,"Fire, Marine & Casualty Insurance",Financials,2026-10-04
-2055510,6221,Commodity Contracts Brokers & Dealers,Financials,2026-10-04
-2055592,6199,Finance Services,Financials,2026-10-04
+2055116,6331,"Fire, Marine & Casualty Insurance",Financials,2026-12-05
+2055510,6221,Commodity Contracts Brokers & Dealers,Financials,2026-12-05
+2055592,6199,Finance Services,Financials,2026-12-05
 2056611,2834,Pharmaceutical Preparations,Health Care,2026-10-04
 2057388,6221,Commodity Contracts Brokers & Dealers,Financials,2026-10-04
 2058349,8742,Services-Management Consulting Services,Industrials,2026-10-04
@@ -5615,8 +5618,8 @@ cik,sic,industry,sector,updated
 2070849,8071,Services-Medical Laboratories,Health Care,2026-11-28
 2070954,5030,Wholesale-Lumber & Other Construction Materials,Industrials,2026-11-28
 2071288,8071,Services-Medical Laboratories,Health Care,2026-11-28
-2071668,2024,Ice Cream & Frozen Desserts,Consumer Staples,2026-10-04
-2071778,6798,Real Estate Investment Trusts,Real Estate,2026-10-04
+2071668,2024,Ice Cream & Frozen Desserts,Consumer Staples,2026-12-05
+2071778,6798,Real Estate Investment Trusts,Real Estate,2026-12-05
 2072188,2844,"Perfumes, Cosmetics & Other Toilet Preparations",Consumer Staples,2026-10-04
 2073153,6036,"Savings Institutions, Not Federally Chartered",Financials,2026-10-04
 2073515,6770,Blank Checks,Financials,2026-10-04
@@ -5684,14 +5687,15 @@ cik,sic,industry,sector,updated
 2087398,1040,Gold and Silver Ores,Materials,2026-11-28
 2087450,6770,Blank Checks,Financials,2026-11-28
 2087587,6211,"Security Brokers, Dealers & Flotation Companies",Financials,2026-11-28
-2087965,6770,Blank Checks,Financials,2026-10-04
-2087989,6221,Commodity Contracts Brokers & Dealers,Financials,2026-10-04
-2088082,2836,"Biological Products, (No Diagnostic Substances)",Health Care,2026-10-04
-2088139,6221,Commodity Contracts Brokers & Dealers,Financials,2026-10-04
-2088256,7371,Services-Computer Programming Services,Information Technology,2026-10-04
-2088281,3580,Refrigeration & Service Industry Machinery,Industrials,2026-10-04
-2088375,4931,Electric & Other Services Combined,Utilities,2026-10-04
+2087965,6770,Blank Checks,Financials,2026-12-05
+2087989,6221,Commodity Contracts Brokers & Dealers,Financials,2026-12-05
+2088082,2836,"Biological Products, (No Diagnostic Substances)",Health Care,2026-12-05
+2088139,6221,Commodity Contracts Brokers & Dealers,Financials,2026-12-05
+2088256,7371,Services-Computer Programming Services,Information Technology,2026-12-05
+2088281,3580,Refrigeration & Service Industry Machinery,Industrials,2026-12-05
+2088375,4931,Electric & Other Services Combined,Utilities,2026-12-05
 2088749,6770,Blank Checks,Financials,2026-10-04
+2088805,7373,Services-Computer Integrated Systems Design,Information Technology,2026-12-05
 2088807,6770,Blank Checks,Financials,2026-10-04
 2088896,3443,Fabricated Plate Work (Boiler Shops),Industrials,2026-10-04
 2089271,3724,Aircraft Engines & Engine Parts,Industrials,2026-10-04
@@ -5758,12 +5762,12 @@ cik,sic,industry,sector,updated
 2103612,6221,Commodity Contracts Brokers & Dealers,Financials,2026-11-28
 2103976,6221,Commodity Contracts Brokers & Dealers,Financials,2026-11-28
 2104052,4953,Refuse Systems,Industrials,2026-11-28
-2104177,6770,Blank Checks,Financials,2026-10-04
-2104204,3826,Laboratory Analytical Instruments,Information Technology,2026-10-04
-2104260,6770,Blank Checks,Financials,2026-10-04
-2104296,7990,Services-Miscellaneous Amusement & Recreation,Consumer Discretionary,2026-10-04
-2104879,6770,Blank Checks,Financials,2026-10-04
-2104882,6792,Oil Royalty Traders,Financials,2026-10-04
+2104177,6770,Blank Checks,Financials,2026-12-05
+2104204,3826,Laboratory Analytical Instruments,Information Technology,2026-12-05
+2104260,6770,Blank Checks,Financials,2026-12-05
+2104296,7990,Services-Miscellaneous Amusement & Recreation,Consumer Discretionary,2026-12-05
+2104879,6770,Blank Checks,Financials,2026-12-05
+2104882,6792,Oil Royalty Traders,Financials,2026-12-05
 2105038,2000,Food and Kindred Products,Consumer Staples,2026-11-21
 2105139,5072,Wholesale-Hardware,Industrials,2026-10-04
 2105274,6770,Blank Checks,Financials,2026-10-04
@@ -5795,7 +5799,7 @@ cik,sic,industry,sector,updated
 2118195,3728,"Aircraft Parts & Auxiliary Equipment, NEC",Industrials,2026-11-14
 2119292,7374,Services-Computer Processing & Data Preparation,Information Technology,2026-11-21
 2119322,7373,Services-Computer Integrated Systems Design,Information Technology,2026-11-21
-2120882,3674,Semiconductors & Related Devices,Information Technology,2026-10-04
+2120882,3674,Semiconductors & Related Devices,Information Technology,2026-12-05
 2122392,6770,Blank Checks,Financials,2026-10-04
 2123613,2834,Pharmaceutical Preparations,Health Care,2026-10-04
 2124080,2834,Pharmaceutical Preparations,Health Care,2026-11-07
@@ -5819,13 +5823,18 @@ cik,sic,industry,sector,updated
 2134856,6770,Blank Checks,Financials,2026-10-24
 2136387,6531,Real Estate Agents & Managers (For Others),Real Estate,2026-11-28
 2137777,6770,Blank Checks,Financials,2026-10-04
+2137779,6770,Blank Checks,Financials,2026-12-05
 2138186,6036,"Savings Institutions, Not Federally Chartered",Financials,2026-11-07
 2139097,2836,"Biological Products, (No Diagnostic Substances)",Health Care,2026-10-10
 2140030,6770,Blank Checks,Financials,2026-10-10
 2141406,3620,Electrical Industrial Apparatus,Information Technology,2026-10-04
 2141616,3390,Miscellaneous Primary Metal Products,Materials,2026-10-17
+2142855,6792,Oil Royalty Traders,Financials,2026-12-05
 2143673,6221,Commodity Contracts Brokers & Dealers,Financials,2026-10-04
 2143850,2834,Pharmaceutical Preparations,Health Care,2026-10-24
 2145089,2836,"Biological Products, (No Diagnostic Substances)",Health Care,2026-11-14
+2145371,3760,Guided Missiles & Space Vehicles & Parts,Industrials,2026-12-05
 2152623,6211,"Security Brokers, Dealers & Flotation Companies",Financials,2026-11-07
+2152859,4412,Deep Sea Foreign Transportation of  Freight,Industrials,2026-12-05
 2155396,4923,Natural Gas Transmisison & Distribution,Utilities,2026-11-21
+2161815,6512,Opeators of  Nonresidential Buildings,Real Estate,2026-12-05

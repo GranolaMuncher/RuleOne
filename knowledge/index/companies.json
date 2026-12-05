@@ -7163,30 +7163,6 @@
   ],
   "total_mentions": 3
  },
- "NDAQ": {
-  "name": "Nasdaq, Inc.",
-  "episodes": [
-   {
-    "id": "015",
-    "title": "The Reason Mutual Funds Aren't Mutual",
-    "mentions": 1,
-    "sentence": "Phil and Danielle compare your outside options (mutual funds, indexes, hedge funds) and show that a roughly 2% yearly fee, plus the industry's habit of measuring risk as price movement, can cost a lifetime investor most of their final pile."
-   },
-   {
-    "id": "093",
-    "title": "\\\"Quick n' Dirty\\\" Valuation",
-    "mentions": 1,
-    "sentence": "Phil shows how he screens a company in about 45 seconds: check the historical numbers, look at the growth trend, take the analysts' growth rate with a pinch of salt, run a rough margin-of-safety calculation, and then use Cal-Maine to show why you still have to understand the business."
-   },
-   {
-    "id": "313",
-    "title": "Bernie Madoff - Dead at 82",
-    "mentions": 1,
-    "sentence": "After the news of Bernie Madoff's death, Phil and Danielle use the case to discuss integrity in people who manage money, why day trading is gambling, and how Munger pushed Buffett from cheap \"cigar butts\" to wonderful businesses at fair prices."
-   }
-  ],
-  "total_mentions": 3
- },
  "SSD": {
   "name": "Simpson Manufacturing Co., Inc.",
   "episodes": [
