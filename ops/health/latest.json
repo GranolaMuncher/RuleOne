@@ -1,35 +1,38 @@
 {
- "date": "2026-12-03",
- "screen_run": "2026-11-28",
+ "date": "2026-12-06",
+ "screen_run": "2026-12-05",
  "coverage": {
-  "rows": 5750,
+  "rows": 5741,
   "with_price": 1.0,
-  "with_sticker": 0.263,
+  "with_sticker": 0.2628,
   "with_sector": 1.0,
-  "detailed_ttm": 268,
+  "detailed_ttm": 267,
   "buy": 6,
-  "buy_alt": 70,
-  "on_deck": 19,
-  "quarantined": 11
+  "buy_alt": 67,
+  "on_deck": 21,
+  "quarantined": 10
  },
  "anomalies": {
   "pe_below_4": {
-   "count": 141,
+   "count": 138,
    "sample": [
     "BDTX",
     "IAU",
     "SLV",
-    "WSE",
     "SNDK",
+    "WSE",
     "IAUM",
-    "LYFT",
     "SGOL",
-    "FOUR",
+    "LYFT",
     "PARR",
+    "FOUR",
     "SIVR",
-    "PURR"
+    "GLTR"
    ],
-   "new": [],
+   "new": [
+    "CIM",
+    "YDDL"
+   ],
    "recurring": [
     "ABEO",
     "ABR",
@@ -53,7 +56,6 @@
     "CAAS",
     "CHR",
     "CHRS",
-    "CHSN",
     "CISS",
     "CLIK",
     "COHN",
@@ -83,7 +85,6 @@
     "GVH",
     "HKD",
     "HTCR",
-    "HXHX",
     "IAU",
     "IAUM",
     "ICCM",
@@ -95,7 +96,6 @@
     "KG",
     "KROS",
     "KYNB",
-    "LCU",
     "LGCL",
     "LIVE",
     "LX",
@@ -136,7 +136,6 @@
     "RILY",
     "RUBI",
     "SABR",
-    "SAFX",
     "SCOR",
     "SGOL",
     "SITC",
@@ -152,7 +151,6 @@
     "TAL",
     "TLF",
     "TMC",
-    "TOPS",
     "TOYO",
     "TPVG",
     "TRAW",
@@ -177,144 +175,141 @@
     "BDTX",
     "IAU",
     "SLV",
-    "WSE",
     "SNDK",
+    "WSE",
     "IAUM",
-    "LYFT",
     "SGOL",
-    "FOUR",
+    "LYFT",
     "PARR",
+    "FOUR",
     "SIVR",
-    "PURR",
     "GLTR",
+    "PURR",
     "TAL",
     "ARR",
     "PPLT",
+    "QFIN",
+    "NVAX",
     "WB",
     "VIPS",
-    "NVAX",
+    "TMC",
     "XNET",
     "UNIT",
     "ORC",
-    "TMC",
     "DEC",
-    "RIGL",
     "VISN",
+    "RIGL",
     "SABR",
-    "QFIN",
+    "NRC",
+    "CIM",
     "GAIN",
     "TREE",
-    "NRC",
     "PALL",
     "WNC",
     "CRMD",
     "ESEA",
-    "ENLV",
-    "SOHU",
     "VSA",
-    "FOA",
-    "CYH",
-    "VRRM",
-    "KROS",
+    "SOHU",
     "JFIN",
+    "KROS",
+    "FOA",
+    "ENLV",
     "NREF",
     "ONIT",
-    "ABR",
-    "NKLR",
+    "VRRM",
+    "CYH",
+    "LX",
     "AIV",
     "NUS",
     "MSB",
     "IMPP",
-    "LX",
+    "ABR",
     "ORMP",
-    "TPVG",
+    "NKLR",
     "ABEO",
+    "TPVG",
+    "ENGN",
     "AMPY",
     "TOYO",
     "JRVR",
-    "ENGN",
-    "AOMR",
-    "BNC",
     "CAAS",
+    "AOMR",
     "RILY",
     "DLNG",
-    "HKD",
-    "ATRA",
-    "SSTK",
+    "BNC",
+    "QXL",
     "PRPL",
+    "HKD",
+    "CHRS",
+    "SSTK",
+    "ATRA",
     "PYPD",
     "PSHG",
-    "RENT",
-    "AIRT",
     "ICCM",
     "ALP",
-    "CHRS",
-    "LCU",
-    "QXL",
+    "AIRT",
     "AISP",
+    "RENT",
     "SCOR",
     "ELUT",
+    "YDDL",
     "DDI",
-    "BTMD",
     "SITC",
-    "COHN",
+    "BTMD",
     "EHLD",
-    "KG",
     "ANTA",
-    "PAAI",
-    "SAFX",
     "XBP",
-    "NA",
-    "APWC",
+    "COHN",
     "GOAI",
-    "VIP",
-    "LIVE",
-    "MCRB",
+    "NA",
+    "KG",
     "DRIO",
+    "PAAI",
+    "APWC",
+    "LIVE",
+    "VIP",
+    "MLGO",
     "TLF",
     "MSGM",
-    "MBAI",
-    "ATTT",
-    "PLRZ",
-    "NCEL",
-    "MLGO",
-    "EOCN",
-    "YOUL",
-    "TOPS",
-    "NXTT",
+    "MCRB",
     "ACCS",
-    "SOAR",
+    "NXTT",
+    "EOCN",
+    "MBAI",
+    "YOUL",
+    "ATTT",
+    "NCEL",
     "CTRM",
+    "PLRZ",
+    "SOAR",
     "KYNB",
-    "STG",
-    "JCSE",
-    "NEON",
     "WIMI",
-    "DFNS",
-    "EDUC",
+    "STG",
+    "NEON",
+    "JCSE",
     "GTEC",
     "PRZO",
-    "TRAW",
-    "SMTK",
+    "EDUC",
+    "DFNS",
     "DTST",
+    "SMTK",
     "CLIK",
+    "TRAW",
     "EJH",
     "LGCL",
-    "MRM",
     "ZTG",
-    "JTAI",
+    "MRM",
     "ADVB",
+    "JTAI",
     "HTCR",
-    "HXHX",
     "TWG",
     "CHR",
     "SLXN",
     "AGMH",
     "CISS",
-    "CHSN",
     "GVH",
-    "RUBI",
-    "NIVF"
+    "NIVF",
+    "RUBI"
    ]
   },
   "yield_above_25pct": {
@@ -322,28 +317,30 @@
    "sample": [
     "SUPN",
     "AD",
-    "CHA",
-    "IEP",
     "UWMC",
+    "IEP",
     "NOAH",
     "TOUR",
     "ORC",
     "TASK",
     "VISN",
-    "QFIN",
-    "IVR"
+    "IVR",
+    "CIM",
+    "ETD"
    ],
-   "new": [],
+   "new": [
+    "CIM",
+    "HIHO",
+    "MITT"
+   ],
    "recurring": [
     "ABR",
     "AD",
     "AIOK",
     "AIV",
     "AVZO",
-    "BCAT",
     "BIRD",
     "CCIF",
-    "CHA",
     "CLM",
     "COHN",
     "CRF",
@@ -372,7 +369,6 @@
     "PARA",
     "PDCC",
     "PNNT",
-    "QFIN",
     "RBNE",
     "RWT",
     "SAR",
@@ -394,55 +390,55 @@
    "all": [
     "SUPN",
     "AD",
-    "CHA",
-    "IEP",
     "UWMC",
+    "IEP",
     "NOAH",
     "TOUR",
     "ORC",
     "TASK",
     "VISN",
-    "QFIN",
     "IVR",
+    "CIM",
     "ETD",
     "RWT",
     "YARW",
-    "ABR",
     "HRZN",
+    "LX",
     "AIV",
     "PNNT",
-    "LX",
-    "SAR",
+    "ABR",
     "TPVG",
+    "SAR",
+    "MITT",
     "NLOP",
     "SSTK",
     "TORO",
     "EARN",
+    "AVZO",
     "SITC",
     "COHN",
-    "AVZO",
     "DOMH",
     "LFT",
-    "TLF",
     "TSQ",
+    "TLF",
     "BIRD",
-    "JCSE",
     "GPMT",
+    "JCSE",
     "OPNW",
-    "RBNE",
     "NHTC",
+    "RBNE",
+    "HIHO",
     "PARA",
     "GMEX",
     "GOF",
-    "STNE",
     "CLM",
-    "BCAT",
+    "STNE",
     "ECAT",
     "CRF",
     "ECC",
     "SPMC",
-    "PDCC",
     "OCCI",
+    "PDCC",
     "AIOK",
     "CCIF",
     "HERZ",
@@ -459,29 +455,29 @@
   "sticker_jump_50pct": {
    "count": 6,
    "sample": [
-    "ADI",
-    "GLD",
-    "ARMK",
-    "TFSL",
-    "JJSF",
-    "SMTK"
+    "NTES",
+    "HTHT",
+    "CAMT",
+    "BLBD",
+    "XYF",
+    "LWAY"
    ],
-   "new": [],
-   "recurring": [
-    "ADI",
-    "ARMK",
-    "GLD",
-    "JJSF",
-    "SMTK",
-    "TFSL"
+   "new": [
+    "BLBD",
+    "CAMT",
+    "HTHT",
+    "LWAY",
+    "NTES",
+    "XYF"
    ],
+   "recurring": [],
    "all": [
-    "ADI",
-    "GLD",
-    "ARMK",
-    "TFSL",
-    "JJSF",
-    "SMTK"
+    "NTES",
+    "HTHT",
+    "CAMT",
+    "BLBD",
+    "XYF",
+    "LWAY"
    ]
   },
   "missing_price": {
@@ -492,14 +488,21 @@
    "all": []
   },
   "share_scale_suspect": {
-   "count": 4,
+   "count": 7,
    "sample": [
+    "CYH",
     "DIT",
+    "EHTH",
     "ATHS",
+    "UPLD",
     "CHR",
     "WHLR"
    ],
-   "new": [],
+   "new": [
+    "CYH",
+    "EHTH",
+    "UPLD"
+   ],
    "recurring": [
     "ATHS",
     "CHR",
@@ -507,8 +510,11 @@
     "WHLR"
    ],
    "all": [
+    "CYH",
     "DIT",
+    "EHTH",
     "ATHS",
+    "UPLD",
     "CHR",
     "WHLR"
    ]
@@ -517,83 +523,84 @@
    "count": 3,
    "sample": [
     "LX",
-    "NXTT",
-    "CHSN"
+    "SSTK",
+    "NXTT"
    ],
-   "new": [],
+   "new": [
+    "SSTK"
+   ],
    "recurring": [
-    "CHSN",
     "LX",
     "NXTT"
    ],
    "all": [
     "LX",
-    "NXTT",
-    "CHSN"
+    "SSTK",
+    "NXTT"
    ]
   }
  },
  "site": {
-  "files": 6437,
-  "bytes": 149226798,
-  "pages": 6365,
+  "files": 6440,
+  "bytes": 150904385,
+  "pages": 6362,
   "cf_file_limit": 20000,
-  "build_seconds": 10.0,
+  "build_seconds": 13.0,
   "checks": [
    {
     "path": "/",
     "status": 200,
-    "ms": 144
+    "ms": 106
    },
    {
     "path": "/stocks/",
     "status": 200,
-    "ms": 139
+    "ms": 235
    },
    {
     "path": "/radar/",
     "status": 200,
-    "ms": 227
+    "ms": 208
    },
    {
     "path": "/rulers/",
     "status": 200,
-    "ms": 124
+    "ms": 183
    },
    {
     "path": "/learn/",
     "status": 200,
-    "ms": 146
+    "ms": 172
    },
    {
     "path": "/rule1/",
     "status": 200,
-    "ms": 137
+    "ms": 185
    },
    {
     "path": "/holdings/",
     "status": 200,
-    "ms": 138
+    "ms": 122
    },
    {
     "path": "/data/universe.json",
     "status": 200,
-    "ms": 341
+    "ms": 661
    },
    {
     "path": "/stock/AAPL/",
     "status": 200,
-    "ms": 136
+    "ms": 138
    },
    {
-    "path": "/stock/MSFT/",
+    "path": "/stock/GOOGL/",
     "status": 200,
-    "ms": 141
+    "ms": 112
    },
    {
     "path": "/stock/NVDA/",
     "status": 200,
-    "ms": 214
+    "ms": 209
    }
   ]
  },
@@ -601,13 +608,13 @@
   {
    "workflow": "weekly.yml",
    "last": "success",
-   "last_at": "2026-11-28T18:59:00Z",
+   "last_at": "2026-12-05T19:21:56Z",
    "failures_of_last_5": 2
   },
   {
    "workflow": "radar.yml",
    "last": "success",
-   "last_at": "2026-12-02T17:37:53Z",
+   "last_at": "2026-12-05T03:41:45Z",
    "failures_of_last_5": 0
   },
   {
@@ -625,13 +632,13 @@
   {
    "workflow": "professor.yml",
    "last": "success",
-   "last_at": "2026-12-03T12:01:46Z",
+   "last_at": "2026-12-06T18:13:59Z",
    "failures_of_last_5": 0
   },
   {
    "workflow": "professor-book.yml",
    "last": "success",
-   "last_at": "2026-12-03T02:33:37Z",
+   "last_at": "2026-12-06T12:07:28Z",
    "failures_of_last_5": 0
   },
   {
@@ -642,12 +649,12 @@
   }
  ],
  "repo": {
-  "git_bytes": 18759742,
-  "lists_archive_bytes": 6798555,
-  "archive_runs": 10
+  "git_bytes": 20443835,
+  "lists_archive_bytes": 7551320,
+  "archive_runs": 11
  },
  "problems": [
   "recurring anomaly share_scale_suspect: ATHS, CHR, DIT, WHLR",
-  "recurring anomaly ten_cap_over_20x_price: CHSN, LX, NXTT"
+  "recurring anomaly ten_cap_over_20x_price: LX, NXTT"
  ]
 }
