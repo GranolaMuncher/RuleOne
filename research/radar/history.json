@@ -56,6 +56,13 @@
  ],
  "ADBE": [
   {
+   "date": "2026-12-08",
+   "verdict": "WATCH",
+   "headline": "Down 8% in 5 days into earnings; new CEO started 1 Dec",
+   "why": "Dossier sell trigger 'guidance cut within 12 months of new CEO' is the test. Price 218.6 vs MOS 268.65 is above entry 190. Q4 net new ARR is the second data point. Check the print; nothing confirmed yet.",
+   "sources": []
+  },
+  {
    "date": "2026-12-03",
    "verdict": "WATCH",
    "headline": "Q4 results due; new-CEO 8-K/A unread",
@@ -147,15 +154,6 @@
    "sources": [
     "https://finance.yahoo.com/markets/stocks/articles/hsbc-cautious-adobe-flags-headline-122745509.html"
    ]
-  },
-  {
-   "date": "2026-10-13",
-   "verdict": "WATCH",
-   "headline": "Wells Fargo cuts to Underweight, target $270 to $225; stock -4% (Oct 12)",
-   "why": "Downgrade is fear, not business news, but the press quotes 'meaningful cracks' and new recurring revenue needing to nearly double. That touches must-stay-true 1 (ARR growth 8-10%); no sell trigger yet (needs <6% two years). Reason unconfirmed by my search. Price $242 is below MOS $269, above tranche 1 $225.",
-   "sources": [
-    "https://stocktwits.com/news-articles/markets/equity/adbe-stock-tumbles-after-double-downgrade-must-double-new-recurring-revenue-to-hit-targets/cZxIXZbRB8B"
-   ]
   }
  ],
  "AGX": [
@@ -220,6 +218,13 @@
   }
  ],
  "AMAT": [
+  {
+   "date": "2026-12-08",
+   "verdict": "NOISE",
+   "headline": "Down 9%; semis selloff with LRCX, KLAC, AVGO, MPWR",
+   "why": "Market-wide move: price, not value (METHOD 7). Priced far above MOS.",
+   "sources": []
+  },
   {
    "date": "2026-10-17",
    "verdict": "NOISE",
@@ -405,6 +410,13 @@
  ],
  "BLBD": [
   {
+   "date": "2026-12-08",
+   "verdict": "WATCH",
+   "headline": "Down 27% in 5 days; target cut 26%; softer FY27 outlook",
+   "why": "Event checks 3-5 still unanswered from 12-05: why the outlook is softer and any new debt. Price 43.01 now below MOS 78.26. Owner-earnings marker flag stands.",
+   "sources": []
+  },
+  {
    "date": "2026-12-05",
    "verdict": "WATCH",
    "headline": "Down 26% in a day after FY27 outlook; target cut 20%",
@@ -511,6 +523,15 @@
  ],
  "CF": [
   {
+   "date": "2026-12-08",
+   "verdict": "WATCH",
+   "headline": "8-K director/officer change 2026-12-07",
+   "why": "Read the 8-K: a CEO change plus a guidance cut would be a trigger. Price 120.31 vs MOS 46.03. Content unconfirmed.",
+   "sources": [
+    "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&type=&ticker=CF"
+   ]
+  },
+  {
    "date": "2026-11-05",
    "verdict": "WATCH",
    "headline": "-7% after Q3 earnings miss",
@@ -530,6 +551,13 @@
   }
  ],
  "CLS": [
+  {
+   "date": "2026-12-08",
+   "verdict": "WATCH",
+   "headline": "Down 18% in a day",
+   "why": "Cause unconfirmed; likely the AI-hardware move seen in FN and STRL. Check the news before judging.",
+   "sources": []
+  },
   {
    "date": "2026-10-28",
    "verdict": "NOISE",
@@ -667,6 +695,13 @@
  ],
  "DECK": [
   {
+   "date": "2026-12-08",
+   "verdict": "WATCH",
+   "headline": "Down 13% in 5 days; Nike warned of a 'challenging year'",
+   "why": "Nike's warning is read-across, not a Deckers fact (unconfirmed). Dossier triggers (HOKA/UGG revenue down two quarters) not tripped. Price 80.31 is above entry 70 and MOS 63.09.",
+   "sources": []
+  },
+  {
    "date": "2026-11-21",
    "verdict": "WATCH",
    "headline": "-7% after FY27 sales cut; Nike/Jordan worries",
@@ -768,6 +803,15 @@
  ],
  "DKS": [
   {
+   "date": "2026-12-08",
+   "verdict": "WATCH",
+   "headline": "Down 16% in 5 days; four 13D/A filings 2026-12-07",
+   "why": "Read the 13D/A filings for stake changes. Earlier 2026 reports say activists exited after a profit warning (unconfirmed for today). No MOS price given.",
+   "sources": [
+    "https://hedgeweek.com/news/four-activist-hedge-funds-exit-dicks-sporting-goods-following-40-share-price-decline"
+   ]
+  },
+  {
    "date": "2026-11-26",
    "verdict": "NOISE",
    "headline": "Beat and raise, +19%",
@@ -819,6 +863,17 @@
    "headline": "-11% in a day, target cut 26%, no news found",
    "why": "Event check 1: you must know the event. Cause unconfirmed. Price $12.53 vs MOS $9.24.",
    "sources": []
+  }
+ ],
+ "ELMD": [
+  {
+   "date": "2026-12-08",
+   "verdict": "WATCH",
+   "headline": "New CEO named (8-K); stock -8% in a day",
+   "why": "A CEO change is a story-change check (METHOD 9). Price 25.01 vs MOS 16.44. Read the 8-K for the reason and any guidance change.",
+   "sources": [
+    "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&type=&ticker=ELMD"
+   ]
   }
  ],
  "EME": [
@@ -1138,6 +1193,13 @@
   }
  ],
  "INTU": [
+  {
+   "date": "2026-12-08",
+   "verdict": "WATCH",
+   "headline": "Target cut 13% in 30 days after FY27 revenue cut; no new trigger",
+   "why": "Same story as 12-05: Credit Karma, not TurboTax. Q2 guide 6-7% is near the <6% trigger but not tripped. Price 276.65, trim 282. Analyst cut is fear (InvestED 249).",
+   "sources": []
+  },
   {
    "date": "2026-12-05",
    "verdict": "WATCH",
@@ -1538,6 +1600,13 @@
  ],
  "LULU": [
   {
+   "date": "2026-12-08",
+   "verdict": "WATCH",
+   "headline": "Down 10% in 5 days ahead of earnings; Burry calls it a 'down cycle'",
+   "why": "Burry's view is opinion, not a business fact. Dossier tests: US comps, gross margin >54%, no debt-funded buybacks. Price 102.56 vs entry 90. Read the earnings for check 5 (fix needs no debt).",
+   "sources": []
+  },
+  {
    "date": "2026-12-01",
    "verdict": "WATCH",
    "headline": "Weak Black Friday traffic on top of the founder's board challenge",
@@ -1809,6 +1878,15 @@
   }
  ],
  "MU": [
+  {
+   "date": "2026-12-08",
+   "verdict": "WATCH",
+   "headline": "Down 11% in a day to 727; memory-trade selloff",
+   "why": "Price 727.08 is far above MOS 75.28, so BUY* is a screen artefact, not a buy case. Cyclical memory prices; check 6 (moat) not met by price alone. Cause unconfirmed.",
+   "sources": [
+    "https://www.fxstreet.com/news/the-memory-trade-collapses-as-sandisk-sheds-17-micron-sinks-to-may-levels-202611051550"
+   ]
+  },
   {
    "date": "2026-11-28",
    "verdict": "NOISE",
@@ -2086,6 +2164,13 @@
  ],
  "NVDA": [
   {
+   "date": "2026-12-08",
+   "verdict": "NOISE",
+   "headline": "Down 13% in a day; Taiwan weighs tighter chip export controls",
+   "why": "Market-wide AI-chip move (METHOD 7): price, not value. Price 138.81 vs MOS 12.29. No buy case.",
+   "sources": []
+  },
+  {
    "date": "2026-11-26",
    "verdict": "NOISE",
    "headline": "-10% in a day with the AI/chip selloff",
@@ -2182,6 +2267,15 @@
   }
  ],
  "ORCL": [
+  {
+   "date": "2026-12-08",
+   "verdict": "WATCH",
+   "headline": "Down 12% in a day and 5 days; AI spending and debt fears",
+   "why": "Debt-funded AI capex is a changed-story risk (event check 5; LESSONS on debt). Cause of today's drop unconfirmed; earlier 2026 coverage cites heavy capex and new debt/equity raises. Not an EVENT until the debt is read.",
+   "sources": [
+    "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/06/11/oracle-slides-as-hefty-ai-spending-debt-plans-spook-investors/"
+   ]
+  },
   {
    "date": "2026-11-27",
    "verdict": "WATCH",
@@ -2692,6 +2786,13 @@
  ],
  "SMCI": [
   {
+   "date": "2026-12-08",
+   "verdict": "PROBLEM",
+   "headline": "trigger: Taiwan probes AI server shipments to China; stock -11%",
+   "why": "Dossier must-stay-true (2): export-control inquiries must end without an adverse finding. A new probe is a breach risk. No adverse BIS/DOJ finding confirmed. Price 24.53 vs MOS 10.87.",
+   "sources": []
+  },
+  {
    "date": "2026-12-03",
    "verdict": "WATCH",
    "headline": "Senator letter asks Nvidia to retain partner records",
@@ -2776,15 +2877,6 @@
    "why": "Yesterday's PROBLEM verdict holds: dossier trigger 'debt above 3x FCF' tripped, OCF-negative quarter 1 of 4. Today's fall is part of the AI-hardware rout (price, METHOD 7). Still AVOID.",
    "sources": [
     "https://www.tikr.com/blog/super-micro-sinks-10-ase-technology-holding-co-down-17-celestica-down-13-as-ai-hardware-selloff-deepens"
-   ]
-  },
-  {
-   "date": "2026-11-05",
-   "verdict": "PROBLEM",
-   "headline": "trigger: Q1 cash burn -$434M, debt $8.6B vs cash $6.9B",
-   "why": "Dossier trigger 'debt above 3x FCF' tripped (FCF negative); OCF-negative quarter 1 of 4; GM 12.7% above 9% trigger. METHOD 6, event check 5: fix needs debt. Keep AVOID.",
-   "sources": [
-    "https://www.sec.gov/Archives/edgar/data/0001375365/000137536526000026/exhibit991_20260930.htm"
    ]
   }
  ],
@@ -2972,6 +3064,13 @@
  ],
  "TSSI": [
   {
+   "date": "2026-12-08",
+   "verdict": "WATCH",
+   "headline": "Down 16% in a day, no news found",
+   "why": "Micro-cap, price 4.81 below MOS 5.10. No cause found: unconfirmed.",
+   "sources": []
+  },
+  {
    "date": "2026-11-21",
    "verdict": "WATCH",
    "headline": "-34% in 5 days, no news; target cut 12%",
@@ -3132,6 +3231,17 @@
    "headline": "Negative 8-K: agreement terminated, new debt obligation",
    "why": "Content unconfirmed, probably a financing change. Screen flags debt above 3 years of FCF. $1,099 vs MOS $392, far from buy range.",
    "sources": []
+  }
+ ],
+ "VCTR": [
+  {
+   "date": "2026-12-08",
+   "verdict": "NOISE",
+   "headline": "8-K director/officer change 2026-12-04; price -5%",
+   "why": "Routine officer item, content unconfirmed. Price 125 vs MOS 31.29, no buy case.",
+   "sources": [
+    "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&type=&ticker=VCTR"
+   ]
   }
  ],
  "WMS": [
