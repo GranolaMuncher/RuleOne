@@ -1,174 +1,26 @@
-{
- "date": "2026-12-08",
- "summary": "No dossier sell trigger is confirmed tripped today. A broad AI and semiconductor selloff (NVDA -13%, ORCL -12%, MU, AVGO, AMAT, LRCX, KLAC) moved price, not value; most of those names sit far above MOS. The two to watch: SMCI (a new Taiwan probe of AI server shipments to China hits its export-control must-stay-true) and ORCL (debt-funded AI capex). In buy range, ADBE, LULU and DECK fell ahead of earnings or on read-across news; BLBD is now below MOS after a 27% drop with the cause still unconfirmed. Searches confirmed little for today, so many items say unconfirmed.",
+{"date": "2026-12-09",
+ "summary": "No dossier sell trigger confirmed tripped. LULU cut its outlook after Q3 (details unconfirmed) and BLBD (below MOS) fell ~27% on weak FY27 guidance; both WATCH pending filings. SMCI's indictment names ex-employees, not the company. The AI/semiconductor selloff moved price, not value.",
  "items": [
-  {
-   "ticker": "ADBE",
-   "verdict": "WATCH",
-   "headline": "Down 8% in 5 days into earnings; new CEO started 1 Dec",
-   "why": "Dossier sell trigger 'guidance cut within 12 months of new CEO' is the test. Price 218.6 vs MOS 268.65 is above entry 190. Q4 net new ARR is the second data point. Check the print; nothing confirmed yet.",
-   "sources": []
-  },
-  {
-   "ticker": "INTU",
-   "verdict": "WATCH",
-   "headline": "Target cut 13% in 30 days after FY27 revenue cut; no new trigger",
-   "why": "Same story as 12-05: Credit Karma, not TurboTax. Q2 guide 6-7% is near the <6% trigger but not tripped. Price 276.65, trim 282. Analyst cut is fear (InvestED 249).",
-   "sources": []
-  },
-  {
-   "ticker": "LULU",
-   "verdict": "WATCH",
-   "headline": "Down 10% in 5 days ahead of earnings; Burry calls it a 'down cycle'",
-   "why": "Burry's view is opinion, not a business fact. Dossier tests: US comps, gross margin >54%, no debt-funded buybacks. Price 102.56 vs entry 90. Read the earnings for check 5 (fix needs no debt).",
-   "sources": []
-  },
-  {
-   "ticker": "DECK",
-   "verdict": "WATCH",
-   "headline": "Down 13% in 5 days; Nike warned of a 'challenging year'",
-   "why": "Nike's warning is read-across, not a Deckers fact (unconfirmed). Dossier triggers (HOKA/UGG revenue down two quarters) not tripped. Price 80.31 is above entry 70 and MOS 63.09.",
-   "sources": []
-  },
-  {
-   "ticker": "ORCL",
-   "verdict": "WATCH",
-   "headline": "Down 12% in a day and 5 days; AI spending and debt fears",
-   "why": "Debt-funded AI capex is a changed-story risk (event check 5; LESSONS on debt). Cause of today's drop unconfirmed; earlier 2026 coverage cites heavy capex and new debt/equity raises. Not an EVENT until the debt is read.",
-   "sources": [
-    "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/06/11/oracle-slides-as-hefty-ai-spending-debt-plans-spook-investors/"
-   ]
-  },
-  {
-   "ticker": "MU",
-   "verdict": "WATCH",
-   "headline": "Down 11% in a day to 727; memory-trade selloff",
-   "why": "Price 727.08 is far above MOS 75.28, so BUY* is a screen artefact, not a buy case. Cyclical memory prices; check 6 (moat) not met by price alone. Cause unconfirmed.",
-   "sources": [
-    "https://www.fxstreet.com/news/the-memory-trade-collapses-as-sandisk-sheds-17-micron-sinks-to-may-levels-202611051550"
-   ]
-  },
-  {
-   "ticker": "SMCI",
-   "verdict": "PROBLEM",
-   "headline": "trigger: Taiwan probes AI server shipments to China; stock -11%",
-   "why": "Dossier must-stay-true (2): export-control inquiries must end without an adverse finding. A new probe is a breach risk. No adverse BIS/DOJ finding confirmed. Price 24.53 vs MOS 10.87.",
-   "sources": []
-  },
-  {
-   "ticker": "NVDA",
-   "verdict": "NOISE",
-   "headline": "Down 13% in a day; Taiwan weighs tighter chip export controls",
-   "why": "Market-wide AI-chip move (METHOD 7): price, not value. Price 138.81 vs MOS 12.29. No buy case.",
-   "sources": []
-  },
-  {
-   "ticker": "DKS",
-   "verdict": "WATCH",
-   "headline": "Down 16% in 5 days; four 13D/A filings 2026-12-07",
-   "why": "Read the 13D/A filings for stake changes. Earlier 2026 reports say activists exited after a profit warning (unconfirmed for today). No MOS price given.",
-   "sources": [
-    "https://hedgeweek.com/news/four-activist-hedge-funds-exit-dicks-sporting-goods-following-40-share-price-decline"
-   ]
-  },
-  {
-   "ticker": "BLBD",
-   "verdict": "WATCH",
-   "headline": "Down 27% in 5 days; target cut 26%; softer FY27 outlook",
-   "why": "Event checks 3-5 still unanswered from 12-05: why the outlook is softer and any new debt. Price 43.01 now below MOS 78.26. Owner-earnings marker flag stands.",
-   "sources": []
-  },
-  {
-   "ticker": "CF",
-   "verdict": "WATCH",
-   "headline": "8-K director/officer change 2026-12-07",
-   "why": "Read the 8-K: a CEO change plus a guidance cut would be a trigger. Price 120.31 vs MOS 46.03. Content unconfirmed.",
-   "sources": [
-    "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&type=&ticker=CF"
-   ]
-  },
-  {
-   "ticker": "VCTR",
-   "verdict": "NOISE",
-   "headline": "8-K director/officer change 2026-12-04; price -5%",
-   "why": "Routine officer item, content unconfirmed. Price 125 vs MOS 31.29, no buy case.",
-   "sources": [
-    "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&type=&ticker=VCTR"
-   ]
-  },
-  {
-   "ticker": "CLS",
-   "verdict": "WATCH",
-   "headline": "Down 18% in a day",
-   "why": "Cause unconfirmed; likely the AI-hardware move seen in FN and STRL. Check the news before judging.",
-   "sources": []
-  },
-  {
-   "ticker": "ELMD",
-   "verdict": "WATCH",
-   "headline": "New CEO named (8-K); stock -8% in a day",
-   "why": "A CEO change is a story-change check (METHOD 9). Price 25.01 vs MOS 16.44. Read the 8-K for the reason and any guidance change.",
-   "sources": [
-    "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&type=&ticker=ELMD"
-   ]
-  },
-  {
-   "ticker": "TSSI",
-   "verdict": "WATCH",
-   "headline": "Down 16% in a day, no news found",
-   "why": "Micro-cap, price 4.81 below MOS 5.10. No cause found: unconfirmed.",
-   "sources": []
-  },
-  {
-   "ticker": "AMAT",
-   "verdict": "NOISE",
-   "headline": "Down 9%; semis selloff with LRCX, KLAC, AVGO, MPWR",
-   "why": "Market-wide move: price, not value (METHOD 7). Priced far above MOS.",
-   "sources": []
-  }
+  {"ticker": "LULU", "verdict": "WATCH", "headline": "Q3: outlook cut, footwear pulled, CEO says icons 'stale'", "why": "Details unconfirmed. Dossier triggers (GM<50%, debt-funded buybacks, comps) untested; read the 12-08 10-Q. Event checks 5 and 6 open. Price 102.56 vs entry 90.", "sources": ["https://nypost.com/2026/12/08/business/lululemon-slashes-sales-forecast-pulls-plug-on-footwear-business/"]},
+  {"ticker": "BLBD", "verdict": "WATCH", "headline": "FY27 EBITDA guide $120-140M vs $252M; stock -27% in 5 days", "why": "Q4 revenue +47%; mgmt calls FY27 an investment year (EPA rules). Fits event checks 3-4 if it resolves; check 10-K for new debt (check 5). Price 43 below MOS 78.", "sources": ["https://finviz.com/news/429528/why-is-blue-bird-stock-falling-today-despite-record-annual-results"]},
+  {"ticker": "SMCI", "verdict": "WATCH", "headline": "Indictment names ex-co-founder and ex-GM, not the company", "why": "Company says not charged or a target (unconfirmed). Trigger 'adverse DOJ finding naming company' not tripped; must-stay-true 2 still open.", "sources": ["https://www.fool.com/investing/2026/12/08/why-super-micro-computer-stock-slumped-today/"]},
+  {"ticker": "ADBE", "verdict": "WATCH", "headline": "Q4 print due; new CEO since 1 Dec", "why": "Trigger: guidance cut within 12 months of new CEO. No cut reported yet. Price 218.6 vs entry 190.", "sources": []},
+  {"ticker": "INTU", "verdict": "WATCH", "headline": "Target cut 13% in 30 days; no trigger tripped", "why": "Q2 guide 6-7% is near the <6% trigger. Analyst cut is fear (InvestED 249).", "sources": []},
+  {"ticker": "DECK", "verdict": "WATCH", "headline": "-9% in 5 days, no company news", "why": "HOKA/UGG triggers not tripped; Nike read-across unconfirmed.", "sources": []},
+  {"ticker": "CNM", "verdict": "WATCH", "headline": "Q3 reported; $2.05B deal and -9% in 5 days", "why": "Event check 5: how the deal is funded. Price 40.27 vs MOS 24.41.", "sources": ["https://finance.yahoo.com/markets/stocks/articles/core-main-cnm-stock-looks-232344979.html"]},
+  {"ticker": "POWL", "verdict": "WATCH", "headline": "-6% in a day; target cut 18% from only 4 analysts", "why": "No business news found; cause unconfirmed.", "sources": []},
+  {"ticker": "CF", "verdict": "WATCH", "headline": "8-K 5.02 officer/director change 12-07", "why": "Check who left; a CEO/CFO exit would matter.", "sources": []},
+  {"ticker": "KFY", "verdict": "NOISE", "headline": "Record Q2, Q3 guide midpoint light; shares -2.9%", "why": "Price noise on a beat; no marker broken.", "sources": ["https://finance.yahoo.com/markets/stocks/articles/korn-ferry-announces-strong-second-114500309.html"]},
+  {"ticker": "FICO", "verdict": "NOISE", "headline": "-9% in 5 days with no business news", "why": "Price move only.", "sources": []}
  ],
  "guru_moves": [
-  {
-   "guru": "Dalal Street (Mohnish Pabrai)",
-   "ticker": "TRANSOCEAN",
-   "change": "added",
-   "weight": 0.4121,
-   "report": "2026-09-30"
-  },
-  {
-   "guru": "Pershing Square (Bill Ackman)",
-   "ticker": "MSFT",
-   "change": "new",
-   "weight": 0.1526,
-   "report": "2026-03-31"
-  },
-  {
-   "guru": "Dalal Street (Mohnish Pabrai)",
-   "ticker": "KSPI",
-   "change": "added",
-   "weight": 0.0544,
-   "report": "2026-09-30"
-  },
-  {
-   "guru": "Baupost (Seth Klarman)",
-   "ticker": "HONA",
-   "change": "new",
-   "weight": 0.0348,
-   "report": "2026-09-30"
-  },
-  {
-   "guru": "Himalaya Capital (Li Lu)",
-   "ticker": "TME",
-   "change": "added",
-   "weight": 0.0311,
-   "report": "2026-09-30"
-  },
-  {
-   "guru": "Baupost (Seth Klarman)",
-   "ticker": "SITE",
-   "change": "new",
-   "weight": 0.0223,
-   "report": "2026-09-30"
-  }
- ]
-}
+  {"guru": "Dalal Street (Mohnish Pabrai)", "ticker": "RIG", "change": "added", "weight": 0.4121, "report": "2026-09-30"},
+  {"guru": "Dalal Street (Mohnish Pabrai)", "ticker": "KSPI", "change": "added", "weight": 0.0544, "report": "2026-09-30"},
+  {"guru": "Baupost (Seth Klarman)", "ticker": "HONA", "change": "new", "weight": 0.0348, "report": "2026-09-30"},
+  {"guru": "Baupost (Seth Klarman)", "ticker": "SITE", "change": "new", "weight": 0.0223, "report": "2026-09-30"},
+  {"guru": "Himalaya Capital (Li Lu)", "ticker": "TME", "change": "added", "weight": 0.0311, "report": "2026-09-30"},
+  {"guru": "Fairholme (Bruce Berkowitz)", "ticker": "BRK-A", "change": "added", "weight": 0.0101, "report": "2026-09-30"},
+  {"guru": "Akre Capital", "ticker": "ABNB", "change": "sold", "weight": 0.0, "report": "2026-09-30"},
+  {"guru": "Baupost (Seth Klarman)", "ticker": "TFX", "change": "sold", "weight": 0.0, "report": "2026-09-30"},
+  {"guru": "Markel (Tom Gayner)", "ticker": "BRO", "change": "sold", "weight": 0.0, "report": "2026-09-30"}
+ ]}

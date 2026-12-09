@@ -56,6 +56,13 @@
  ],
  "ADBE": [
   {
+   "date": "2026-12-09",
+   "verdict": "WATCH",
+   "headline": "Q4 print due; new CEO since 1 Dec",
+   "why": "Trigger: guidance cut within 12 months of new CEO. No cut reported yet. Price 218.6 vs entry 190.",
+   "sources": []
+  },
+  {
    "date": "2026-12-08",
    "verdict": "WATCH",
    "headline": "Down 8% in 5 days into earnings; new CEO started 1 Dec",
@@ -144,15 +151,6 @@
    "why": "Downgrade is fear, but touches must-stay-true 3 (AI monetised). No sell trigger hit. Price $242 below MOS $269, above tranche 1 $225. Check next ARR print.",
    "sources": [
     "https://www.tikr.com/blog/hsbc-downgrades-adobe-adbe-stock-ai-disruption-risks"
-   ]
-  },
-  {
-   "date": "2026-10-14",
-   "verdict": "WATCH",
-   "headline": "HSBC cuts to Hold, target $267; second downgrade in two days",
-   "why": "Downgrade is fear; touches must-stay-true 3 (AI monetised). No sell trigger (ARR <6% two years). Price below MOS, above tranche 1. Reason unconfirmed.",
-   "sources": [
-    "https://finance.yahoo.com/markets/stocks/articles/hsbc-cautious-adobe-flags-headline-122745509.html"
    ]
   }
  ],
@@ -410,6 +408,15 @@
  ],
  "BLBD": [
   {
+   "date": "2026-12-09",
+   "verdict": "WATCH",
+   "headline": "FY27 EBITDA guide $120-140M vs $252M; stock -27% in 5 days",
+   "why": "Q4 revenue +47%; mgmt calls FY27 an investment year (EPA rules). Fits event checks 3-4 if it resolves; check 10-K for new debt (check 5). Price 43 below MOS 78.",
+   "sources": [
+    "https://finviz.com/news/429528/why-is-blue-bird-stock-falling-today-despite-record-annual-results"
+   ]
+  },
+  {
    "date": "2026-12-08",
    "verdict": "WATCH",
    "headline": "Down 27% in 5 days; target cut 26%; softer FY27 outlook",
@@ -523,6 +530,13 @@
  ],
  "CF": [
   {
+   "date": "2026-12-09",
+   "verdict": "WATCH",
+   "headline": "8-K 5.02 officer/director change 12-07",
+   "why": "Check who left; a CEO/CFO exit would matter.",
+   "sources": []
+  },
+  {
    "date": "2026-12-08",
    "verdict": "WATCH",
    "headline": "8-K director/officer change 2026-12-07",
@@ -581,6 +595,15 @@
   }
  ],
  "CNM": [
+  {
+   "date": "2026-12-09",
+   "verdict": "WATCH",
+   "headline": "Q3 reported; $2.05B deal and -9% in 5 days",
+   "why": "Event check 5: how the deal is funded. Price 40.27 vs MOS 24.41.",
+   "sources": [
+    "https://finance.yahoo.com/markets/stocks/articles/core-main-cnm-stock-looks-232344979.html"
+   ]
+  },
   {
    "date": "2026-12-05",
    "verdict": "WATCH",
@@ -694,6 +717,13 @@
   }
  ],
  "DECK": [
+  {
+   "date": "2026-12-09",
+   "verdict": "WATCH",
+   "headline": "-9% in 5 days, no company news",
+   "why": "HOKA/UGG triggers not tripped; Nike read-across unconfirmed.",
+   "sources": []
+  },
   {
    "date": "2026-12-08",
    "verdict": "WATCH",
@@ -901,6 +931,15 @@
    "sources": [
     "https://www.sec.gov/Archives/edgar/data/0001529864/000119312526424282/enva-20261016.htm"
    ]
+  }
+ ],
+ "FICO": [
+  {
+   "date": "2026-12-09",
+   "verdict": "NOISE",
+   "headline": "-9% in 5 days with no business news",
+   "why": "Price move only.",
+   "sources": []
   }
  ],
  "FUTU": [
@@ -1194,6 +1233,13 @@
  ],
  "INTU": [
   {
+   "date": "2026-12-09",
+   "verdict": "WATCH",
+   "headline": "Target cut 13% in 30 days; no trigger tripped",
+   "why": "Q2 guide 6-7% is near the <6% trigger. Analyst cut is fear (InvestED 249).",
+   "sources": []
+  },
+  {
    "date": "2026-12-08",
    "verdict": "WATCH",
    "headline": "Target cut 13% in 30 days after FY27 revenue cut; no new trigger",
@@ -1284,15 +1330,6 @@
    "sources": [
     "https://www.channelnews.com.au/intuit-takes-us8-3-billion-hit-on-mailchimp-as-shares-crash-following-sale/"
    ]
-  },
-  {
-   "date": "2026-11-21",
-   "verdict": "WATCH",
-   "headline": "-14% on Q1; outlook trimmed; Mailchimp sold for ~$3.68B",
-   "why": "Growth guide reportedly 8-9% (was 9-10%), under must-stay-true (1) of 9%+; trigger (<6% two years) not tripped. Check 10-Q TurboTax units. Sale needs no debt (check 5). Sources conflict.",
-   "sources": [
-    "https://www.nasdaq.com/articles/why-intuit-stock-intu-sinking-today"
-   ]
   }
  ],
  "INVA": [
@@ -1325,6 +1362,17 @@
    "why": "Solid numbers; price $427 vs MOS $131.",
    "sources": [
     "https://finance.yahoo.com/healthcare/articles/isrg-q3-deep-dive-margin-194239413.html"
+   ]
+  }
+ ],
+ "KFY": [
+  {
+   "date": "2026-12-09",
+   "verdict": "NOISE",
+   "headline": "Record Q2, Q3 guide midpoint light; shares -2.9%",
+   "why": "Price noise on a beat; no marker broken.",
+   "sources": [
+    "https://finance.yahoo.com/markets/stocks/articles/korn-ferry-announces-strong-second-114500309.html"
    ]
   }
  ],
@@ -1599,6 +1647,15 @@
   }
  ],
  "LULU": [
+  {
+   "date": "2026-12-09",
+   "verdict": "WATCH",
+   "headline": "Q3: outlook cut, footwear pulled, CEO says icons 'stale'",
+   "why": "Details unconfirmed. Dossier triggers (GM<50%, debt-funded buybacks, comps) untested; read the 12-08 10-Q. Event checks 5 and 6 open. Price 102.56 vs entry 90.",
+   "sources": [
+    "https://nypost.com/2026/12/08/business/lululemon-slashes-sales-forecast-pulls-plug-on-footwear-business/"
+   ]
+  },
   {
    "date": "2026-12-08",
    "verdict": "WATCH",
@@ -2493,6 +2550,13 @@
  ],
  "POWL": [
   {
+   "date": "2026-12-09",
+   "verdict": "WATCH",
+   "headline": "-6% in a day; target cut 18% from only 4 analysts",
+   "why": "No business news found; cause unconfirmed.",
+   "sources": []
+  },
+  {
    "date": "2026-12-05",
    "verdict": "NOISE",
    "headline": "Down 7%, target cut 18%, no business news",
@@ -2786,6 +2850,15 @@
  ],
  "SMCI": [
   {
+   "date": "2026-12-09",
+   "verdict": "WATCH",
+   "headline": "Indictment names ex-co-founder and ex-GM, not the company",
+   "why": "Company says not charged or a target (unconfirmed). Trigger 'adverse DOJ finding naming company' not tripped; must-stay-true 2 still open.",
+   "sources": [
+    "https://www.fool.com/investing/2026/12/08/why-super-micro-computer-stock-slumped-today/"
+   ]
+  },
+  {
    "date": "2026-12-08",
    "verdict": "PROBLEM",
    "headline": "trigger: Taiwan probes AI server shipments to China; stock -11%",
@@ -2866,15 +2939,6 @@
    "verdict": "WATCH",
    "headline": "Q1 10-Q trigger stands (OCF -$434M, debt $8.6B); stock -16% in 5 days",
    "why": "Dossier trigger 'debt above 3x FCF' tripped Nov 5; OCF negative quarter 1 of 4. Price drop is mostly the AI-hardware rout (METHOD 7). Still AVOID; price is 3x MOS.",
-   "sources": [
-    "https://www.tikr.com/blog/super-micro-sinks-10-ase-technology-holding-co-down-17-celestica-down-13-as-ai-hardware-selloff-deepens"
-   ]
-  },
-  {
-   "date": "2026-11-06",
-   "verdict": "WATCH",
-   "headline": "No new filing today; Q1 trigger stands (OCF -$434M, debt $8.6B); stock -14%",
-   "why": "Yesterday's PROBLEM verdict holds: dossier trigger 'debt above 3x FCF' tripped, OCF-negative quarter 1 of 4. Today's fall is part of the AI-hardware rout (price, METHOD 7). Still AVOID.",
    "sources": [
     "https://www.tikr.com/blog/super-micro-sinks-10-ase-technology-holding-co-down-17-celestica-down-13-as-ai-hardware-selloff-deepens"
    ]
