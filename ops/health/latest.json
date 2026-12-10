@@ -1,5 +1,5 @@
 {
- "date": "2026-12-06",
+ "date": "2026-12-10",
  "screen_run": "2026-12-05",
  "coverage": {
   "rows": 5741,
@@ -29,10 +29,7 @@
     "SIVR",
     "GLTR"
    ],
-   "new": [
-    "CIM",
-    "YDDL"
-   ],
+   "new": [],
    "recurring": [
     "ABEO",
     "ABR",
@@ -56,6 +53,7 @@
     "CAAS",
     "CHR",
     "CHRS",
+    "CIM",
     "CISS",
     "CLIK",
     "COHN",
@@ -168,6 +166,7 @@
     "WSE",
     "XBP",
     "XNET",
+    "YDDL",
     "YOUL",
     "ZTG"
    ],
@@ -328,11 +327,7 @@
     "CIM",
     "ETD"
    ],
-   "new": [
-    "CIM",
-    "HIHO",
-    "MITT"
-   ],
+   "new": [],
    "recurring": [
     "ABR",
     "AD",
@@ -341,6 +336,7 @@
     "AVZO",
     "BIRD",
     "CCIF",
+    "CIM",
     "CLM",
     "COHN",
     "CRF",
@@ -354,12 +350,14 @@
     "GOF",
     "GPMT",
     "HERZ",
+    "HIHO",
     "HRZN",
     "IEP",
     "IVR",
     "JCSE",
     "LFT",
     "LX",
+    "MITT",
     "NHTC",
     "NLOP",
     "NOAH",
@@ -462,7 +460,8 @@
     "XYF",
     "LWAY"
    ],
-   "new": [
+   "new": [],
+   "recurring": [
     "BLBD",
     "CAMT",
     "HTHT",
@@ -470,7 +469,6 @@
     "NTES",
     "XYF"
    ],
-   "recurring": [],
    "all": [
     "NTES",
     "HTHT",
@@ -498,15 +496,14 @@
     "CHR",
     "WHLR"
    ],
-   "new": [
-    "CYH",
-    "EHTH",
-    "UPLD"
-   ],
+   "new": [],
    "recurring": [
     "ATHS",
     "CHR",
+    "CYH",
     "DIT",
+    "EHTH",
+    "UPLD",
     "WHLR"
    ],
    "all": [
@@ -526,12 +523,11 @@
     "SSTK",
     "NXTT"
    ],
-   "new": [
-    "SSTK"
-   ],
+   "new": [],
    "recurring": [
     "LX",
-    "NXTT"
+    "NXTT",
+    "SSTK"
    ],
    "all": [
     "LX",
@@ -541,66 +537,66 @@
   }
  },
  "site": {
-  "files": 6440,
-  "bytes": 150904385,
-  "pages": 6362,
+  "files": 6442,
+  "bytes": 151050278,
+  "pages": 6364,
   "cf_file_limit": 20000,
-  "build_seconds": 13.0,
+  "build_seconds": 18.0,
   "checks": [
    {
     "path": "/",
     "status": 200,
-    "ms": 106
+    "ms": 241
    },
    {
     "path": "/stocks/",
     "status": 200,
-    "ms": 235
+    "ms": 307
    },
    {
     "path": "/radar/",
     "status": 200,
-    "ms": 208
+    "ms": 134
    },
    {
     "path": "/rulers/",
     "status": 200,
-    "ms": 183
+    "ms": 187
    },
    {
     "path": "/learn/",
     "status": 200,
-    "ms": 172
+    "ms": 161
    },
    {
     "path": "/rule1/",
     "status": 200,
-    "ms": 185
+    "ms": 143
    },
    {
     "path": "/holdings/",
     "status": 200,
-    "ms": 122
+    "ms": 168
    },
    {
     "path": "/data/universe.json",
     "status": 200,
-    "ms": 661
+    "ms": 517
    },
    {
     "path": "/stock/AAPL/",
     "status": 200,
-    "ms": 138
+    "ms": 283
    },
    {
     "path": "/stock/GOOGL/",
     "status": 200,
-    "ms": 112
+    "ms": 194
    },
    {
     "path": "/stock/NVDA/",
     "status": 200,
-    "ms": 209
+    "ms": 126
    }
   ]
  },
@@ -614,7 +610,7 @@
   {
    "workflow": "radar.yml",
    "last": "success",
-   "last_at": "2026-12-05T03:41:45Z",
+   "last_at": "2026-12-09T06:51:31Z",
    "failures_of_last_5": 0
   },
   {
@@ -632,13 +628,13 @@
   {
    "workflow": "professor.yml",
    "last": "success",
-   "last_at": "2026-12-06T18:13:59Z",
+   "last_at": "2026-12-10T00:20:45Z",
    "failures_of_last_5": 0
   },
   {
    "workflow": "professor-book.yml",
    "last": "success",
-   "last_at": "2026-12-06T12:07:28Z",
+   "last_at": "2026-12-09T16:56:13Z",
    "failures_of_last_5": 0
   },
   {
@@ -649,12 +645,12 @@
   }
  ],
  "repo": {
-  "git_bytes": 20443835,
+  "git_bytes": 20523879,
   "lists_archive_bytes": 7551320,
   "archive_runs": 11
  },
  "problems": [
-  "recurring anomaly share_scale_suspect: ATHS, CHR, DIT, WHLR",
-  "recurring anomaly ten_cap_over_20x_price: LX, NXTT"
+  "recurring anomaly share_scale_suspect: ATHS, CHR, CYH, DIT, EHTH, UPLD",
+  "recurring anomaly ten_cap_over_20x_price: LX, NXTT, SSTK"
  ]
 }
