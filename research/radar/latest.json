@@ -1,20 +1,24 @@
-{"date": "2026-12-11",
- "summary": "ADBE tripped its dossier guidance-cut trigger (FY27 ending-ARR growth guided to ~3% after 9.5%): PROBLEM. BLBD reset on a weak outlook. Most other drops are market-wide rate and tech selling (price, not value). NVDA's integrity issue stands.",
+{"date": "2026-12-12",
+ "summary": "After the Dec 10 inflation/AI selloff most flagged names moved on market, not business, news (METHOD 7). ADBE's guidance-cut trigger stands (PROBLEM); SMCI's open probes keep it a PROBLEM; INTU, POWL, MTDR, ORCL, BLBD, NVDA, QFIN are WATCH. Nothing is a buy signal on its own.",
  "items": [
-  {"ticker": "ADBE", "verdict": "PROBLEM", "headline": "trigger: FY27 ARR growth guided to ~3% (FY26 9.5%)", "why": "Dossier trigger 'guidance cut within 12 months of new CEO' tripped; must-stay-true 1 broken on the guide. Temporary (event checks 3-4) or AI moat breach (check 6)? Price 218.6 vs entry 190.", "sources": ["https://www.sec.gov/Archives/edgar/data/0000796343/000079634326000177/adbeex991q426.htm"]},
-  {"ticker": "BLBD", "verdict": "WATCH", "headline": "-31% in 5 days after FY27 outlook disappointed", "why": "Fear on an investment year could be an EVENT (checks 1-4), but EBITDA guide figures conflict (unconfirmed). Check the release and that spending needs no new debt (check 5).", "sources": ["https://finviz.com/news/429528/why-is-blue-bird-stock-falling-today-despite-record-annual-results"]},
-  {"ticker": "LULU", "verdict": "WATCH", "headline": "Cheapest since 2018 after guidance cut; Arc'teryx competition", "why": "Underlying gross margin ~53.5% vs 54% floor; 50% trigger not tripped. Moat (check 6) still open; nothing new confirmed.", "sources": []},
-  {"ticker": "MELI", "verdict": "WATCH", "headline": "Insider bought $5.0M; Brazil digital tax may hit investment", "why": "Regulatory risk, size unconfirmed (check 3: duration). Insider buy is context only.", "sources": []},
-  {"ticker": "ORCL", "verdict": "WATCH", "headline": "Near 3-year low; concentration and debt-funded build-out", "why": "Debt marker is the check (event check 5); earnings ahead.", "sources": []},
-  {"ticker": "NVDA", "verdict": "PROBLEM", "headline": "Late 10-Q, control weaknesses, export probe still open", "why": "Management integrity (METHOD 9). Far above sticker, so not a candidate.", "sources": []},
-  {"ticker": "TTD", "verdict": "NOISE", "headline": "-5% in a day, no business news", "why": "Price only; sell triggers not tripped.", "sources": []},
-  {"ticker": "INTU", "verdict": "NOISE", "headline": "Target cut 13% in 30 days", "why": "Street fear, not business news; <6% growth trigger not tripped.", "sources": []}
+  {"ticker": "ADBE", "verdict": "PROBLEM", "headline": "trigger: FY27 ARR growth guided ~3%; carried from Dec 11", "why": "Dossier guidance-cut trigger tripped; must-stay-true 1 broken. Moat (check 6) unresolved. Burry buying is context, not a reason.", "sources": ["https://www.tikr.com/blog/adobe-is-the-poster-child-of-ai-disruption-as-software-sinks-per-cnbcs-oliver-renick-salesforce-wears-the-same-label"]},
+  {"ticker": "SMCI", "verdict": "PROBLEM", "headline": "Down 17% in 5 days on export probes and AI-server selloff", "why": "Dossier AVOID; must-stay-true 2 (inquiries end without adverse finding) unmet. No adverse BIS/DOJ finding confirmed. Cash-not-real and debt flags.", "sources": ["https://247wallst.com/investing/2026/12/11/super-micro-is-down-22-in-a-month-as-dell-sinks-8-today-and-ai-server-stocks-reel-from-nvidias-testimony-and-a-taiwan-export-probe/"]},
+  {"ticker": "INTU", "verdict": "WATCH", "headline": "Down 59% YTD; target cut 13%; Credit Karma slowdown", "why": "Sell trigger (revenue growth <6% two years) is close, Q2 guided 6-7%. Check next 10-Q for TurboTax units.", "sources": ["https://www.trefis.com/stock/intu/articles/633569/what-does-credit-karma-s-slowdown-actually-cost-intuit-stock/2026-12-10"]},
+  {"ticker": "POWL", "verdict": "WATCH", "headline": "Down 11% in a day, 19% in 5 days; AI ramp-down fear hits power gear", "why": "Cause for POWL unconfirmed. Check backlog dependence on AI data centers (event check 1) before calling it an EVENT.", "sources": ["https://www.tikr.com/blog/ge-vernova-sinks-7-as-nscales-anthropic-data-center-begins-a-managed-ramp-down"]},
+  {"ticker": "MTDR", "verdict": "WATCH", "headline": "Down 11% in a day, cause unconfirmed; director bought $240K", "why": "Likely oil price (unconfirmed). Debt >3 years of FCF flag, so event check 5 (no new debt) is the test.", "sources": ["https://kalkine.com/news/energy/why-is-matador-resources-nysemtdr-stock-down-today"]},
+  {"ticker": "ORCL", "verdict": "WATCH", "headline": "Down 10% in 5 days ahead of Q2 earnings; AI funding strain", "why": "Debt >3 years of FCF; a fix needing new debt fails check 5. Read the earnings for capex funding.", "sources": ["https://www.tikr.com/blog/no-cash-bailout-for-ai-says-senator-schiff-oracles-bondholders-should-listen"]},
+  {"ticker": "BLBD", "verdict": "WATCH", "headline": "Guidance reset after earnings; target cut 29%", "why": "EBITDA guide unconfirmed; check the release and that spending needs no new debt (check 5).", "sources": []},
+  {"ticker": "NVDA", "verdict": "WATCH", "headline": "Down 15% in 5 days; late 10-Q/controls concern from Dec 11 stands", "why": "Not re-confirmed today. Price far above sticker either way.", "sources": []},
+  {"ticker": "QFIN", "verdict": "WATCH", "headline": "Target cut 20% in 30 days", "why": "Dossier TOO HARD; triggers are Q4 volume or net income below RMB 300M. No news today.", "sources": []},
+  {"ticker": "MELI", "verdict": "NOISE", "headline": "Director's record $5.0M insider buy", "why": "Context only, not a reason to buy.", "sources": ["https://247wallst.com/investing/2026/12/11/mercadolibre-stock-a-director-just-made-the-biggest-insider-buy-on-record/"]},
+  {"ticker": "TRV", "verdict": "NOISE", "headline": "Down 7% in a day, no company news", "why": "Insurers sold off together; peak-earnings and value-trap flags. Not an event.", "sources": []},
+  {"ticker": "APO", "verdict": "NOISE", "headline": "Down 7% in a day, no company news", "why": "Market and sector move (METHOD 7).", "sources": []}
  ],
  "guru_moves": [
-  {"guru": "Dalal Street (Pabrai)", "ticker": "KSPI", "change": "added", "weight": 0.0544, "report": "2026-09-30"},
-  {"guru": "Baupost (Klarman)", "ticker": "HONA", "change": "new", "weight": 0.0348, "report": "2026-09-30"},
-  {"guru": "Baupost (Klarman)", "ticker": "SITE", "change": "new", "weight": 0.0223, "report": "2026-09-30"},
-  {"guru": "Himalaya (Li Lu)", "ticker": "TME", "change": "added", "weight": 0.0311, "report": "2026-09-30"},
-  {"guru": "Fairholme (Berkowitz)", "ticker": "BRK-A", "change": "added", "weight": 0.0101, "report": "2026-09-30"},
-  {"guru": "Akre", "ticker": "ABNB", "change": "sold", "weight": 0, "report": "2026-09-30"}
+  {"guru": "Dalal Street (Mohnish Pabrai)", "ticker": "KSPI", "change": "added", "weight": 0.0544, "report": "2026-09-30"},
+  {"guru": "Baupost (Seth Klarman)", "ticker": "HONA", "change": "new", "weight": 0.0348, "report": "2026-09-30"},
+  {"guru": "Himalaya Capital (Li Lu)", "ticker": "TME", "change": "added", "weight": 0.0311, "report": "2026-09-30"},
+  {"guru": "Baupost (Seth Klarman)", "ticker": "SITE", "change": "new", "weight": 0.0223, "report": "2026-09-30"},
+  {"guru": "Akre Capital", "ticker": "ABNB", "change": "sold", "weight": 0.0, "report": "2026-09-30"},
+  {"guru": "Baupost (Seth Klarman)", "ticker": "DNOW", "change": "sold", "weight": 0.0, "report": "2026-09-30"}
  ]}

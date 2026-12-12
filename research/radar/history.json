@@ -56,6 +56,15 @@
  ],
  "ADBE": [
   {
+   "date": "2026-12-12",
+   "verdict": "PROBLEM",
+   "headline": "trigger: FY27 ARR growth guided ~3%; carried from Dec 11",
+   "why": "Dossier guidance-cut trigger tripped; must-stay-true 1 broken. Moat (check 6) unresolved. Burry buying is context, not a reason.",
+   "sources": [
+    "https://www.tikr.com/blog/adobe-is-the-poster-child-of-ai-disruption-as-software-sinks-per-cnbcs-oliver-renick-salesforce-wears-the-same-label"
+   ]
+  },
+  {
    "date": "2026-12-11",
    "verdict": "PROBLEM",
    "headline": "trigger: FY27 ARR growth guided to ~3% (FY26 9.5%)",
@@ -140,15 +149,6 @@
    "verdict": "WATCH",
    "headline": "Citi Sell ($207) is still the only news; price $250 vs MOS $269",
    "why": "Downgrade is fear, not a story change (InvestED 249). Dossier trigger: ending-ARR growth <6% two years; new CEO starts 1 Dec. Q4 ARR is the next data point. No breach.",
-   "sources": [
-    "https://finance.yahoo.com/markets/stocks/articles/citi-says-adobe-could-headed-1"
-   ]
-  },
-  {
-   "date": "2026-11-06",
-   "verdict": "WATCH",
-   "headline": "Citi Sell call ($250\u2192$207) still the only news; price $250 vs MOS $269",
-   "why": "Downgrade is fear, not a story change (InvestED 249). Dossier trigger: ending-ARR growth <6% two years; check Q4 ARR and net new ARR. No breach today.",
    "sources": [
     "https://finance.yahoo.com/markets/stocks/articles/citi-says-adobe-could-headed-1"
    ]
@@ -268,6 +268,13 @@
   }
  ],
  "APO": [
+  {
+   "date": "2026-12-12",
+   "verdict": "NOISE",
+   "headline": "Down 7% in a day, no company news",
+   "why": "Market and sector move (METHOD 7).",
+   "sources": []
+  },
   {
    "date": "2026-12-10",
    "verdict": "WATCH",
@@ -418,6 +425,13 @@
   }
  ],
  "BLBD": [
+  {
+   "date": "2026-12-12",
+   "verdict": "WATCH",
+   "headline": "Guidance reset after earnings; target cut 29%",
+   "why": "EBITDA guide unconfirmed; check the release and that spending needs no new debt (check 5).",
+   "sources": []
+  },
   {
    "date": "2026-12-11",
    "verdict": "WATCH",
@@ -1269,6 +1283,15 @@
  ],
  "INTU": [
   {
+   "date": "2026-12-12",
+   "verdict": "WATCH",
+   "headline": "Down 59% YTD; target cut 13%; Credit Karma slowdown",
+   "why": "Sell trigger (revenue growth <6% two years) is close, Q2 guided 6-7%. Check next 10-Q for TurboTax units.",
+   "sources": [
+    "https://www.trefis.com/stock/intu/articles/633569/what-does-credit-karma-s-slowdown-actually-cost-intuit-stock/2026-12-10"
+   ]
+  },
+  {
    "date": "2026-12-11",
    "verdict": "NOISE",
    "headline": "Target cut 13% in 30 days",
@@ -1355,13 +1378,6 @@
    "sources": [
     "https://www.trefis.com/stock/intu/articles/628924/intuit-stock-has-one-thing-left-to-prove/2026-11-25"
    ]
-  },
-  {
-   "date": "2026-11-26",
-   "verdict": "WATCH",
-   "headline": "-15% in 5 days; mean target cut 12%",
-   "why": "No sell trigger reported. Dossier needs FY27 growth >=9% and no big stock deals; check the growth guide and ROIC (event check 6). Unchanged.",
-   "sources": []
   }
  ],
  "INVA": [
@@ -1801,6 +1817,15 @@
  ],
  "MELI": [
   {
+   "date": "2026-12-12",
+   "verdict": "NOISE",
+   "headline": "Director's record $5.0M insider buy",
+   "why": "Context only, not a reason to buy.",
+   "sources": [
+    "https://247wallst.com/investing/2026/12/11/mercadolibre-stock-a-director-just-made-the-biggest-insider-buy-on-record/"
+   ]
+  },
+  {
    "date": "2026-12-11",
    "verdict": "WATCH",
    "headline": "Insider bought $5.0M; Brazil digital tax may hit investment",
@@ -1916,6 +1941,15 @@
   }
  ],
  "MTDR": [
+  {
+   "date": "2026-12-12",
+   "verdict": "WATCH",
+   "headline": "Down 11% in a day, cause unconfirmed; director bought $240K",
+   "why": "Likely oil price (unconfirmed). Debt >3 years of FCF flag, so event check 5 (no new debt) is the test.",
+   "sources": [
+    "https://kalkine.com/news/energy/why-is-matador-resources-nysemtdr-stock-down-today"
+   ]
+  },
   {
    "date": "2026-11-26",
    "verdict": "WATCH",
@@ -2285,6 +2319,13 @@
  ],
  "NVDA": [
   {
+   "date": "2026-12-12",
+   "verdict": "WATCH",
+   "headline": "Down 15% in 5 days; late 10-Q/controls concern from Dec 11 stands",
+   "why": "Not re-confirmed today. Price far above sticker either way.",
+   "sources": []
+  },
+  {
    "date": "2026-12-11",
    "verdict": "PROBLEM",
    "headline": "Late 10-Q, control weaknesses, export probe still open",
@@ -2404,6 +2445,15 @@
   }
  ],
  "ORCL": [
+  {
+   "date": "2026-12-12",
+   "verdict": "WATCH",
+   "headline": "Down 10% in 5 days ahead of Q2 earnings; AI funding strain",
+   "why": "Debt >3 years of FCF; a fix needing new debt fails check 5. Read the earnings for capex funding.",
+   "sources": [
+    "https://www.tikr.com/blog/no-cash-bailout-for-ai-says-senator-schiff-oracles-bondholders-should-listen"
+   ]
+  },
   {
    "date": "2026-12-11",
    "verdict": "WATCH",
@@ -2644,6 +2694,15 @@
  ],
  "POWL": [
   {
+   "date": "2026-12-12",
+   "verdict": "WATCH",
+   "headline": "Down 11% in a day, 19% in 5 days; AI ramp-down fear hits power gear",
+   "why": "Cause for POWL unconfirmed. Check backlog dependence on AI data centers (event check 1) before calling it an EVENT.",
+   "sources": [
+    "https://www.tikr.com/blog/ge-vernova-sinks-7-as-nscales-anthropic-data-center-begins-a-managed-ramp-down"
+   ]
+  },
+  {
    "date": "2026-12-10",
    "verdict": "NOISE",
    "headline": "-8% in 5 days, target cut 18% on 4 analysts",
@@ -2691,6 +2750,13 @@
   }
  ],
  "QFIN": [
+  {
+   "date": "2026-12-12",
+   "verdict": "WATCH",
+   "headline": "Target cut 20% in 30 days",
+   "why": "Dossier TOO HARD; triggers are Q4 volume or net income below RMB 300M. No news today.",
+   "sources": []
+  },
   {
    "date": "2026-12-04",
    "verdict": "WATCH",
@@ -2773,13 +2839,6 @@
    "sources": [
     "https://finance.yahoo.com/markets/world-indices/articles/asian-equities-traded-us-american-144258508.html"
    ]
-  },
-  {
-   "date": "2026-10-14",
-   "verdict": "NOISE",
-   "headline": "Down 8% in 5 days, no news",
-   "why": "Dossier TOO HARD; no named trigger appeared. Watch regulatory flow.",
-   "sources": []
   }
  ],
  "REX": [
@@ -2951,6 +3010,15 @@
  ],
  "SMCI": [
   {
+   "date": "2026-12-12",
+   "verdict": "PROBLEM",
+   "headline": "Down 17% in 5 days on export probes and AI-server selloff",
+   "why": "Dossier AVOID; must-stay-true 2 (inquiries end without adverse finding) unmet. No adverse BIS/DOJ finding confirmed. Cash-not-real and debt flags.",
+   "sources": [
+    "https://247wallst.com/investing/2026/12/11/super-micro-is-down-22-in-a-month-as-dell-sinks-8-today-and-ai-server-stocks-reel-from-nvidias-testimony-and-a-taiwan-export-probe/"
+   ]
+  },
+  {
    "date": "2026-12-09",
    "verdict": "WATCH",
    "headline": "Indictment names ex-co-founder and ex-GM, not the company",
@@ -3034,15 +3102,6 @@
    "headline": "10-Q trigger stands (OCF negative, debt); +6% on CEO outlook talk",
    "why": "AVOID dossier trigger (OCF negative for four quarters) not cured; a CEO calling a guide conservative is not a fix. Price far above MOS $10.87.",
    "sources": []
-  },
-  {
-   "date": "2026-11-07",
-   "verdict": "WATCH",
-   "headline": "Q1 10-Q trigger stands (OCF -$434M, debt $8.6B); stock -16% in 5 days",
-   "why": "Dossier trigger 'debt above 3x FCF' tripped Nov 5; OCF negative quarter 1 of 4. Price drop is mostly the AI-hardware rout (METHOD 7). Still AVOID; price is 3x MOS.",
-   "sources": [
-    "https://www.tikr.com/blog/super-micro-sinks-10-ase-technology-holding-co-down-17-celestica-down-13-as-ai-hardware-selloff-deepens"
-   ]
   }
  ],
  "SMID": [
@@ -3192,6 +3251,13 @@
   }
  ],
  "TRV": [
+  {
+   "date": "2026-12-12",
+   "verdict": "NOISE",
+   "headline": "Down 7% in a day, no company news",
+   "why": "Insurers sold off together; peak-earnings and value-trap flags. Not an event.",
+   "sources": []
+  },
   {
    "date": "2026-11-10",
    "verdict": "NOISE",
