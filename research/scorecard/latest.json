@@ -1,36 +1,127 @@
 {
- "date": "2026-12-05",
- "calls": 26,
- "graded": 26,
+ "date": "2026-12-13",
+ "calls": 33,
+ "graded": 33,
  "by_verdict": {
   "AVOID": {
    "calls": 1,
-   "avg_excess": -0.2134,
+   "avg_excess": -0.2729,
    "beat_spy": 0.0
   },
   "EVENT": {
    "calls": 3,
-   "avg_excess": 0.0416,
-   "beat_spy": 1.0
+   "avg_excess": 0.0133,
+   "beat_spy": 0.667
   },
   "PROBLEM": {
-   "calls": 1,
-   "avg_excess": -0.1373,
-   "beat_spy": 0.0
+   "calls": 5,
+   "avg_excess": -0.0297,
+   "beat_spy": 0.4
   },
   "TOO HARD": {
    "calls": 2,
-   "avg_excess": -0.0053,
-   "beat_spy": 0.5
+   "avg_excess": 0.098,
+   "beat_spy": 1.0
   },
   "WATCH": {
    "calls": 14,
-   "avg_excess": 0.1046,
-   "beat_spy": 0.571
+   "avg_excess": 0.1121,
+   "beat_spy": 0.643
   }
  },
  "review_candidates": [],
  "recent": [
+  {
+   "date": "2026-12-13",
+   "agent": "rulers",
+   "ticker": "ADBE",
+   "verdict": "AVOID",
+   "price": "207.89",
+   "spy": "705.29",
+   "tranche1": "165.0",
+   "note": "Adobe's 9 Dec guide (FY27 ending-ARR growth ~3%, Creative Cloud revenue ~flat) breaks the 'ARR grows 8-10%' leg of the thesis, so the story has changed; the cas",
+   "age_days": 0,
+   "return": 0.0,
+   "excess": 0.0
+  },
+  {
+   "date": "2026-12-12",
+   "agent": "radar",
+   "ticker": "ADBE",
+   "verdict": "PROBLEM",
+   "price": "207.89",
+   "spy": "705.29",
+   "tranche1": "",
+   "note": "trigger: FY27 ARR growth guided ~3%; carried from Dec 11",
+   "age_days": 1,
+   "return": 0.0,
+   "excess": 0.0
+  },
+  {
+   "date": "2026-12-12",
+   "agent": "radar",
+   "ticker": "SMCI",
+   "verdict": "PROBLEM",
+   "price": "21.58",
+   "spy": "705.29",
+   "tranche1": "",
+   "note": "Down 17% in 5 days on export probes and AI-server selloff",
+   "age_days": 1,
+   "return": 0.0,
+   "excess": 0.0
+  },
+  {
+   "date": "2026-12-11",
+   "agent": "radar",
+   "ticker": "ADBE",
+   "verdict": "PROBLEM",
+   "price": "207.89",
+   "spy": "705.29",
+   "tranche1": "",
+   "note": "trigger: FY27 ARR growth guided to ~3% (FY26 9.5%)",
+   "age_days": 2,
+   "return": 0.0,
+   "excess": 0.0
+  },
+  {
+   "date": "2026-12-11",
+   "agent": "radar",
+   "ticker": "NVDA",
+   "verdict": "PROBLEM",
+   "price": "127.53",
+   "spy": "705.29",
+   "tranche1": "",
+   "note": "Late 10-Q, control weaknesses, export probe still open",
+   "age_days": 2,
+   "return": 0.0,
+   "excess": 0.0
+  },
+  {
+   "date": "2026-12-10",
+   "agent": "radar",
+   "ticker": "NVDA",
+   "verdict": "PROBLEM",
+   "price": "127.53",
+   "spy": "705.29",
+   "tranche1": "",
+   "note": "Late 10-Q, control weaknesses, export-control probe, possible fines",
+   "age_days": 3,
+   "return": 0.0,
+   "excess": 0.0
+  },
+  {
+   "date": "2026-12-08",
+   "agent": "radar",
+   "ticker": "SMCI",
+   "verdict": "PROBLEM",
+   "price": "21.58",
+   "spy": "705.29",
+   "tranche1": "",
+   "note": "trigger: Taiwan probes AI server shipments to China; stock -11%",
+   "age_days": 5,
+   "return": 0.0,
+   "excess": 0.0
+  },
   {
    "date": "2026-11-21",
    "agent": "radar",
@@ -40,9 +131,9 @@
    "spy": "689.81",
    "tranche1": "",
    "note": "Stays PROBLEM until 10-Q read; target cut 17%",
-   "age_days": 14,
-   "return": 0.1036,
-   "excess": 0.0482
+   "age_days": 22,
+   "return": 0.0784,
+   "excess": 0.056
   },
   {
    "date": "2026-11-11",
@@ -53,9 +144,9 @@
    "spy": "689.81",
    "tranche1": "",
    "note": "-32% on Q3 revenue miss; auto insurance sharply lower; William Blair downgrade",
-   "age_days": 24,
-   "return": 0.1036,
-   "excess": 0.0482
+   "age_days": 32,
+   "return": 0.0784,
+   "excess": 0.056
   },
   {
    "date": "2026-11-11",
@@ -66,9 +157,9 @@
    "spy": "689.81",
    "tranche1": "",
    "note": "10-Q trigger stands (OCF negative, debt); -9% in 5 days",
-   "age_days": 24,
-   "return": 0.133,
-   "excess": 0.0775
+   "age_days": 32,
+   "return": -0.0032,
+   "excess": -0.0257
   },
   {
    "date": "2026-11-10",
@@ -79,9 +170,9 @@
    "spy": "689.81",
    "tranche1": "",
    "note": "-32% on Q3 revenue miss; auto insurance sharply lower; William Blair downgrade",
-   "age_days": 25,
-   "return": 0.1036,
-   "excess": 0.0482
+   "age_days": 33,
+   "return": 0.0784,
+   "excess": 0.056
   },
   {
    "date": "2026-11-10",
@@ -92,9 +183,9 @@
    "spy": "689.81",
    "tranche1": "",
    "note": "10-Q trigger stands (OCF negative, debt); +6% on CEO outlook talk",
-   "age_days": 25,
-   "return": 0.133,
-   "excess": 0.0775
+   "age_days": 33,
+   "return": -0.0032,
+   "excess": -0.0257
   },
   {
    "date": "2026-11-07",
@@ -105,9 +196,9 @@
    "spy": "735.29",
    "tranche1": "31.0",
    "note": "A profitable, buyback-heavy US private mortgage insurer (ROE ~14%, book value per share up 14%), but at $39 it is 26% above my $31 tranche 1, the Street grows e",
-   "age_days": 28,
-   "return": -0.0284,
-   "excess": -0.0186
+   "age_days": 36,
+   "return": -0.0597,
+   "excess": -0.0189
   },
   {
    "date": "2026-11-05",
@@ -118,9 +209,9 @@
    "spy": "735.29",
    "tranche1": "",
    "note": "trigger: Q1 cash burn -$434M, debt $8.6B vs cash $6.9B",
-   "age_days": 30,
-   "return": -0.1471,
-   "excess": -0.1373
+   "age_days": 38,
+   "return": -0.2497,
+   "excess": -0.2089
   },
   {
    "date": "2026-11-03",
@@ -131,9 +222,9 @@
    "spy": "735.29",
    "tranche1": "",
    "note": "-13% in 5 days on AI-capex fears",
-   "age_days": 32,
-   "return": 0.0021,
-   "excess": 0.0119
+   "age_days": 40,
+   "return": -0.0559,
+   "excess": -0.0151
   },
   {
    "date": "2026-10-31",
@@ -144,9 +235,9 @@
    "spy": "755.72",
    "tranche1": "70.0",
    "note": "A first-rate specialty insurer and reinsurer, but the screen's $133 Sticker grows peak-cycle EPS at 15%; on about $10.5 of normalised EPS and Street-capped grow",
-   "age_days": 35,
-   "return": -0.0094,
-   "excess": 0.0272
+   "age_days": 43,
+   "return": -0.0582,
+   "excess": 0.0085
   },
   {
    "date": "2026-10-31",
@@ -157,9 +248,9 @@
    "spy": "755.72",
    "tranche1": "72.0",
    "note": "A fast-growing, efficient digital bank earning ~15.7% on equity, but at $90 (1.56x book, 10.3x earnings) it sits above the rule Sticker of ~$72, and a Q1 charge",
-   "age_days": 35,
-   "return": -0.0766,
-   "excess": -0.04
+   "age_days": 43,
+   "return": -0.1204,
+   "excess": -0.0536
   },
   {
    "date": "2026-10-31",
@@ -170,9 +261,9 @@
    "spy": "755.72",
    "tranche1": "34.0",
    "note": "A cash-rich, debt-free car-shopping marketplace that has just exited its money-losing wholesale arm; price is already under a 12%-growth Sticker, but earnings a",
-   "age_days": 35,
-   "return": 0.0143,
-   "excess": 0.0509
+   "age_days": 43,
+   "return": 0.0402,
+   "excess": 0.107
   },
   {
    "date": "2026-10-31",
@@ -183,9 +274,9 @@
    "spy": "755.72",
    "tranche1": "105.0",
    "note": "A cash-rich, debt-free Chinese games company with 70% gross margin and ~$25B of net cash, but the price is above my zero-growth Payback ($104) and the 15% winda",
-   "age_days": 35,
-   "return": -0.0823,
-   "excess": -0.0457
+   "age_days": 43,
+   "return": -0.0299,
+   "excess": 0.0368
   },
   {
    "date": "2026-10-31",
@@ -196,9 +287,9 @@
    "spy": "755.72",
    "tranche1": "",
    "note": "-14% in a day on AI-capex fears; $320 vs MOS $274",
-   "age_days": 35,
-   "return": 0.0198,
-   "excess": 0.0564
+   "age_days": 43,
+   "return": -0.0393,
+   "excess": 0.0275
   },
   {
    "date": "2026-10-30",
@@ -209,9 +300,9 @@
    "spy": "755.72",
    "tranche1": "",
    "note": "-11% on AI-capex fears; Cloud +103%, Search growth slowed to 12%",
-   "age_days": 36,
-   "return": 0.0198,
-   "excess": 0.0564
+   "age_days": 44,
+   "return": -0.0393,
+   "excess": 0.0275
   },
   {
    "date": "2026-10-24",
@@ -222,9 +313,9 @@
    "spy": "759.97",
    "tranche1": "75.0",
    "note": "Debt-free brand company (HOKA, UGG) with 40% ROIC, but the sales guide was just cut to ~4% growth and tariff refunds flatter EPS; a 6-8% growth Sticker is $37-6",
-   "age_days": 42,
-   "return": -0.0096,
-   "excess": 0.0323
+   "age_days": 50,
+   "return": -0.067,
+   "excess": 0.005
   },
   {
    "date": "2026-10-24",
@@ -235,9 +326,9 @@
    "spy": "759.97",
    "tranche1": "85.0",
    "note": "A fast-growing online broker earning ~$13 per ADS on its latest quarter's run-rate, down 51% from its high on a proposed Chinese regulatory penalty; the busines",
-   "age_days": 42,
-   "return": -0.101,
-   "excess": -0.0591
+   "age_days": 50,
+   "return": -0.0989,
+   "excess": -0.027
   },
   {
    "date": "2026-10-24",
@@ -248,9 +339,9 @@
    "spy": "759.97",
    "tranche1": "300.0",
    "note": "Cash-rich software franchise down 50% on AI-disruption fear, but the screen's 15% windage is too high and the price is still above a 10%-growth Sticker; the ope",
-   "age_days": 42,
-   "return": -0.1944,
-   "excess": -0.1524
+   "age_days": 50,
+   "return": -0.1919,
+   "excess": -0.12
   },
   {
    "date": "2026-10-24",
@@ -261,9 +352,9 @@
    "spy": "759.97",
    "tranche1": "190.0",
    "note": "A best-in-class auto insurer, but TTM earnings sit near the top of the cycle (combined ratio ~87.5 against a 96 target), so the screen's 15% windage Sticker of ",
-   "age_days": 42,
-   "return": 0.0048,
-   "excess": 0.0467
+   "age_days": 50,
+   "return": -0.0212,
+   "excess": 0.0507
   },
   {
    "date": "2026-10-24",
@@ -274,9 +365,9 @@
    "spy": "759.97",
    "tranche1": "8.5",
    "note": "A high-margin ad-buying platform with $1.1B+ net cash, but revenue growth has stalled (Q3 guided down ~12%), stock pay of ~$490M a year erases much of the scree",
-   "age_days": 42,
-   "return": 0.1515,
-   "excess": 0.1935
+   "age_days": 50,
+   "return": 0.1438,
+   "excess": 0.2158
   },
   {
    "date": "2026-10-24",
@@ -287,9 +378,9 @@
    "spy": "759.97",
    "tranche1": "32.4",
    "note": "AI-server assembler with thin, swinging margins, deeply negative cash flow funded by about $8.7B of debt, and open integrity questions (ineffective controls, CF",
-   "age_days": 42,
-   "return": -0.2553,
-   "excess": -0.2134
+   "age_days": 50,
+   "return": -0.3449,
+   "excess": -0.2729
   },
   {
    "date": "2026-10-10",
@@ -300,9 +391,9 @@
    "spy": "778.57",
    "tranche1": "7.0",
    "note": "A branded protein-shake business with ROIC above 40% that has fallen 76% as margins collapsed and net debt reached ~3.8x guided EBITDA; the screen's prices use ",
-   "age_days": 56,
-   "return": 0.9626,
-   "excess": 1.0274
+   "age_days": 64,
+   "return": 0.9509,
+   "excess": 1.045
   },
   {
    "date": "2026-10-10",
@@ -313,9 +404,9 @@
    "spy": "778.57",
    "tranche1": "5.0",
    "note": "A high-yield consumer lender whose screen numbers (FCF, Payback, Ten Cap) are not real owner earnings; guidance was cut, originations fell and credit is tighten",
-   "age_days": 56,
-   "return": -0.0017,
-   "excess": 0.0632
+   "age_days": 64,
+   "return": 0.0337,
+   "excess": 0.1278
   },
   {
    "date": "2026-10-10",
@@ -326,9 +417,9 @@
    "spy": "778.57",
    "tranche1": "5.0",
    "note": "A China loan-facilitation platform at ~3x annualised earnings, but volume, revenue and profit are collapsing under regulation and a liquidity shock; the story h",
-   "age_days": 56,
-   "return": -0.1387,
-   "excess": -0.0739
+   "age_days": 64,
+   "return": -0.0258,
+   "excess": 0.0683
   },
   {
    "date": "2026-10-09",
@@ -339,9 +430,9 @@
    "spy": "773.93",
    "tranche1": "225.0",
    "note": "A high-ROIC software franchise at ~10x non-GAAP earnings, but generative-AI disruption, a CEO handover (1 Dec) and an interim CFO leave the story unproven; the ",
-   "age_days": 57,
-   "return": -0.0931,
-   "excess": -0.0339
+   "age_days": 65,
+   "return": -0.1376,
+   "excess": -0.0489
   },
   {
    "date": "2026-10-09",
@@ -352,9 +443,9 @@
    "spy": "773.93",
    "tranche1": "280.0",
    "note": "An exceptional specialty insurer (combined ratio ~76%, ROIC 23%), but on normalised earnings it is above all three corrected prices because E&S property pricing",
-   "age_days": 57,
-   "return": 0.211,
-   "excess": 0.2703
+   "age_days": 65,
+   "return": 0.1594,
+   "excess": 0.2481
   },
   {
    "date": "2026-10-09",
@@ -365,9 +456,9 @@
    "spy": "773.93",
    "tranche1": "90.0",
    "note": "A high-ROIC brand with net cash and a new CEO, but US sales are shrinking, earnings are falling and TTM EPS is flattered; wait for a lower price or proof the pr",
-   "age_days": 57,
-   "return": 0.1066,
-   "excess": 0.1658
+   "age_days": 65,
+   "return": 0.0324,
+   "excess": 0.1211
   }
  ]
 }

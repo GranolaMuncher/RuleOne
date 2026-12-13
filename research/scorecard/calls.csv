@@ -25,3 +25,10 @@ date,agent,ticker,verdict,price,spy,tranche1,note
 2026-11-11,radar,SMCI,PROBLEM,21.65,689.81,,"10-Q trigger stands (OCF negative, debt); -9% in 5 days"
 2026-11-10,radar,SMCI,PROBLEM,21.65,689.81,,"10-Q trigger stands (OCF negative, debt); +6% on CEO outlook talk"
 2026-11-21,radar,NRDS,PROBLEM,7.14,689.81,,Stays PROBLEM until 10-Q read; target cut 17%
+2026-12-13,rulers,ADBE,AVOID,207.89,705.29,165.0,"Adobe's 9 Dec guide (FY27 ending-ARR growth ~3%, Creative Cloud revenue ~flat) breaks the 'ARR grows 8-10%' leg of the thesis, so the story has changed; the cas"
+2026-12-12,radar,ADBE,PROBLEM,207.89,705.29,,trigger: FY27 ARR growth guided ~3%; carried from Dec 11
+2026-12-11,radar,ADBE,PROBLEM,207.89,705.29,,trigger: FY27 ARR growth guided to ~3% (FY26 9.5%)
+2026-12-11,radar,NVDA,PROBLEM,127.53,705.29,,"Late 10-Q, control weaknesses, export probe still open"
+2026-12-10,radar,NVDA,PROBLEM,127.53,705.29,,"Late 10-Q, control weaknesses, export-control probe, possible fines"
+2026-12-12,radar,SMCI,PROBLEM,21.58,705.29,,Down 17% in 5 days on export probes and AI-server selloff
+2026-12-08,radar,SMCI,PROBLEM,21.58,705.29,,trigger: Taiwan probes AI server shipments to China; stock -11%
