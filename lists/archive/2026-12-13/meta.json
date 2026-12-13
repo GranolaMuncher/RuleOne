@@ -1,0 +1,22 @@
+{
+  "run_date": "2026-12-13",
+  "generated_utc": "2026-12-13T03:05:45.209011+00:00",
+  "universe": 5742,
+  "with_data": 4549,
+  "stage1": 276,
+  "valued": 269,
+  "price_date": "2026-12-11",
+  "params": {
+    "min_score": 0.6,
+    "min_revenue": 50000000.0,
+    "min_mcap": 300000000.0,
+    "limit": 0,
+    "tickers": "",
+    "no_events": false,
+    "first_year": 2012,
+    "no_universe": false
+  },
+  "quarantined": 0,
+  "universe_rows": 5742,
+  "universe_priced": 5742
+}
