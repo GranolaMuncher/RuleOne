@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-05",
-  "summary": "Seventeen dossiers exist and none is a buy: fourteen WATCH, SMCI AVOID, OPFI and QFIN TOO HARD. CARG is the only dossier name under its tranche 1 and its story is still open. The Professor's KNSL major is unchanged for a second week, and Radar has no PROBLEM.",
-  "decisions": [
-    {"ticker": "CARG", "question": "Wait for the 10-Q read before any tranche 1 at $34?", "why": "Price $32.64 is under tranche 1, but users are down 5%, Q4 growth is slowing and event checks 1-2 fail.", "link": "/rulers/CARG/"},
-    {"ticker": "ADBE", "question": "Wait for Q4 results before any tranche 1 at $190?", "why": "Price $218.60 is 15% above tranche 1; new CEO, interim CFO, and the report date (9 or 22 Dec) is unresolved.", "link": "/rulers/ADBE/"},
-    {"ticker": "INTU", "question": "Wait for the Q2 FY27 growth figure before reading the guide cut as a non-event?", "why": "The cut is all Credit Karma, but the Q2 guide of 6-7% is near the <6% sell trigger. Price $272 vs tranche 1 $192.", "link": "/rulers/INTU/"},
-    {"ticker": "KNSL", "question": "If you hold it, keep holding above $285 until the analyst resets tranche 1?", "why": "Professor major open two weeks: tranche 1 $160 is above the $110 rule Sticker. Price $411; trim only above Sticker with a better home.", "link": "/rulers/KNSL/"},
-    {"ticker": "BLBD", "question": "Hold off until a dossier shows why FY27 is an investment year and whether it needs debt?", "why": "Screen BUY after a 26% one-day fall; checks 3-5 unanswered and the cash-not-real flag stands.", "link": "/radar/"}
-  ],
-  "actions": [
-    {"ticker": "CARG", "action": "review story", "reason": "4% under tranche 1 but traffic is falling and the 10-Q is unread."},
-    {"ticker": "ADBE", "action": "review story", "reason": "15% above tranche 1; Q4 results and CEO handover decide it."},
-    {"ticker": "INTU", "action": "review story", "reason": "Guide cut to 8-9%, no trigger tripped; still above an 8%-growth Sticker."},
-    {"ticker": "KNSL", "action": "pass", "reason": "$411 vs tranche 1 $160; Professor major open for a second week."},
-    {"ticker": "BLBD", "action": "review story", "reason": "Fell 26% on FY27 outlook; cause and debt unconfirmed. Added to watchlist."}
-  ]
+ "date": "2026-12-13",
+ "summary": "No dossier is a buy: ADBE moved to AVOID after its guide cut, and SMCI and NVDA carry integrity problems on Radar. CARG is the only dossier name under tranche 1 ($33.48 vs $34) and its traffic question is open. The Professor found no majors, but seven dossiers still quote stale prices.",
+ "decisions": [
+  {"ticker": "ADBE", "question": "Pass on ADBE until ARR growth of ~3% is shown to be a floor?", "why": "9 Dec guide tripped the guidance-cut trigger; screen still says BUY at $207.89 but its Sticker uses old growth.", "link": "/rulers/ADBE/"},
+  {"ticker": "CARG", "question": "Start tranche 1 at $34, or wait for the next 10-Q on traffic?", "why": "Price $33.48 is under tranche 1, but users are down 5% and event checks 1-2 fail.", "link": "/rulers/CARG/"},
+  {"ticker": "NTES", "question": "Act at tranche 1 ($98) after a refresh, or wait for a second quarter?", "why": "Price $99.85 is about at tranche 1 after a soft Q3; dossier is stale (2026-11-21); earnings 23 Dec.", "link": "/rulers/NTES/"},
+  {"ticker": "BLBD", "question": "Have the analyst write a full dossier on BLBD now?", "why": "BUY* after a ~30% drop on the FY27 guide; EBITDA figures conflict and debt funding is unchecked.", "link": "/radar/"},
+  {"ticker": "ORCL", "question": "Drop ORCL and MU from your buy list as screen artefacts?", "why": "Prices ($97 and $757) are far above Sticker ($33 and $151); ORCL's build-out is debt-funded.", "link": "/rulers/ORCL/"}
+ ],
+ "actions": [
+  {"ticker": "ADBE", "action": "review story", "reason": "FY27 ARR guide ~3% broke the thesis; AVOID, ladder suspended"},
+  {"ticker": "CARG", "action": "review story", "reason": "2% under tranche 1 but traffic down and event checks 1-2 fail"},
+  {"ticker": "INTU", "action": "review story", "reason": "$277 vs tranche 1 $192; Q2 guide near the <6% sell trigger"},
+  {"ticker": "LULU", "action": "hold", "reason": "$95.68 level with cash-flow values; margin below the 54% floor"},
+  {"ticker": "BLBD", "action": "review story", "reason": "~30% drop on FY27 guide; cause and debt funding unconfirmed"}
+ ]
 }

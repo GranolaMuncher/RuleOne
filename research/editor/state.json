@@ -1,8 +1,7 @@
 {
- "date": "2026-12-05",
+ "date": "2026-12-13",
  "verdicts": {
   "ACGL": "WATCH",
-  "ADBE": "WATCH",
   "AX": "WATCH",
   "BRBR": "WATCH",
   "CARG": "WATCH",
@@ -15,9 +14,10 @@
   "NTES": "WATCH",
   "PGR": "WATCH",
   "TTD": "WATCH",
+  "ADBE": "AVOID",
   "SMCI": "AVOID",
   "OPFI": "TOO HARD",
   "QFIN": "TOO HARD"
  },
- "brief": "reports/weekly/2026-12-05_brief.md"
+ "brief": "reports/weekly/2026-12-13_brief.md"
 }
