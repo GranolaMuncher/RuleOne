@@ -1,94 +1,92 @@
 ---
 ticker: ADBE
 name: "Adobe Inc."
-verdict: WATCH
-confidence: 3
-entry: [190, 165, 145]
-trim: 330
-updated: 2026-12-05
-price_at_update: 218.60
-summary: "A high-ROIC software franchise at ~9x non-GAAP earnings, but generative-AI disruption, a CEO handover (1 Dec) and an interim CFO leave the story unproven; the price ($218.60) is 15% above tranche 1 ($190); Q4 results are due 9 Dec."
+verdict: AVOID
+confidence: 2
+entry: [165, 145, 125]
+trim: 265
+updated: 2026-12-13
+price_at_update: 207.89
+summary: "Adobe's 9 Dec guide (FY27 ending-ARR growth ~3%, Creative Cloud revenue ~flat) breaks the 'ARR grows 8-10%' leg of the thesis, so the story has changed; the cash prices are still near the price ($207.89) but I would not buy until the new growth rate is shown to be a floor."
 ---
 # ADBE · Adobe Inc.
 
-> **Verdict: WATCH** (confidence 3/5) · price $218.60 on 2026-12-04 · tranches $190 / $165 / $145 · trim above $330
-> Adobe still looks like a wonderful business (ROIC ~40%, cash conversion 1.45, debt 0.6 years of FCF) at ~13x GAAP and ~9.6x non-GAAP earnings. The stock bounced 8% this week ($217.71 to $234.79, 35% off the high) and I found no company news behind it; last week's fall and this week's bounce both look like sector and rate moves, which are price, not value (METHOD 7). The price is 24% above tranche 1 ($190), 24% above the 9% Sticker (~$189), 12% above the flat-FCF Payback (~$210), 2% above the 10% Sticker (~$230) and 9% below the SBC-adjusted Ten Cap (~$259). The corrected methods still straddle the price, so there is no margin of safety yet. The screen's Sticker ($537) and Payback ($415) assume 15% growth and I still do not accept them. The open questions are unchanged: whether generative AI turns a toll bridge into a commodity, the CEO handover on 1 Dec and the Q4 print (screen estimate ~22 Dec; one calendar says 9 Dec, unconfirmed). Research, not advice.
+> **Verdict: AVOID** (confidence 2/5; was WATCH 3/5) · price $207.89 on 2026-12-11 · tranches $165 / $145 / $125 (suspended, see Reduce basis) · trim above $265
+> Adobe reported Q4 FY26 on 9 Dec and guided FY27 ending-ARR growth to about 3% (FY26: 9.5%, below the 10.2% target management had repeated on three calls), with Creative Cloud revenue roughly flat after +9% [14][15]. That trips the sell trigger I wrote ("a guidance cut within 12 months of the new CEO") and breaks must-stay-true 1 (ARR growth of 8–10%). The business is still very profitable (FY26 operating cash flow $10.45B, ROIC ~40%, debt about 0.6 years of FCF) and the price is only ~11x GAAP EPS, but a changed story is not an event (METHOD 7, 9; LESSONS "when the story changes, sell, even at a loss"). I do not claim the franchise is dead; I say the one thing I needed to be true is no longer shown, and it is cheaper to wait for evidence than to guess. Research, not advice.
 
 ## R · Radar
-- Screen: status BUY, tier B, 3 of 3 methods agree on the screen's numbers (price/Sticker 0.44), Big Five 11/15. Down 35% from the 52-week high (price $234.79 on 2026-11-27; it was $217.71 a week earlier and $243.08 two weeks earlier). The screen flags SBC at 19% of operating cash flow (consistent with my SBC-adjusted Ten Cap). The screen still shows BUY and 3 methods agreeing on 15% growth; I do not accept that (Numbers). Why selected: on the watchlist.
-- Radar (2026-10-09): WATCH. Unconfirmed reports that Adobe's PERM green-card cases are on hold (only Cloudera's suspension is confirmed). A hiring and regulatory issue, not a moat breach [5].
-- **Street:** 33 analysts, rating 2.97/5 (4 strong buy / 5 buy / 23 hold / 6 sell / 1 strong sell), targets $140 / $266.91 / $373 (as of 2026-11-28; mean $267, down from $272 in October; the low fell from $195 to $140 on 3 Nov; no new actions in the data this week). Earlier: Citi Sell, target $207 (4 Nov); Wells Fargo Underweight $225 (12 Oct); HSBC Hold $267 (13 Oct) [6][7][10]. Signal: contrarian. The price is 12% below the mean target; the mean is a 12-month opinion, not a value (METHOD 6), and I raise no price because of it. It is also half the screen's Sticker ($537), so the street does not support 15% growth; its EPS growth is +16.9% this year and +12.0% next, above my 9–10% windage, so my rate is under the ceiling. Fear: AI disruption of seats and pricing, FY27 growth under a new CEO, and small-business weakness [6][7][10]. Crowding: no; the street is cautious and the price is below the 10% Sticker.
-- Radar 2026-11-21: WATCH (-9% in five days, software AI fears, no company news); 2026-11-28: NOISE (Black Friday forecasts and an analyst note only). Radar 2026-11-05 to 11-10: WATCH. Citi's Sell call, then a Disney multi-year AI alliance (10 Nov); Radar reads the downgrades as fear, not a story change (InvestED 249), and no sell trigger is hit. No dossier trigger has been touched.
-- Gurus: none in the 13F data (13F lag ~4 months).
-- Next report ~2026-12-22 on the screen's estimate (a calendar site says 9 Dec; unconfirmed); the new CEO Anil Chakravarthy starts 1 Dec, per Adobe's own announcement [12]. InvestED 275/429 (check whether the story has changed) and 414 (verify AI research) apply here: Citi's reason is a secondary summary and I have not verified it.
-
-- **Update 2026-12-05:** price $218.60 on 2026-12-04 (-7% in a week, 40% off the high), 15% above tranche 1 ($190). **Q4 and FY26 results are confirmed for Wednesday 9 December after the close** (call 2:00pm PT) [13]; the screen's 22 Dec estimate was wrong, so the open date question is closed. Anil Chakravarthy became CEO on 1 Dec (Adobe's release [12]). Radar logged an 8-K/A under Item 5.02 on 2 Dec whose contents I have not read, so I make no claim about it. I found no company news behind this week's fall (a web search returned only older articles), so I treat it as price, not value. Street: mean $264.64 (was $266.91), 33 analysts, low $140, high $373, no new actions; signal contrarian. Radar 2 and 3 Dec: WATCH, no sell trigger touched (the 'guidance cut within 12 months of the new CEO' trigger is untested until the 9 Dec guide).
+- Screen (2026-12-13): status BUY, tier B, 3 of 3 methods agree on the screen's 15% growth (price/Sticker 0.39), Big Five 11/15, marker score 0.9, drawdown −42% from the 52-week high, SBC 19% of operating cash flow. I do not accept the screen's Sticker ($537) or Payback ($415): they grow 15% a year against a ~3% ARR guide. Why selected: on the watchlist.
+- Radar 11–12 Dec: **PROBLEM**. The dossier trigger (guidance cut within 12 months of the new CEO) tripped on the FY27 ARR guide of ~3% [15]. Radar also noted a well-known contrarian investor buying; that is context, not a reason (the 13F data here shows no guru holders, and 13F lags ~4 months).
+- **Street:** 33 analysts, rating 3.03/5 (4 strong buy / 4 buy / 24 hold / 6 sell / 1 strong sell), targets $140 / $233.03 mean / $360 (median $220), as of 2026-12-13. The mean fell from $264.64 (3 Dec) to $233.03 after the print; the high fell from $373 to $360. No named up/downgrades are in the data. Signal: contrarian. The mean is 12% above the price and 12% below the highest cash price I trust (the Ten Cap after stock pay, ~$265); it is a 12-month opinion, not a value, and I raise nothing because of it (METHOD 6). Street EPS growth (+14.3% this year, +10.2% next) is a pre-print figure and probably stale; Adobe's own FY27 non-GAAP EPS guide ($28.00–28.20, +14%) rests on ~8.5% fewer shares, so underlying earnings growth is nearer 5%. The street's growth is a ceiling, and my growth is below it. What the street fears is the thing the guide just confirmed: fewer individual sign-ups and smaller enterprise expansions [14][15].
+- Next: the FY26 10-K (usually mid-January) for SBC, seat or subscriber disclosure and the new segment wording; Q1 FY27 report (~March). The 8-K/A (Item 5.02, 2 Dec) remains unread; I make no claim about it.
 
 ## U · Understand
 - **The business in one sentence:** Adobe sells subscription software that creative, marketing and document workers use to make, edit, sign and manage digital content.
-- Money: the FY26 revenue guide is $26.6B [1]. Adobe now reports two customer groups: Creative & Marketing Professionals ~$18.3B (~69%) and Business Professionals & Consumers ~$7.5B (~28%). Products: Photoshop, Illustrator and Premiere in Creative Cloud, Acrobat and Document Cloud, Experience Cloud for marketing (product list from general knowledge; 10-K not re-read this run [2]). Ending ARR $27.5B [1]. Hook: file formats, workflows, team libraries and trained users.
+- Money: FY26 revenue $26.64B (+12%); FY27 guide $27.9–28.1B including an extra week worth ~$520M (53-week year), so the like-for-like guide is about +3% [14][15]. Ending ARR $28.10B (+9.5%). Adobe reports two customer groups: Creative & Marketing Professionals (~69% of FY26 guide) and Business Professionals & Consumers (~28%), both from the earlier dossier. Management says businesses are over two-thirds of the book of business and grew double digits [16]. Products: Photoshop, Illustrator, Premiere (Creative Cloud), Acrobat (Document Cloud), Experience Cloud (list from general knowledge). Hook: file formats, workflows, team libraries and trained users.
 - Rivals: Canva, Figma, Microsoft and Google office suites, AI-native tools (OpenAI, Midjourney) [3].
-- Weather: the trend is generative AI, which could cut paid seats or lower the price of creation. Management says AI-first ARR grew >150% [1]. No major customer concentration found. The hiring/visa item is minor.
-- **Circle of competence: 3/5.** I understand the subscription economics. Still to learn: how much ARR is exposed to AI substitution, seat-count trends, net new ARR by cohort, and stock-based compensation (not confirmed this run).
+- Weather: the trend is generative AI. The guide says the damage is showing up at the top of the funnel: fewer individual sign-ups from "changes in top of funnel traffic and weaker conversion", and enterprises scrutinising software spend and signing smaller, shorter contracts [15][16]. Creative freemium monthly active users grew over 70%, but conversion to paid is slow [16]. AI-first revenue tripled to over $450M and is guided above $850M, which is small against $26.6B [15].
+- **Circle of competence: 3/5.** I understand the subscription economics. I cannot judge how much AI substitutes for a Creative seat; that is the technology I cannot verify (LESSONS: "trusting managers on technology you can't judge").
 
 ## L · Love (moat and management)
-- **Moat:** switching costs and ecosystem (file formats, workflows, trained users), plus brand and the PDF standard. Statement: professionals cannot easily leave a toolset their teams and files depend on. Replication test: a rival with Adobe's market cap could build a tool, but not the installed base. Disappears test: the creative industry would notice. Pricing power: ROIC rose from 13% (2016) to 40% (2025) and revenue grew 13% with no sign of margin loss. A brand isn't automatically a moat (METHOD 3); the open test is whether AI makes the *output* cheap enough that the tool matters less.
-- **Management:** buybacks are heavy: ~9.5M shares for $2.23B in Q3 (average ~$235) [1]; shares fell from 507M (2015) to 427M (2025). Buying below value is good; at ~$235 average the Q3 buys were above the 9% Sticker ($189) but near the 10% case, so they were fair, not cheap. FY25 repurchases were $11.28B [8]; a new $25B authorisation was announced in April 2026 [9]. Debt $6.4B = 0.6 years of FCF, well inside METHOD 4. Cash conversion 1.45. Leadership: CEO Narayen (18 years) hands over to Anil Chakravarthy on 1 December and becomes executive chair; CFO Dan Durn left in June and Steve Day is interim [3][4]. The new CEO's name rests on one secondary source: verify it in the 8-K. SBC: the FY25 10-K equity statement shows $1,833M for FY24 (read this run), so the aggregator FY25 figure of ~$1.94B is plausible, but the FY25 line itself is still unconfirmed. Proxy incentives: not read this run. Insider activity: not found.
+- **Moat:** switching costs and ecosystem (formats, workflows, trained users), plus the PDF standard. Replication test: a rival with Adobe's market cap could build a tool, not the installed base. Disappears test: the creative industry would notice. Pricing power: ROIC rose from 13% (2016) to ~40% (2025) with stable margins, a back-window fact (METHOD 3). What is new is the forward evidence: if the moat were intact, individual sign-up and conversion would not be falling while the free tier grows 70%. That is the first sign that part of the moat (the individual and small-team creator) is eroding, while the business and document side holds. A brand isn't automatically a moat (METHOD 3).
+- **Management:** heavy buybacks: FY26 ~34.2M shares; Q4 ~8.2M for $2.02B (~$246 average); diluted shares 399M for FY26, 388M in Q4, guided ~365M for FY27 [14]. Buying at ~$246 was above every growth-adjusted value I computed in November ($189 Sticker at 9%), and they now sit well above the price, so the record is "bought, on average, above value" (METHOD 4). Debt $6.09B ($1.35B current), cash and short-term investments $5.95B, so net debt is about $0.14B on the release [14]; the screen's $2.0B excludes short-term investments. Total debt is ~0.6 years of FCF. Cash conversion 1.45 on the screen, which adds stock pay back. Stock-based and deferred compensation: $2.12B in FY26 (non-GAAP reconciliation) [14]; this replaces the aggregator figure of ~$1.94B. Candour: management reaffirmed 10.2% ARR growth on three calls and then missed it, and is now "de-emphasizing ARR as a quarterly metric" [15]; I read that as a reason to trust the stated guide less, not more. CEO Anil Chakravarthy started 1 Dec; the CFO seat is still interim (Steve Day). Proxy incentives: not read. Insider activity: not found.
 - **Values:** nothing found that the owner would veto. AI-training and copyright disputes: not researched.
-- Would I buy the whole company at this price? **Tentatively yes, on price alone**: ~$94.6B market cap plus $2.0B net debt (~$96.6B) for ~$10.6B of FCF (about 9.1x) is a good price if the franchise survives. That "if" is why the verdict is WATCH, and why event check 6 below stays "?" rather than a yes.
+- Would I buy the whole company at this price? **On the numbers yes; on the story I cannot say.** ~$80.7B market cap (388M shares) plus ~$0.1–2.0B net debt for ~$10.3B of FCF (~$8.2B after stock pay) is about 8–10x. That is a fair price for a flat business and a bargain for a growing one, but whether the business is flat or shrinking is exactly what I cannot show.
 
 ## E · Event
-- What happened: shares fell from ~$370 (52-week high) to a low near $190 in July on AI-disruption fear, the CEO succession announcement (March) and the CFO exit (June) [3][4]. Q3 (10 Sep) beat slightly and raised the full-year guide; the Q4 revenue guide was in line to slightly below consensus [1].
+- What happened: shares fell from a ~$370 high to ~$190 in July on AI fear, the CEO succession (March) and the CFO exit (June), bounced, then fell again. On 9 Dec Adobe beat Q4 (revenue $6.87B +11%, non-GAAP EPS $6.38 vs $6.33 expected) but ending ARR grew 9.5%, short of the 10.2% target, and the FY27 outlook (revenue $27.9–28.1B against ~$29.05B consensus; ending ARR growth ~3%; Creative Cloud ~flat) was far below the street's ~8% ARR growth [14][15]. The stock fell ~5.7% on the day and further after hours; it ended the week at $207.89, −42% from the high.
 - Event checks (METHOD 7):
-  1. Known: ✔ AI fear plus leadership change.
+  1. Known: ✔ weak individual acquisition and enterprise expansion, plus AI fear.
   2. Easy to find: ✔ in every headline.
-  3. Needs at least a year: ✔ AI monetisation is a multi-year proof.
-  4. Resolves within ~3 years: ? Whether AI expands or erodes seats may take longer to show.
-  5. No new debt needed: ✔ debt is 0.6 years of FCF.
-  6. You would own it for life: ? Likely, but it depends on the AI answer.
-- Since the last version: Citi's Sell call (4 Nov) adds a named fear (FY27 growth and a Creative strategy change under the new CEO). No filing or number has changed; it is a datapoint for the 1 Dec handover and the Q4 print, not a verdict change.
-- **Event or problem?** Closer to a *possible changed story* than a one-time event: the fear is structural, not a one-off fix. Last week's 10% fall looked like sector and rate pressure (software names fell together on 17 Nov [11]) and this week's 8% bounce has no news either; both are price, not value. The numbers (13% growth, rising ARR) show no damage yet, so I do not call it AVOID. It is 35% off the high, so not a cheap-at-a-record value trap.
+  3. Needs at least a year: ✔ FY27 is a full year of the guide.
+  4. Resolves within ~3 years: ? Management says it wants to "stabilize the core creative business"; no date or metric for stabilisation is given.
+  5. No new debt needed: ✔ debt is ~0.6 years of FCF and the buyback is funded from cash flow.
+  6. You would own it for life: ✘ for now. I had "?" here. The guide moved a leg of the thesis from "probably" to "unproven", and I can't give three independent reasons for ownership for life.
+- **Event or problem?** A **changed story**, not a one-time event. Net new ARR in FY26 was about $2.4B (derived: ARR $28.10B at +9.5% implies ~$25.66B a year earlier); a 3% FY27 guide implies about $0.8B, roughly a two-thirds drop. A fear that management confirms and extends by a year is no longer fear alone. It is also −42% off the high, so not cheap at a record. It is not a value trap yet either: the numbers (FCF, ROIC) show no damage. That is why I say AVOID with a re-open condition, not "worthless".
 
 ## R · Reduce basis (tranches only, no options)
 | Tranche | Price | Basis | Status |
 |---|---|---|---|
-| 1 | $190 | = the 9% Sticker ($189), and below flat-FCF Payback ($210) and the SBC-adjusted Ten Cap ($259), so all three corrected methods sit at or above it (LESSONS 2026-10-31: tranche 1 must not exceed the rule Sticker) | Not triggered (price $218.60, 15% above) |
-| 2 | $165 | ~9x GAAP EPS of $17.91, midway to tranche 3 | Not triggered |
-| 3 | $145 | ≈ 8x GAAP EPS of $17.91; room for an AI-erosion case | Not triggered |
+| 1 | $165 | Payback on flat FCF after stock pay (~$168: 8 × ($10.27B − $2.12B) ÷ 388M) and, separately, the Ten Cap after stock pay (~$265). Two corrected methods are at or above it. The rule Sticker is not (see Numbers), so I do not rely on it | **Suspended**: price $207.89 is 26% above; buy nothing until the re-open conditions are met |
+| 2 | $145 | ~8x GAAP EPS of $18.27; leaves room if FCF falls | Suspended |
+| 3 | $125 | ~7x FY26 GAAP EPS; the price if Creative revenue shrinks and Business and Document hold | Suspended |
 
-The default `tranche_plan` was $415 / $307 / $269, all triggered. I moved them down because (a) the $415 Payback assumes 15% FCF growth for 8 years, (b) the Ten Cap adds back stock compensation (FY25 ~$1.94B, a third-party figure; subtracting it gives ~$259), (c) the story risk is unresolved. Following LESSONS 2026-10-17, tranche 1 is anchored to the lower-rate figures (the 9% Sticker and flat-FCF Payback), not the 10% case. Equal dollar tranches, set in advance; keep dry powder for a further ~50% fall. **Stop buying above $190. Trim above $330** (Sticker at an optimistic 12% growth; deliberately far above the ladder, and I would not trim a rare compounder just for that).
+The earlier plan ($190 / $165 / $145) rested on a 9% Sticker that assumed ARR growth near 10%. The guide removes that input, so I have lowered each rung to the cash-based values and suspended the ladder. **Re-open conditions (all measurable):** (a) the Q1 FY27 print shows ending-ARR growth at or above the ~3% guide (i.e. the guide is a floor, not a start of decline); (b) Creative Cloud revenue is flat or better; (c) the 10-K gives enough disclosure (subscribers or seats) to see the individual-customer trend. Even then, buy only at or below tranche 1. **Stop-buying level: $165. Trim level: $265** (the Ten Cap after stock pay; I do not set it at a 15% Sticker). Keep dry powder for a further ~50% fall (METHOD 8). The default `tranche_plan` ($415 / $307 / $269, all triggered) is rejected for the same reason as before: it grows cash flow 15% a year.
 
 ## S · Story
-- **Thesis:** Adobe's creative and document software is embedded in how professionals work. AI makes the tools more useful and adds revenue (AI-first ARR), while buybacks shrink the share count 2–4% a year. At ~10x non-GAAP earnings the market prices in decline; even modest growth gives a satisfactory return.
-- **Three things that must stay true:** (1) ARR keeps growing ≥8–10% (FY26 ending-ARR growth guide 10.2% [1]); (2) ROIC stays above ~25%; (3) AI features are monetised rather than given away.
-- **Inversion:** AI agents generate finished assets from text, so fewer professionals need Photoshop-class seats, Canva and Figma take the low end, and price per seat falls; a new CEO and an interim CFO add execution risk. Rebuttal: 13% growth and AI-first ARR >150% so far, and the installed base buys workflow, not just output. Concession: this is a back-window argument (METHOD 3) and cannot rule out a later break.
-- **Sell triggers:** ending-ARR growth below 6% for two consecutive fiscal years, or net new ARR down year on year for four straight quarters (it already fell ~36–38% in Q3 FY26, so Q4 is the second data point); ROIC below 15% for two years; net debt above 3x FCF; a guidance cut within 12 months of the new CEO starting (1 Dec 2026); disclosed seat counts declining.
+- **Thesis (as it stood):** Adobe's creative and document tools are embedded in how professionals work; AI adds revenue; buybacks shrink the share count 2–4% a year. **Thesis now:** a cash-rich, high-margin software franchise whose top-line growth has slowed to ~3% and whose repair depends on AI products (revenue >$850M guided) offsetting a weaker individual-creator funnel. At ~$208 the price pays you if cash flow merely holds, but the thesis I wrote needed growth.
+- **Three things that must stay true (revised):** (1) ending-ARR growth stays at or above ~3% and does not turn negative; (2) Business Professionals and Document revenue keep growing at double digits while Creative stabilises; (3) FCF after stock pay stays above ~$8B (the Payback anchor).
+- **Inversion:** AI agents produce finished assets from text, individual sign-ups keep falling, free-tier users do not convert, enterprises shrink contracts, and the 3% becomes 0% and then negative; buybacks then retire shares at a falling multiple of falling cash flow. Rebuttal: 70% growth in freemium users, AI-first revenue growing 2x, ~$10B of FCF, a 45% non-GAAP margin target and ~0.6 years of debt. Concession: these are not offsets in the same units; the guide shows the funnel is weaker today, and the AI revenue is ~2–3% of the total.
+- **Sell triggers (for a holder; status):** ending-ARR growth below 6% for two consecutive fiscal years (**FY26 9.5% / FY27 guide ~3%: half met**); net new ARR down year on year for four straight quarters (not disclosed quarterly now); ROIC below 15% for two years (not tripped); net debt above 3x FCF (not tripped); **a guidance cut within 12 months of the new CEO starting (tripped 9 Dec)**; Creative Cloud revenue declines in FY27.
 
 ## Markers
 Screen marker score 0.9 (9 of 10).
-- ✔ roic_consistent: ROIC ≥10% every year since 2016 (10-yr avg 24.9%). Confirmed.
-- ✔ roic_not_falling: 3-yr average is 128% of the 10-yr average. Confirmed, but it is a back-window number (METHOD 3).
-- ✘ growth_coherent: sales, net income and OCF growth spread is 10.1 points, just over the limit. Net income grew faster than sales because margins widened; not a warning on its own.
-- ✔ margin_stable: spread 1.3 points. Confirmed; pricing power not yet tested by a price cut from AI rivals.
-- ✔ fcf_margin: 40.8%. Confirmed.
-- ✔ cash_real: 1.45x. Override caution: owner earnings add back stock compensation, so true cash conversion is lower (SBC amount not confirmed).
-- ✔ low_debt: 0.6 years of FCF. Confirmed.
-- ✔ no_dilution: shares −2.5%/yr. Confirmed; buybacks are doing the work.
-- ✔ predictable: revenue rose every year. Confirmed.
+- ✔ roic_consistent: ROIC ≥10% every year since 2016 (10-yr avg 24.9%). Confirmed (back window).
+- ✔ roic_not_falling: 3-yr average is 128% of the 10-yr average. Confirmed, but it can't see the guide (METHOD 3).
+- ✘ growth_coherent: sales, net income and OCF growth spread is 10.1 points, just over the limit. Net income grew faster because margins widened. After the guide, sales growth falls to ~3% while buybacks lift EPS, so the lines will diverge more; I now read this as a real warning.
+- ✔ margin_stable: spread 1.3 points. Confirmed on the screen's measure; GAAP operating margin was 35.2% in Q4 vs 36.5% a year ago [16], a small slip and not yet a pricing-power break.
+- ✔ fcf_margin: 40.8%. Confirmed (FY26 ~$10.3B on $26.64B revenue is about 39%).
+- ✔ cash_real: 1.45x. Override caution: owner earnings add back $2.12B of stock pay, so true cash conversion is lower (about 1.2x after it).
+- ✔ low_debt: 0.6 years of FCF. Confirmed ($6.09B debt on the release).
+- ✔ no_dilution: shares −2.5%/yr (399M FY26 average to ~365M guided). Confirmed; buybacks are doing the work, at prices above my value.
+- ✔ predictable: revenue rose every year. Confirmed. The FY27 guide of +5% (+3% ex extra week) is still positive.
 - ✔ recession_tested: 2020 ROIC 24%. Confirmed.
 
 ## Numbers
+All price levels per share on ~388M diluted shares (Q4 FY26 release [14]); the screen's market cap uses ~403M.
 | Item | Screen | Corrected / note |
 |---|---|---|
-| Sticker | $537.30 (15% growth, future P/E 30) | **~$230**: 17.91 × 1.10^10 × P/E 20 ÷ 1.15^10 = 17.91 × 2.594 × 20 ÷ 4.046. At 12% it is ~$330. EPS growth 5y is 9.1%, ARR guide 10.2%, revenue 13%, street EPS growth 17% (CY) / 12% (NY). At exactly 9% (P/E 18) it is ~$189, so the 10% base is the middle case. |
-| MOS price | $268.65 | ~$115 (10% growth) |
-| Payback (8 yrs FCF) | $415.00 (implies 15% FCF growth) | $210 flat FCF; $302 at 8%; $331 at 10% (FCF $10.59B, ~403M shares) |
-| Ten Cap | $307.49 | Screen: ($12.59B × 10 − $2.0B net debt) ÷ ~403M shares. Owner earnings add back stock compensation. FY25 SBC is ~$1.94B (aggregators; not read in the 10-K text), which removes ~$48 per share: **~$259**. |
-| Windage growth | 15% | 9% base (5y EPS 9.1%), 10% case (ARR guide 10.2%): below history (sales 13–17%, EPS 9–30%) given AI risk |
-| P/E | 13.1 TTM vs 10-yr median 45.3 | ~9.6x the FY26 non-GAAP EPS guide of $24.45–24.50 [1] |
-| Owner earnings / net debt / cash conversion | $12.59B / $2.0B / 1.45 | Net debt = debt $6.4B less cash $4.4B |
+| Sticker | $537.30 (15% growth, P/E 30) | The method needs a growth input and I no longer have a trustworthy one. On FY26 GAAP EPS $18.27: at 9% (P/E 18) ~$192, at 5% (P/E 10) ~$74, at the guide's ~3% (P/E floor 8) ~$48. The lower-of-two rule gives ~$48–74, far below the price. EPS grows faster than the business because of buybacks, so I treat the Sticker as the pessimistic lens and rely on the cash methods. |
+| MOS price | $268.65 | Half of the Sticker at 5% growth: ~$37 (not a usable anchor) |
+| Payback (8 yrs FCF) | $415.00 | $212 on flat FCF ($10.27B, OCF $10.45B less ~$0.18B capex, an estimate based on FY25 capex); **~$168 after stock pay** ($8.15B). $415 assumes 15% FCF growth. |
+| Ten Cap | $307.49 | Screen owner earnings $12.59B (TTM to Q3) less FY26 SBC $2.12B = ~$10.47B; ×10, less net debt of $0.14B (release) or $2.0B (screen), over 388M shares: **~$265–270** |
+| Windage growth | 15% | ~3–5%: the ARR guide and the like-for-like revenue guide; the street's +10–14% EPS growth is buyback-driven |
+| P/E | 11.6 TTM (screen) vs 10-yr median 47.5 | 11.4x FY26 GAAP EPS $18.27; 8.5x FY26 non-GAAP EPS $24.52; 7.4x FY27 non-GAAP guide $28.10 |
+| Owner earnings / net debt / cash conversion | $12.59B / $2.0B / 1.45 | After stock pay ~$10.5B; net debt ~$0.1B on the release (includes $1.22B short-term investments) |
 
-Big Five (screen): ROIC 10y 24.9%, 5y 29.8%; sales growth 10y 17.4%, 5y 13.1%; EPS 10y 29.7%, 5y 9.1%; OCF 10y 21.2%, 5y 11.9%. **BVPS growth 5y is −0.1%** because buybacks shrink equity; it fails the BVPS test without implying weakness.
+Triangulation: the two cash methods after stock pay ($168 and ~$265) straddle the price ($208), and the Sticker is far below. The gap is the assumption that matters: the Ten Cap needs only "the business will be bigger", the Payback pays for 8 years of flat FCF, and the Sticker needs real growth. A 3% grower is borderline on the first, fair on the second and poor on the third. That is why I stay out until growth is shown.
+
+Big Five (screen): ROIC 10y 24.9%, 5y 29.8%; sales growth 10y 17.4%, 5y 13.1%; EPS 10y 29.7%, 5y 9.1%; OCF 10y 21.2%, 5y 11.9%. BVPS growth 5y −0.1% because buybacks shrink equity.
 
 | FY | Revenue $B | EPS | OCF $B | FCF $B | ROIC |
 |---|---|---|---|---|---|
@@ -102,26 +100,30 @@ Big Five (screen): ROIC 10y 24.9%, 5y 29.8%; sales growth 10y 17.4%, 5y 13.1%; E
 | 2023 | 19.41 | 11.82 | 7.30 | 6.94 | 26.4% |
 | 2024 | 21.51 | 12.36 | 8.06 | 7.87 | 29.7% |
 | 2025 | 23.77 | 16.70 | 10.03 | 9.85 | 39.9% |
+| 2026 (release) | 26.64 | 18.27 | 10.45 | ~10.3 (est.) | n/a yet |
 
-Deep dive model (`reports/model/ADBE.md`): a 10-year DCF at 10.5% WACC gives **$339/share** (perpetuity, 3% terminal growth) to **$398** (14x EBITDA exit); the sensitivity grid runs $283–$434. It assumes revenue growth fading from 10% to 4%. It supports value near my trim level but does not test an AI-erosion case.
+Deep dive model (`reports/model/ADBE.md`): 10-year DCF at 10.5% WACC gives $339/share (3% perpetuity) to $398 (14x EBITDA exit), assuming revenue growth fading from 10% to 4%. That path is now above the company's own FY27 guide (+3% like-for-like), so I do not use the model range as support. It should be rerun on the guide.
 
 ## Sources
 1. [Adobe Q3 FY26 results (Finviz copy of release)](https://finviz.com/news/391026/adobe-reports-record-q3-results) and [Adobe press release page](https://news.adobe.com/news/2026/09/adobe-q3fy26-financial-results)
-2. [Adobe 10-K filings on SEC EDGAR](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=796343&type=10-K) (not re-read this run)
+2. [Adobe 10-K filings on SEC EDGAR](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=796343&type=10-K) (FY26 10-K not yet filed; not re-read)
 3. [Fortune: Narayen to step down](https://www.fortune.com/2026/03/12/adobe-ceo-shantanu-narayen-stepping-down-after-18-years-pressure-deliver-ai) and [24/7 Wall St: nearing 52-week low](https://247wallst.com/investing/2026/07/01/adobe-nearing-52-week-low-buy-sell-or-hold/)
 4. [CFO Durn to resign, Day interim](https://www.tradingview.com/news/tradingview:b2fd0b4cebe9b:0-adobe-cfo-daniel-durn-to-resign-steven-day-named-interim-cfo/)
 5. [Radar item: PERM cases (Gulte)](https://www.gulte.com/overseas/433691/us-adobes-100-employees-green-card-cases-put-on-hold)
 6. [24/7 Wall St: Wells Fargo cuts to Underweight, $225](https://247wallst.com/investing/2026/10/12/adobe-falls-4-as-wells-fargo-cuts-to-underweight-with-225-target-servicenow-climbs-3-intuit-ticks-up/)
 7. [TIKR: HSBC downgrades Adobe](https://www.tikr.com/blog/hsbc-downgrades-adobe-adbe-stock-ai-disruption-risks)
-8. [Adobe FY2025 10-K (buyback $11.28B)](https://www.sec.gov/Archives/edgar/data/796343/000079634326000003/adbe-20251128.htm); SBC ~$1.94B from aggregators (e.g. [stockanalysis.com](https://stockanalysis.com/stocks/adbe/financials/cash-flow-statement/))
+8. [Adobe FY2025 10-K (buyback $11.28B)](https://www.sec.gov/Archives/edgar/data/796343/000079634326000003/adbe-20251128.htm)
 9. [Yahoo Finance: $25B buyback and AI launches](https://finance.yahoo.com/markets/stocks/articles/why-adobe-adbe-stock-today-054123854.html)
-10. [goldesel.de: Citi downgrades Adobe to Sell, target $207](https://goldesel.de/aktien/news/adobe-aktie-citi-stuft-auf-sell-herab-und-senkt-kursziel-auf-207-dollar) (secondary, German; the Yahoo article Radar cited could not be read)
-11. [StockStory: software shares fall, 17 Nov 2026 (Adobe −3.5%; yields, Fed, fund-manager survey)](https://stockstory.org/us/stocks/nasdaq/adbe/news/why-up-down/adobe-docusign-intuit-mongodb-and-workday-shares-are-falling-what-you-need-to-know)
+10. [goldesel.de: Citi downgrades Adobe to Sell, target $207](https://goldesel.de/aktien/news/adobe-aktie-citi-stuft-auf-sell-herab-und-senkt-kursziel-auf-207-dollar) (secondary)
+11. [StockStory: software shares fall, 17 Nov 2026](https://stockstory.org/us/stocks/nasdaq/adbe/news/why-up-down/adobe-docusign-intuit-mongodb-and-workday-shares-are-falling-what-you-need-to-know)
 12. [Adobe: Anil Chakravarthy to become President and CEO on 1 Dec 2026](https://news.adobe.com/news/2026/09/adobe-announces-anil-chakravarthy-to-become-president-and-ceo)
-
-13. [Adobe to announce Q4 and FY2026 results on 9 Dec 2026](https://investingnews.com/adobe-to-announce-q4-fy2026-earnings-results-on-dec-9-2026/) (also [Finviz copy](https://finviz.com/news/428037/adobe-to-announce-q4-fy2026-earnings-results-on-dec-9-2026))
+13. [Adobe to announce Q4 and FY2026 results on 9 Dec 2026](https://investingnews.com/adobe-to-announce-q4-fy2026-earnings-results-on-dec-9-2026/)
+14. [Adobe Q4 and FY2026 earnings release, Exhibit 99.1 (SEC EDGAR)](https://www.sec.gov/Archives/edgar/data/0000796343/000079634326000177/adbeex991q426.htm)
+15. [StockAnalysis: Adobe falls after hours as its fiscal 2027 forecast misses by $1B](https://stockanalysis.com/news/adbe-q4-fy2026-earnings-weak-outlook/) and [search coverage of the call (Benzinga transcript, FourWeekMBA)](https://fourweekmba.com/ai-adobe-beat-q4-target-arr-grew-9-5-short-of-its-10-2-goal/)
+16. [StockStory: Adobe Q4 2026 deep dive, customer acquisition softens](https://stockstory.org/us/stocks/nasdaq/adbe/news/earnings-call/adobe-q4-2026-deep-dive-ai-first-products-drive-growth-as-customer-acquisition-softens)
 
 ## Changelog
+- 2026-12-13: **verdict WATCH → AVOID (3/5 → 2/5).** Q4 FY26 (9 Dec): ARR +9.5% vs the 10.2% target; FY27 guide ending-ARR growth ~3%, Creative Cloud ~flat, revenue $27.9–28.1B vs ~$29.05B consensus [14][15]. The sell trigger 'guidance cut within 12 months of the new CEO' tripped and must-stay-true 1 is broken, so this is a changed story (METHOD 7, 9). Price $207.89 (−42% from the high). Ladder lowered to $165 / $145 / $125 and suspended (was $190 / $165 / $145); trim $265 (was $330). Cash methods rebuilt on 388M shares and FY26 SBC $2.12B (release): Payback ~$168 after stock pay, Ten Cap ~$265–270; the Sticker at the guide's growth is far lower. Professor review items (minor) closed: header price refreshed, tranche support stated as two methods, report date resolved (9 Dec). FY26 SBC is now from the release, not an aggregator. Unread: the 2 Dec 8-K/A (Item 5.02), the FY26 10-K and the proxy. DCF model not rerun.
 - 2026-12-05: refreshed. Verdict stays WATCH (3/5); tranches $190 / $165 / $145 and trim $330 unchanged. Price $218.60 (-7% in a week, 40% off the high), 15% above tranche 1. Q4 results confirmed for 9 Dec [13] (the screen's 22 Dec was wrong). Street mean $264.64, no new actions. No company news found for the fall; the 8-K/A (Item 5.02, 2 Dec) is unread. Professor review (minor): tranche 1's support is two methods, not three: the 9% Sticker ($189) and flat-FCF Payback ($210, about $172 after stock pay); the SBC-adjusted Ten Cap ($259) sits above tranche 1 but is not independent support for it. FY25 SBC (~$1.94B) is still an aggregator figure. Next check: the 9 Dec print, in particular the FY27 guide and net new ARR.
 - 2026-11-28: refreshed. Verdict stays WATCH (3/5); tranches $190 / $165 / $145 and trim $330 unchanged. Price $234.79 (+8% in a week, 35% off the high), 24% above tranche 1. Searches found no company news this week; Radar logged only noise. Street unchanged (mean $266.91, 33 analysts, EPS +16.9% / +12.0%). Professor review (minor): the CEO name and 1 Dec date are now sourced to Adobe's release [12]; I read the FY25 10-K's equity statement (FY24 SBC $1,833M) but the FY25 SBC line was cut off in my reads, so ~$1.94B stays an aggregator figure; event check 6 stays "?" and the whole-company answer now says "tentatively yes, on price alone". Next checks: CEO starts 1 Dec; Q4 print (~22 Dec on the screen's estimate).
 - 2026-11-21: refreshed. Verdict stays WATCH (3/5); tranches $190 / $165 / $145 and trim $330 unchanged. Price $217.71 (−10% in a week, 40% off the high), now 15% above tranche 1 and 15% above the 9% Sticker (~$189), about level with flat-FCF Payback (~$210), below the 10% Sticker (~$230) and the SBC-adjusted Ten Cap (~$259). I found no company news; the one confirmed driver is the 17 Nov software sell-off on rising yields [11]. I did not move the ladder: a price fall is not a change in value, and tranche 1 still stands on the 9% Sticker. Street: mean $266.91, 33 analysts, no new actions in the data. Radar since 14 Nov: nothing new. The 10-K and proxy (SBC, incentives) were still not re-read, so SBC is an aggregator figure. Next checks: new CEO 1 Dec; Q4 print (22 Dec on the screen's estimate; one calendar says 9 Dec).

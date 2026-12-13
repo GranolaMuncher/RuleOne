@@ -5,13 +5,13 @@ verdict: WATCH
 confidence: 4
 entry: [95, 71, 57]
 trim: 145
-updated: 2026-12-05
-price_at_update: 229.16
+updated: 2026-12-13
+price_at_update: 223.23
 summary: "A best-in-class auto insurer earning near the top of the cycle (nine-month net income $8.7B, $1.5B of favorable reserve release); on normalised EPS of ~$13.4 the stock is ~18x and fair value is $95-115, so wait."
 ---
 # PGR · Progressive Corporation
 
-> **Verdict: WATCH** (confidence 4/5 in the business) · price $229.16 on 2026-12-04 · tranches $95 / $71 / $57 · trim above $145
+> **Verdict: WATCH** (confidence 4/5 in the business) · price $223.23 on 2026-12-11 · tranches $95 / $71 / $57 · trim above $145
 > Progressive is a wonderful insurer: ROIC 23% a year on average, no dilution, 15/15 on the Big Five. But TTM EPS ($19.93) comes from a combined ratio of ~87.5 against a company target of 96. The screen's new Sticker ($109.54) already rebases to the 5-year-average EPS of $9.41, and my normalised figures ($115 at 8% growth, ~$175 at 10%) agree with it. Premium growth is 4%, average premium per policy is falling about 2%, the accident-year loss ratio is rising, and reserve releases hold the reported ratio down. October (reported 11-18) shows a combined ratio of 91.2 against 89.7 a year earlier, premiums written +1%, net income -2%: the cycle is still softening. The price is 2.09x the Sticker (2.4x tranche 1) and there is no event; I found no new company news since the October results. Not investment advice.
 
 ## R · Radar
@@ -125,6 +125,7 @@ The screen's $9.41 is close to the 96 case. At 87.5 the price is 12.0x; at a 93 
 7. [SEC EDGAR filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=80661&type=10-K). The 10-K and the proxy were **not read**; the Q3 10-Q was read only in part.
 
 ## Changelog
+- 2026-12-13: updated. Price $223.23 (was $229.16, -2.6%); screen Sticker unchanged at $109.54, so the price is 2.04x it (2.35x tranche 1). TTM EPS $19.85. Street: 21 analysts, rating 2.72/5 (4 SB / 4 B / 14 H / 2 S / 1 SS), targets $194 / $234 / $268; mean $234.3 is 5% above the price; EPS +0.9% this year, -13.4% next. Searched for news: the November results are not out yet (last year's came 12-17); nothing newer than the October results (combined 91.2). Radar 12-01 NOISE. Ladder ($95 / $71 / $57), trim and verdict unchanged (WATCH). Still unread: 10-Q MD&A, 10-K, proxy (last review's open point).
 - 2026-12-05: updated. Price $229.16 (was $239.14, -4.2%); screen Sticker unchanged at $109.54, so the price is 2.09x it (2.4x tranche 1). Street mean $234.0 is now 2.1% above the price; EPS growth +1.1% / -13.3%. Radar 12-01 NOISE (downgrade headline, unconfirmed). Searched for news: nothing newer than the October results (November results are due mid-December). Ladder ($95 / $71 / $57), trim and verdict unchanged (WATCH). Still unread: 10-Q MD&A, 10-K, proxy.
 - 2026-11-28: updated. Price $239.14 (was $235.78); screen Sticker unchanged at $109.54 (2.18x). Fixed the major review: tranche 1 cut to $95 (the 6% lower-of-two Sticker), ladder now $95 / $71 / $57, stop-buying $95; the combined-ratio base is explained (reserve release, October 91.2). New data: October results (combined 91.2 vs 89.7, NPW +1%, net income -2%); Street mean $234.2, EPS growth -13.0% next year. Verdict unchanged (WATCH). Still unread: 10-Q MD&A, 10-K, proxy.
 - 2026-11-14: updated. Price $235.78 (was $227.77, +3.5%); screen Sticker unchanged at $109.54, so the price is 2.15x it. TTM EPS $19.85 (was $19.93). Street mean $232.4, now below the price; Street EPS growth -12.1% next year. Re-derived Q3 ratios from the 10-Q: combined 90.1 against 86.4 like-for-like, so the "expense edge widening" claim was dropped. Tranche 1 relabelled as one method (Sticker). Ladder, trim and verdict unchanged (WATCH). Still unread: 10-Q MD&A, 10-K, proxy.

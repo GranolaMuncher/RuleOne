@@ -5,13 +5,13 @@ verdict: WATCH
 confidence: 4
 entry: [48, 41, 35]
 trim: 70
-updated: 2026-12-05
-price_at_update: 105.36
+updated: 2026-12-13
+price_at_update: 100.17
 summary: "A first-rate specialty insurer and reinsurer, but the screen's $128 Sticker grows peak-cycle EPS at 15%; on about $10.5 of normalised EPS the Sticker is $48 at Street-level 6% growth and $58-70 at 8-10%, well under the $110 price, and there is no event."
 ---
 # ACGL · Arch Capital Group Ltd.
 
-> **Verdict: WATCH** (confidence 4/5 in the business) · price $105.36 on 2026-12-04 · tranches $48 / $41 / $35 · trim above $70 (optimistic case)
+> **Verdict: WATCH** (confidence 4/5 in the business) · price $100.17 on 2026-12-11 · tranches $48 / $41 / $35 · trim above $70 (optimistic case)
 > Arch is a wonderful, disciplined underwriter: no dilution, ROE of 16-18%, book value per share up from $48 (2023) to $67.90. But the BUY* on the screen rests on 15% windage applied to $12.78 of TTM EPS while Street EPS growth is +3.9% this year and -3.3% next, the combined ratio (82.5) is far better than the long-run norm, premiums are shrinking (-3% in Q3) and the stock is 7.3% below its 52-week high. At $105.36 it is about 1.55x book and 10x normalised earnings: fair, not cheap. Wait for a price near $48 (the 6% rule Sticker; $58-70 are optimistic cases only) or a real event. Not investment advice.
 
 ## R · Radar
@@ -114,6 +114,7 @@ Normalised EPS $10.5: Q3 operating EPS $2.67 annualised is $10.7 and the Q3 2025
 6. [Arch Capital Q3 2026 earnings review (Finsee)](https://finsee.ai/earnings/acgl/2026/q3/en/) (secondary; renewal commentary and buyback figures; not checked against the transcript)
 
 ## Changelog
+- 2026-12-13: updated. Price $100.17 (was $105.36, -4.9%); screen Sticker $127.63 unchanged (15% windage, not accepted); drawdown -11.9%. Street: 19 analysts, rating 2.3/5, targets $97 / $114.5 / $140, mean 14% above the price; EPS +4.0% / -2.5%. Searched for news: nothing after the Q3 results and 11-05 8-K (the Q3 10-Q is on the company site but its reserve section is still unread). Ladder ($48 / $41 / $35), trim and verdict unchanged (WATCH); the price is 2.1x tranche 1.
 - 2026-12-05: updated. Price $105.36 (was $110.33, -4.5%); screen Sticker $127.63 unchanged (15% windage, not accepted); drawdown now -7.3%. Street mean $114.3 unchanged (8.4% above the price), EPS +4.0% / -2.5%. Radar 12-01 WATCH: commentary on softening industry pricing (consistent with the cycle risk already in the bear case). Searched for company news: nothing after the Q3 results and the 11-05 8-K. Ladder ($48 / $41 / $35), trim and verdict unchanged (WATCH). 10-K and Q3 10-Q reserves still unread.
 - 2026-11-28: updated. Price $110.33 (was $109.61); screen Sticker $127.63 unchanged (15% windage, not accepted). Q3 reported operating EPS $2.67, underwriting income -22.7%, $1.43B bought back in Q3 (Zacks). Street mean $114.3, unchanged; EPS growth +4.0% / -2.5%. Header aligned with the ladder; tranches 2-3 labelled as book cross-checks. Ladder, trim and verdict unchanged (WATCH). 10-K and 10-Q reserves still unread.
 - 2026-11-14: updated. Price $109.61 (was $107.28, +2.2%); screen Sticker $127.63 unchanged, Payback $254 and Ten Cap $180 (insurer; not used). Fixed the review: tranche 1 lowered to the rule Sticker ($48), tranches now $48 / $41 / $35 (was $58 / $48 / $41), stop-buying $48; $58 and $70 kept as optimistic cases; header and Story aligned with the ladder. Street unchanged (mean $113.6); added management's expected January property-cat rate pressure. Verdict unchanged (WATCH). 10-K and proxy still unread.

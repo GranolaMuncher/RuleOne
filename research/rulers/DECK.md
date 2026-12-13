@@ -5,13 +5,13 @@ verdict: WATCH
 confidence: 3
 entry: [70, 60, 38]
 trim: 118
-updated: 2026-12-05
-price_at_update: 80.31
+updated: 2026-12-13
+price_at_update: 75.66
 summary: "Debt-free brand company (HOKA, UGG) with 40% ROIC and $1.2B net cash, but the sales guide was cut to ~4% growth and tariff refunds flatter EPS; at 6-8% growth the Sticker is $38-60, so wait for $70 or proof the brands last."
 ---
 # DECK · Deckers Outdoor Corporation
 
-> **Verdict: WATCH** (confidence 3/5) · price $80.31 on 2026-12-04 · tranches $70 / $60 / $38 · trim above $118
+> **Verdict: WATCH** (confidence 3/5) · price $75.66 on 2026-12-11 · tranches $70 / $60 / $38 · trim above $118
 > Deckers has no debt, net cash of about $1.2B (screen) to $1.6B (my earlier figure; see Numbers), a 20% FCF margin, a falling share count and ROIC near 40%. On 2026-10-22 it cut FY27 sales guidance to $5.70-5.725B (from $5.86-5.91B) as HOKA (+6.8%) and UGG (+3.5%) slowed and direct-to-consumer sales fell 1.8%. A $0.52 tariff refund keeps the EPS guide up. The screen's Sticker is now $126 on 14.3% windage; at the 6-8% growth the company and Street support it is $38-60. Price is 15% above my first tranche (it dipped to $77.94 on 11-21 after a 7% fall, rebounded to $86.94 on 11-27, and is $80.31 now; I found no company news for any of these moves). The Item 5.02 8-K is now read: a board refresh, not an officer exit. Not investment advice.
 
 ## R · Radar
@@ -117,6 +117,7 @@ No deep-dive model exists for DECK. EPS history is split-adjusted by the screen.
 5. [SEC EDGAR filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=910521&type=10-K). The 10-K, 10-Q, and the proxy were **not read** this week; the October 2026 8-K was read.
 
 ## Changelog
+- 2026-12-13: updated. Price $75.66 (was $80.31, -5.8%); drawdown -38%; screen Sticker $126.18 unchanged. Street: 23 analysts, rating 2.55/5, targets $70 / $96.3 / $137, mean 27% above the price; EPS +10.0% / +6.0%. Radar 12-08 and 12-09 WATCH: -13% / -9% in 5 days after Nike's warning, no Deckers news (read-across, unconfirmed); HOKA/UGG two-quarter trigger not tripped. Searched for news: nothing new since the October guide cut; next report ~2027-01-28. Price is now 8% above tranche 1 ($70); ladder ($70 / $60 / $38), trim and verdict unchanged (WATCH). 10-K and proxy still unread.
 - 2026-12-05: updated. Price $80.31 (was $86.94, -7.6%); drawdown -34%; screen Sticker $126.18 unchanged. Street mean $97.0 (23 analysts) is 21% above the price. Radar 11-21 WATCH (-7% after the FY27 sales cut; no new trigger). Searched for news: nothing new since the October guide cut. Price is now 15% above tranche 1 ($70). Ladder ($70 / $60 / $38), trim and verdict unchanged (WATCH). 10-K and proxy still unread.
 - 2026-11-28: updated. Price $86.94 (was $86.82; it fell to $77.94 on 11-21 and recovered); screen Sticker $126.18 unchanged. Street: 23 analysts, mean $97, EPS +10.1% / +6.1%; Piper Sandler Underweight $75 noted. Confirmed the FY27 guide detail (gross margin ~58.5%, operating margin ~23%) and that Caroti remains CEO. Ladder ($70 / $60 / $38), trim and verdict unchanged (WATCH). 10-K and proxy still unread.
 - 2026-11-14: updated. Price $86.82 (was $86.71); screen Sticker $126.18 unchanged. Street mean $96 (22 analysts; Cantor initiated Neutral $89). Reconciled the Ten Cap (screen $100 omits net cash; $109 with it). Tranche 1 lowered to $70 (was $73) on TTM FCF; tranches $70 / $60 / $38. Added Q2 10-Q facts: $637.5M of buybacks at an average $98.77 (above the current price), cash $1.21B (down from $1.41B), $4.4B authorization left. Verdict unchanged (WATCH). 10-K and proxy unread.
