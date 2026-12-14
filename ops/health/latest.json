@@ -1,20 +1,20 @@
 {
- "date": "2026-12-10",
- "screen_run": "2026-12-05",
+ "date": "2026-12-14",
+ "screen_run": "2026-12-13",
  "coverage": {
-  "rows": 5741,
+  "rows": 5742,
   "with_price": 1.0,
-  "with_sticker": 0.2628,
+  "with_sticker": 0.2631,
   "with_sector": 1.0,
-  "detailed_ttm": 267,
-  "buy": 6,
-  "buy_alt": 67,
+  "detailed_ttm": 269,
+  "buy": 5,
+  "buy_alt": 69,
   "on_deck": 21,
-  "quarantined": 10
+  "quarantined": 13
  },
  "anomalies": {
   "pe_below_4": {
-   "count": 138,
+   "count": 136,
    "sample": [
     "BDTX",
     "IAU",
@@ -29,7 +29,10 @@
     "SIVR",
     "GLTR"
    ],
-   "new": [],
+   "new": [
+    "WHR",
+    "WU"
+   ],
    "recurring": [
     "ABEO",
     "ABR",
@@ -53,7 +56,6 @@
     "CAAS",
     "CHR",
     "CHRS",
-    "CIM",
     "CISS",
     "CLIK",
     "COHN",
@@ -115,7 +117,6 @@
     "NVAX",
     "NXTT",
     "ONIT",
-    "ORC",
     "ORMP",
     "PAAI",
     "PALL",
@@ -123,7 +124,6 @@
     "PLRZ",
     "PPLT",
     "PRPL",
-    "PRZO",
     "PSHG",
     "PURR",
     "PYPD",
@@ -136,7 +136,6 @@
     "SABR",
     "SCOR",
     "SGOL",
-    "SITC",
     "SIVR",
     "SLV",
     "SLXN",
@@ -185,109 +184,107 @@
     "GLTR",
     "PURR",
     "TAL",
+    "WU",
     "ARR",
-    "PPLT",
     "QFIN",
-    "NVAX",
+    "PPLT",
     "WB",
+    "WHR",
     "VIPS",
-    "TMC",
-    "XNET",
+    "NVAX",
     "UNIT",
-    "ORC",
+    "XNET",
     "DEC",
+    "TMC",
     "VISN",
     "RIGL",
     "SABR",
-    "NRC",
-    "CIM",
-    "GAIN",
     "TREE",
+    "NRC",
+    "GAIN",
     "PALL",
-    "WNC",
-    "CRMD",
     "ESEA",
-    "VSA",
+    "CRMD",
+    "WNC",
     "SOHU",
+    "VSA",
+    "LX",
+    "FOA",
+    "NUS",
     "JFIN",
     "KROS",
-    "FOA",
-    "ENLV",
-    "NREF",
-    "ONIT",
     "VRRM",
-    "CYH",
-    "LX",
-    "AIV",
-    "NUS",
-    "MSB",
+    "ONIT",
+    "NREF",
     "IMPP",
-    "ABR",
+    "CYH",
+    "AIV",
+    "MSB",
     "ORMP",
-    "NKLR",
-    "ABEO",
     "TPVG",
+    "ABEO",
+    "ABR",
     "ENGN",
-    "AMPY",
-    "TOYO",
-    "JRVR",
+    "NKLR",
     "CAAS",
+    "AMPY",
+    "JRVR",
     "AOMR",
-    "RILY",
+    "TOYO",
     "DLNG",
     "BNC",
-    "QXL",
+    "RILY",
+    "ENLV",
+    "ATRA",
     "PRPL",
     "HKD",
-    "CHRS",
     "SSTK",
-    "ATRA",
-    "PYPD",
     "PSHG",
-    "ICCM",
-    "ALP",
     "AIRT",
+    "PYPD",
     "AISP",
+    "ICCM",
+    "CHRS",
+    "QXL",
+    "ALP",
     "RENT",
     "SCOR",
-    "ELUT",
     "YDDL",
     "DDI",
-    "SITC",
-    "BTMD",
+    "ELUT",
+    "XBP",
     "EHLD",
     "ANTA",
-    "XBP",
     "COHN",
+    "BTMD",
     "GOAI",
     "NA",
     "KG",
     "DRIO",
-    "PAAI",
-    "APWC",
-    "LIVE",
     "VIP",
-    "MLGO",
-    "TLF",
-    "MSGM",
-    "MCRB",
-    "ACCS",
-    "NXTT",
-    "EOCN",
-    "MBAI",
-    "YOUL",
     "ATTT",
+    "APWC",
+    "MCRB",
+    "MSGM",
+    "TLF",
+    "NXTT",
+    "PAAI",
+    "LIVE",
+    "PLRZ",
+    "EOCN",
+    "MLGO",
+    "ACCS",
+    "YOUL",
     "NCEL",
     "CTRM",
-    "PLRZ",
+    "MBAI",
     "SOAR",
-    "KYNB",
-    "WIMI",
     "STG",
-    "NEON",
+    "WIMI",
     "JCSE",
+    "KYNB",
+    "NEON",
     "GTEC",
-    "PRZO",
     "EDUC",
     "DFNS",
     "DTST",
@@ -295,14 +292,14 @@
     "CLIK",
     "TRAW",
     "EJH",
-    "LGCL",
-    "ZTG",
-    "MRM",
     "ADVB",
-    "JTAI",
+    "ZTG",
+    "LGCL",
+    "MRM",
     "HTCR",
-    "TWG",
     "CHR",
+    "JTAI",
+    "TWG",
     "SLXN",
     "AGMH",
     "CISS",
@@ -312,22 +309,30 @@
    ]
   },
   "yield_above_25pct": {
-   "count": 55,
+   "count": 56,
    "sample": [
     "SUPN",
     "AD",
-    "UWMC",
     "IEP",
     "NOAH",
+    "UWMC",
     "TOUR",
-    "ORC",
     "TASK",
     "VISN",
     "IVR",
-    "CIM",
-    "ETD"
+    "ETD",
+    "RWT",
+    "FULC"
    ],
-   "new": [],
+   "new": [
+    "AOMR",
+    "BCAT",
+    "BDJ",
+    "FULC",
+    "GGT",
+    "HGLB",
+    "RGT"
+   ],
    "recurring": [
     "ABR",
     "AD",
@@ -336,7 +341,6 @@
     "AVZO",
     "BIRD",
     "CCIF",
-    "CIM",
     "CLM",
     "COHN",
     "CRF",
@@ -348,7 +352,6 @@
     "GLDI",
     "GMEX",
     "GOF",
-    "GPMT",
     "HERZ",
     "HIHO",
     "HRZN",
@@ -356,21 +359,17 @@
     "IVR",
     "JCSE",
     "LFT",
-    "LX",
-    "MITT",
     "NHTC",
     "NLOP",
     "NOAH",
     "OCCI",
     "OPNW",
-    "ORC",
     "PARA",
     "PDCC",
     "PNNT",
     "RBNE",
     "RWT",
     "SAR",
-    "SITC",
     "SPMC",
     "SSTK",
     "STNE",
@@ -388,55 +387,56 @@
    "all": [
     "SUPN",
     "AD",
-    "UWMC",
     "IEP",
     "NOAH",
+    "UWMC",
     "TOUR",
-    "ORC",
     "TASK",
     "VISN",
     "IVR",
-    "CIM",
     "ETD",
     "RWT",
+    "FULC",
     "YARW",
     "HRZN",
-    "LX",
-    "AIV",
     "PNNT",
-    "ABR",
-    "TPVG",
+    "AIV",
     "SAR",
-    "MITT",
+    "TPVG",
+    "ABR",
+    "AOMR",
     "NLOP",
     "SSTK",
     "TORO",
     "EARN",
+    "OPNW",
     "AVZO",
-    "SITC",
     "COHN",
     "DOMH",
-    "LFT",
-    "TSQ",
     "TLF",
+    "TSQ",
+    "LFT",
     "BIRD",
-    "GPMT",
     "JCSE",
-    "OPNW",
     "NHTC",
     "RBNE",
     "HIHO",
     "PARA",
     "GMEX",
     "GOF",
-    "CLM",
     "STNE",
+    "CLM",
+    "BDJ",
+    "BCAT",
     "ECAT",
     "CRF",
     "ECC",
+    "GGT",
     "SPMC",
-    "OCCI",
+    "HGLB",
+    "RGT",
     "PDCC",
+    "OCCI",
     "AIOK",
     "CCIF",
     "HERZ",
@@ -451,31 +451,22 @@
    "all": []
   },
   "sticker_jump_50pct": {
-   "count": 6,
+   "count": 3,
    "sample": [
-    "NTES",
-    "HTHT",
-    "CAMT",
-    "BLBD",
-    "XYF",
-    "LWAY"
+    "CIEN",
+    "DOX",
+    "MITK"
    ],
-   "new": [],
-   "recurring": [
-    "BLBD",
-    "CAMT",
-    "HTHT",
-    "LWAY",
-    "NTES",
-    "XYF"
+   "new": [
+    "CIEN",
+    "DOX",
+    "MITK"
    ],
+   "recurring": [],
    "all": [
-    "NTES",
-    "HTHT",
-    "CAMT",
-    "BLBD",
-    "XYF",
-    "LWAY"
+    "CIEN",
+    "DOX",
+    "MITK"
    ]
   },
   "missing_price": {
@@ -486,17 +477,20 @@
    "all": []
   },
   "share_scale_suspect": {
-   "count": 7,
+   "count": 8,
    "sample": [
     "CYH",
     "DIT",
     "EHTH",
     "ATHS",
     "UPLD",
+    "LGCL",
     "CHR",
     "WHLR"
    ],
-   "new": [],
+   "new": [
+    "LGCL"
+   ],
    "recurring": [
     "ATHS",
     "CHR",
@@ -512,91 +506,96 @@
     "EHTH",
     "ATHS",
     "UPLD",
+    "LGCL",
     "CHR",
     "WHLR"
    ]
   },
   "ten_cap_over_20x_price": {
-   "count": 3,
+   "count": 4,
    "sample": [
-    "LX",
+    "ENLV",
     "SSTK",
-    "NXTT"
+    "NXTT",
+    "LIVE"
    ],
-   "new": [],
+   "new": [
+    "ENLV",
+    "LIVE"
+   ],
    "recurring": [
-    "LX",
     "NXTT",
     "SSTK"
    ],
    "all": [
-    "LX",
+    "ENLV",
     "SSTK",
-    "NXTT"
+    "NXTT",
+    "LIVE"
    ]
   }
  },
  "site": {
-  "files": 6442,
-  "bytes": 151050278,
-  "pages": 6364,
+  "files": 6455,
+  "bytes": 153318430,
+  "pages": 6371,
   "cf_file_limit": 20000,
-  "build_seconds": 18.0,
+  "build_seconds": 12.0,
   "checks": [
    {
     "path": "/",
     "status": 200,
-    "ms": 241
+    "ms": 636
    },
    {
     "path": "/stocks/",
     "status": 200,
-    "ms": 307
+    "ms": 255
    },
    {
     "path": "/radar/",
     "status": 200,
-    "ms": 134
+    "ms": 139
    },
    {
     "path": "/rulers/",
     "status": 200,
-    "ms": 187
+    "ms": 225
    },
    {
     "path": "/learn/",
     "status": 200,
-    "ms": 161
+    "ms": 145
    },
    {
     "path": "/rule1/",
     "status": 200,
-    "ms": 143
+    "ms": 114
    },
    {
     "path": "/holdings/",
     "status": 200,
-    "ms": 168
+    "ms": 113
    },
    {
     "path": "/data/universe.json",
     "status": 200,
-    "ms": 517
+    "ms": 428
    },
    {
     "path": "/stock/AAPL/",
     "status": 200,
-    "ms": 283
+    "ms": 157
    },
    {
     "path": "/stock/GOOGL/",
     "status": 200,
-    "ms": 194
+    "ms": 131
    },
    {
-    "path": "/stock/NVDA/",
+    "path": "/stock/MSFT/",
     "status": 200,
-    "ms": 126
+    "ms": 115
    }
   ]
  },
@@ -604,13 +603,13 @@
   {
    "workflow": "weekly.yml",
    "last": "success",
-   "last_at": "2026-12-05T19:21:56Z",
+   "last_at": "2026-12-13T03:00:01Z",
    "failures_of_last_5": 2
   },
   {
    "workflow": "radar.yml",
    "last": "success",
-   "last_at": "2026-12-09T06:51:31Z",
+   "last_at": "2026-12-12T11:53:14Z",
    "failures_of_last_5": 0
   },
   {
@@ -628,13 +627,13 @@
   {
    "workflow": "professor.yml",
    "last": "success",
-   "last_at": "2026-12-10T00:20:45Z",
+   "last_at": "2026-12-14T01:19:38Z",
    "failures_of_last_5": 0
   },
   {
    "workflow": "professor-book.yml",
    "last": "success",
-   "last_at": "2026-12-09T16:56:13Z",
+   "last_at": "2026-12-13T17:56:50Z",
    "failures_of_last_5": 0
   },
   {
@@ -645,12 +644,12 @@
   }
  ],
  "repo": {
-  "git_bytes": 20523879,
-  "lists_archive_bytes": 7551320,
-  "archive_runs": 11
+  "git_bytes": 21571939,
+  "lists_archive_bytes": 8307522,
+  "archive_runs": 12
  },
  "problems": [
   "recurring anomaly share_scale_suspect: ATHS, CHR, CYH, DIT, EHTH, UPLD",
-  "recurring anomaly ten_cap_over_20x_price: LX, NXTT, SSTK"
+  "recurring anomaly ten_cap_over_20x_price: NXTT, SSTK"
  ]
 }
