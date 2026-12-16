@@ -1,31 +1,164 @@
-{"date": "2026-12-15",
- "summary": "ADBE guidance-cut trigger stands (PROBLEM); SMCI probes keep it a PROBLEM. LULU reset (footwear exit, guide cut, Americas comps -19%) and ORCL's +11% on earnings are WATCH. Most 5-day drops in the buy range have no company news (METHOD 7). Insider buys at MTDR, LRN, BLBD are context only.",
+{
+ "date": "2026-12-16",
+ "summary": "Market-wide selling on Fed rate-hike fears hit alt managers, chips, miners and small caps, so most 5-day drops in the buy range have no company news (METHOD 7). ADBE's guidance-cut trigger and SMCI's unresolved probes remain PROBLEMs. LULU, INTU and ORCL stay WATCH. QFIN's +17% and TSSI's -12% have no confirmed cause. Research found no December 2026 coverage for ORCL, MTDR or CF, so those are unconfirmed. 13F data is as of 30 Sep (Pershing 31 Mar).",
  "items": [
-  {"ticker": "ADBE", "verdict": "PROBLEM", "headline": "trigger: FY27 ARR growth guided ~3%; carried forward", "why": "Dossier guidance-cut trigger tripped 9 Dec; must-stay-true 1 under test. Moat (check 6) unresolved. Burry stake is context only.", "sources": ["https://www.tikr.com/blog/adobe-is-the-poster-child-of-ai-disruption-as-software-sinks-per-cnbcs-oliver-renick-salesforce-wears-the-same-label"]},
-  {"ticker": "SMCI", "verdict": "PROBLEM", "headline": "Export probes unresolved; dossier AVOID", "why": "Must-stay-true 2 unmet; no adverse BIS/DOJ finding confirmed. Cash and debt flags.", "sources": ["https://247wallst.com/investing/2026/12/11/super-micro-is-down-22-in-a-month-as-dell-sinks-8-today-and-ai-server-stocks-reel-from-nvidias-testimony-and-a-taiwan-export-probe/"]},
-  {"ticker": "LULU", "verdict": "WATCH", "headline": "Footwear exit, FY guide cut 7-8%, Americas comps -19%", "why": "Must-stay-true 3 (Americas comps stop falling by Q2 FY27) unmet; exit is a one-off (check 3). Check gross margin vs 50% floor and net cash in the 10-Q.", "sources": ["https://stockanalysis.com/news/lulu-q3-fy2026-earnings-footwear-exit/"]},
-  {"ticker": "ORCL", "verdict": "WATCH", "headline": "+11% after earnings; debt flag stands", "why": "Debt > 3 years of FCF: a fix needing new debt fails event check 5. Capex/FCF figures unconfirmed.", "sources": ["https://www.fool.com/investing/2026/08/12/why-oracle-stock-just-jumped/"]},
-  {"ticker": "INTU", "verdict": "WATCH", "headline": "Target cut 13%; revenue-growth trigger close", "why": "Sell trigger: growth <6% two years. Check TurboTax units in the next 10-Q.", "sources": []},
-  {"ticker": "VCTR", "verdict": "WATCH", "headline": "-8% in a day, cause unconfirmed", "why": "Flag: cheap without an event; value-trap check. No adverse news found.", "sources": ["https://www.morningstar.com/news/business-wire/20261210269185/victory-capital-reports-november-2026-total-client-assets"]},
-  {"ticker": "MTDR", "verdict": "WATCH", "headline": "Down 12% in 5 days; insider bought $641K", "why": "Insider buying is context, not a reason. Cause of drop unconfirmed.", "sources": []},
-  {"ticker": "BLBD", "verdict": "WATCH", "headline": "Guidance reset, target cut 29%; insiders bought", "why": "Check whether the reset is cyclical (event check 3).", "sources": []},
-  {"ticker": "POWL", "verdict": "WATCH", "headline": "Target cut 18% on AI-power ramp-down fear", "why": "Check backlog and orders.", "sources": []},
-  {"ticker": "MU", "verdict": "WATCH", "headline": "Target cut 11% but +14% in 5 days", "why": "Peak-earnings flag (TTM EPS 4.4x average). Do not chase.", "sources": []},
-  {"ticker": "ATLC", "verdict": "WATCH", "headline": "-8% in a day, filing today, cause unconfirmed", "why": "Lender with debt > 3 years of FCF and falling ROIC. Read the filing.", "sources": []},
-  {"ticker": "NVDA", "verdict": "WATCH", "headline": "Target cut 18%; controls concern from 11 Dec unconfirmed", "why": "Far above Sticker either way.", "sources": []},
-  {"ticker": "NTES", "verdict": "WATCH", "headline": "Games revenue trigger: Q4 is the test", "why": "One of two falling quarters done; 6-K of 11 Dec contents unconfirmed.", "sources": []},
-  {"ticker": "QFIN", "verdict": "WATCH", "headline": "+23% in 5 days despite target cut 20%", "why": "Dossier TOO HARD; no news.", "sources": []},
-  {"ticker": "ACGL", "verdict": "NOISE", "headline": "Mortgage-unit CEO retires", "why": "Trigger needs group CEO change plus underwriting shift; not met.", "sources": []},
-  {"ticker": "NFLX", "verdict": "NOISE", "headline": "-6% in a day, no business news", "why": "Price far above value.", "sources": []},
-  {"ticker": "TRV", "verdict": "NOISE", "headline": "Down 9% in 5 days, no company news", "why": "Market-wide moves move price, not value (METHOD 7).", "sources": []},
-  {"ticker": "APO", "verdict": "NOISE", "headline": "Down 9% in 5 days, no company news", "why": "Market-wide moves move price, not value (METHOD 7).", "sources": []}
+  {
+   "ticker": "ADBE",
+   "verdict": "PROBLEM",
+   "headline": "trigger: FY27 ARR growth guided ~3%; guidance-cut trigger stands",
+   "why": "Dossier sell trigger (guidance cut within 12 months of new CEO) tripped 9 Dec; must-stay-true 1 under test. Target cut 13% is fear, but story change unresolved (event check 6: moat). Price 207.89 vs MOS 268.65.",
+   "sources": []
+  },
+  {
+   "ticker": "SMCI",
+   "verdict": "PROBLEM",
+   "headline": "Down 14% in 5 days; export probes still unresolved",
+   "why": "Dossier AVOID: must-stay-true 2 (controls fixed, inquiries closed) unmet. No adverse BIS/DOJ finding confirmed (unconfirmed). Price 21.58 vs MOS 10.87; integrity risk, not an event (METHOD 6).",
+   "sources": []
+  },
+  {
+   "ticker": "LULU",
+   "verdict": "WATCH",
+   "headline": "Down 9% in 5 days after reset; Americas comps -19%",
+   "why": "Must-stay-true 3 unmet, but footwear exit is a one-off (event check 3). Sell line is 50% gross margin and net cash >$0.5B; check the 10-Q. Carried forward from 15 Dec.",
+   "sources": []
+  },
+  {
+   "ticker": "INTU",
+   "verdict": "WATCH",
+   "headline": "Target cut 13%; dumping Mailchimp for $3.68B",
+   "why": "Sell trigger (growth <6% two years) is close; Q2 guided 6-7%. Mailchimp sale for cash, not stock, fits must-stay-true 3. Check TurboTax units in the next 10-Q.",
+   "sources": []
+  },
+  {
+   "ticker": "ORCL",
+   "verdict": "WATCH",
+   "headline": "Post-earnings rally continues; 10-Q filed; debt flag stands",
+   "why": "Debt over 3 years of FCF: a fix that needs new debt fails event check 5. Capex/FCF figures from the 10-Q unconfirmed; no December 2026 coverage found.",
+   "sources": []
+  },
+  {
+   "ticker": "MTDR",
+   "verdict": "WATCH",
+   "headline": "Down 10% in a day, 14% in 5; insider bought $642K",
+   "why": "Likely oil price (unconfirmed). Insider buying is context only. Debt flag means event check 5 is unclear. Price 42.61 vs MOS 23.47.",
+   "sources": []
+  },
+  {
+   "ticker": "CF",
+   "verdict": "NOISE",
+   "headline": "Down 6% in a day; fertilizer prices cooling",
+   "why": "Search shows ceasefire/oil-linked fertilizer pullback; unconfirmed for today. Price move, not value (METHOD 7). Price 107.03 vs MOS 46.03.",
+   "sources": [
+    "https://rallies.ai/news/cf-industries-slides-as-ceasefire-cools-fertilizer-price-spike-and-analysts-flag-valuation-risk"
+   ]
+  },
+  {
+   "ticker": "QFIN",
+   "verdict": "WATCH",
+   "headline": "Up 17% in a day despite a 21% target cut; cause unconfirmed",
+   "why": "Dossier TOO HARD. Check whether a rule or funder change drove the jump against must-stay-true 1-2. A pop is not a reason to act.",
+   "sources": []
+  },
+  {
+   "ticker": "APO",
+   "verdict": "WATCH",
+   "headline": "Down 12% in 5 days; $4B Brightspeed bet in bankruptcy",
+   "why": "Credit exposure headline; size relative to the firm is unconfirmed. Alt-manager group also fell (BX -9%, EVR -10%): market and rate-fear move (METHOD 7).",
+   "sources": []
+  },
+  {
+   "ticker": "BX",
+   "verdict": "NOISE",
+   "headline": "Down 9% in 5 days with alt-manager peers",
+   "why": "Group move on rate-hike fears; no company-specific breach (METHOD 7). Data-center loan story is context.",
+   "sources": []
+  },
+  {
+   "ticker": "SCCO",
+   "verdict": "NOISE",
+   "headline": "Down 6% in a day; Wells Fargo cuts miner ratings",
+   "why": "Analyst downgrade is fear, not business news (InvestED 249). Check copper price and margin if it falls further. Above sticker, so not a buy.",
+   "sources": []
+  },
+  {
+   "ticker": "HEI",
+   "verdict": "NOISE",
+   "headline": "Fell on earnings beat; 'peak aftermarket' worry",
+   "why": "Above sticker (MOS 20.8 vs 364). Nothing to buy; worry is sentiment.",
+   "sources": []
+  },
+  {
+   "ticker": "PRI",
+   "verdict": "WATCH",
+   "headline": "8-K 5.02 leadership change",
+   "why": "Read the 8-K: a CEO/CFO exit would matter. Content unconfirmed. Price 262 vs MOS 70.",
+   "sources": []
+  },
+  {
+   "ticker": "TSSI",
+   "verdict": "WATCH",
+   "headline": "Down 12% in a day, 15% in 5; cause unconfirmed",
+   "why": "In buy range. Check for news or filing, a customer loss or guidance change, before calling it an event.",
+   "sources": []
+  },
+  {
+   "ticker": "BLBD",
+   "verdict": "WATCH",
+   "headline": "Target cut 29% in 30 days; down 12% in 5",
+   "why": "Large revision; find the reason (guidance or order backlog). Insiders filed Form 4s; direction unconfirmed.",
+   "sources": []
+  },
+  {
+   "ticker": "TPL",
+   "verdict": "NOISE",
+   "headline": "Target cut 28% in 30 days",
+   "why": "Analyst cut on valuation, no business news (METHOD 7). On deck.",
+   "sources": []
+  },
+  {
+   "ticker": "LRN",
+   "verdict": "NOISE",
+   "headline": "Insider bought $615K",
+   "why": "Context only, not a reason. Earnings upgrades noted by press.",
+   "sources": []
+  },
+  {
+   "ticker": "WAL",
+   "verdict": "NOISE",
+   "headline": "Insider bought $247K; regional banks fall on rate fears",
+   "why": "Context only. Banks fit cash-flow markers poorly.",
+   "sources": []
+  }
  ],
  "guru_moves": [
-  {"guru": "Dalal Street (Mohnish Pabrai)", "ticker": "KSPI", "change": "added", "weight": 0.0544, "report": "2026-09-30"},
-  {"guru": "Baupost (Seth Klarman)", "ticker": "HONA", "change": "new", "weight": 0.0348, "report": "2026-09-30"},
-  {"guru": "Himalaya Capital (Li Lu)", "ticker": "TME", "change": "added", "weight": 0.0311, "report": "2026-09-30"},
-  {"guru": "Baupost (Seth Klarman)", "ticker": "SITE", "change": "new", "weight": 0.0223, "report": "2026-09-30"},
-  {"guru": "Akre Capital", "ticker": "ABNB", "change": "sold", "weight": 0.0, "report": "2026-09-30"},
-  {"guru": "Baupost (Seth Klarman)", "ticker": "DNOW", "change": "sold", "weight": 0.0, "report": "2026-09-30"},
-  {"guru": "Baupost (Seth Klarman)", "ticker": "TFX", "change": "sold", "weight": 0.0, "report": "2026-09-30"}
- ]}
+  {
+   "guru": "Dalal Street (Mohnish Pabrai)",
+   "ticker": "KSPI",
+   "change": "added",
+   "weight": 0.0544,
+   "report": "2026-09-30"
+  },
+  {
+   "guru": "Baupost (Seth Klarman)",
+   "ticker": "HONA",
+   "change": "new",
+   "weight": 0.0348,
+   "report": "2026-09-30"
+  },
+  {
+   "guru": "Himalaya Capital (Li Lu)",
+   "ticker": "TME",
+   "change": "added",
+   "weight": 0.0311,
+   "report": "2026-09-30"
+  },
+  {
+   "guru": "Baupost (Seth Klarman)",
+   "ticker": "SITE",
+   "change": "new",
+   "weight": 0.0223,
+   "report": "2026-09-30"
+  }
+ ]
+}

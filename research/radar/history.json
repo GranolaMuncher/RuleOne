@@ -63,6 +63,13 @@
  ],
  "ADBE": [
   {
+   "date": "2026-12-16",
+   "verdict": "PROBLEM",
+   "headline": "trigger: FY27 ARR growth guided ~3%; guidance-cut trigger stands",
+   "why": "Dossier sell trigger (guidance cut within 12 months of new CEO) tripped 9 Dec; must-stay-true 1 under test. Target cut 13% is fear, but story change unresolved (event check 6: moat). Price 207.89 vs MOS 268.65.",
+   "sources": []
+  },
+  {
    "date": "2026-12-15",
    "verdict": "PROBLEM",
    "headline": "trigger: FY27 ARR growth guided ~3%; carried forward",
@@ -151,13 +158,6 @@
    "verdict": "WATCH",
    "headline": "-9% in 5 days, no company news; $217.71 vs MOS $268.65",
    "why": "Software AI fears. Dossier: Q4 net new ARR and new CEO on 1 Dec. Downgrade is fear (InvestED 249).",
-   "sources": []
-  },
-  {
-   "date": "2026-11-10",
-   "verdict": "WATCH",
-   "headline": "Disney multi-year AI alliance; Citi Sell; $239 vs MOS $269",
-   "why": "No trigger tripped. Dossier: watch Q4 net new ARR (second down data point) and the new CEO on 1 Dec. Downgrade is fear (InvestED 249).",
    "sources": []
   }
  ],
@@ -275,6 +275,13 @@
   }
  ],
  "APO": [
+  {
+   "date": "2026-12-16",
+   "verdict": "WATCH",
+   "headline": "Down 12% in 5 days; $4B Brightspeed bet in bankruptcy",
+   "why": "Credit exposure headline; size relative to the firm is unconfirmed. Alt-manager group also fell (BX -9%, EVR -10%): market and rate-fear move (METHOD 7).",
+   "sources": []
+  },
   {
    "date": "2026-12-15",
    "verdict": "NOISE",
@@ -447,6 +454,13 @@
  ],
  "BLBD": [
   {
+   "date": "2026-12-16",
+   "verdict": "WATCH",
+   "headline": "Target cut 29% in 30 days; down 12% in 5",
+   "why": "Large revision; find the reason (guidance or order backlog). Insiders filed Form 4s; direction unconfirmed.",
+   "sources": []
+  },
+  {
    "date": "2026-12-15",
    "verdict": "WATCH",
    "headline": "Guidance reset, target cut 29%; insiders bought",
@@ -538,6 +552,13 @@
  ],
  "BX": [
   {
+   "date": "2026-12-16",
+   "verdict": "NOISE",
+   "headline": "Down 9% in 5 days with alt-manager peers",
+   "why": "Group move on rate-hike fears; no company-specific breach (METHOD 7). Data-center loan story is context.",
+   "sources": []
+  },
+  {
    "date": "2026-11-25",
    "verdict": "NOISE",
    "headline": "Insider bought $10.2M on 11-23",
@@ -598,6 +619,15 @@
   }
  ],
  "CF": [
+  {
+   "date": "2026-12-16",
+   "verdict": "NOISE",
+   "headline": "Down 6% in a day; fertilizer prices cooling",
+   "why": "Search shows ceasefire/oil-linked fertilizer pullback; unconfirmed for today. Price move, not value (METHOD 7). Price 107.03 vs MOS 46.03.",
+   "sources": [
+    "https://rallies.ai/news/cf-industries-slides-as-ceasefire-cools-fertilizer-price-spike-and-analysts-flag-valuation-risk"
+   ]
+  },
   {
    "date": "2026-12-09",
    "verdict": "WATCH",
@@ -1200,6 +1230,15 @@
    ]
   }
  ],
+ "HEI": [
+  {
+   "date": "2026-12-16",
+   "verdict": "NOISE",
+   "headline": "Fell on earnings beat; 'peak aftermarket' worry",
+   "why": "Above sticker (MOS 20.8 vs 364). Nothing to buy; worry is sentiment.",
+   "sources": []
+  }
+ ],
  "HRB": [
   {
    "date": "2026-11-11",
@@ -1311,6 +1350,13 @@
  ],
  "INTU": [
   {
+   "date": "2026-12-16",
+   "verdict": "WATCH",
+   "headline": "Target cut 13%; dumping Mailchimp for $3.68B",
+   "why": "Sell trigger (growth <6% two years) is close; Q2 guided 6-7%. Mailchimp sale for cash, not stock, fits must-stay-true 3. Check TurboTax units in the next 10-Q.",
+   "sources": []
+  },
+  {
    "date": "2026-12-15",
    "verdict": "WATCH",
    "headline": "Target cut 13%; revenue-growth trigger close",
@@ -1394,15 +1440,6 @@
    "why": "Needs FY27 growth >=9% and no big stock deals. Target cut 13%: fear, not business news (InvestED 249). Unchanged.",
    "sources": [
     "https://finance.yahoo.com/markets/stocks/articles/tax-season-coming-wall-street-080935586.html"
-   ]
-  },
-  {
-   "date": "2026-11-28",
-   "verdict": "WATCH",
-   "headline": "-13% in 5 days; target cut 12%, no trigger news",
-   "why": "Needs FY27 growth >=9% and no big stock deals; event check 6. Unchanged.",
-   "sources": [
-    "https://www.trefis.com/stock/intu/articles/629369/which-line-in-intuit-s-quarter-did-the-market-sell/2026-11-27"
    ]
   }
  ],
@@ -1655,6 +1692,13 @@
  ],
  "LRN": [
   {
+   "date": "2026-12-16",
+   "verdict": "NOISE",
+   "headline": "Insider bought $615K",
+   "why": "Context only, not a reason. Earnings upgrades noted by press.",
+   "sources": []
+  },
+  {
    "date": "2026-11-11",
    "verdict": "WATCH",
    "headline": "Activist 13D (Fivespan) pushes capital-structure review; insider bought $8.1M",
@@ -1730,6 +1774,13 @@
   }
  ],
  "LULU": [
+  {
+   "date": "2026-12-16",
+   "verdict": "WATCH",
+   "headline": "Down 9% in 5 days after reset; Americas comps -19%",
+   "why": "Must-stay-true 3 unmet, but footwear exit is a one-off (event check 3). Sell line is 50% gross margin and net cash >$0.5B; check the 10-Q. Carried forward from 15 Dec.",
+   "sources": []
+  },
   {
    "date": "2026-12-15",
    "verdict": "WATCH",
@@ -1819,15 +1870,6 @@
    "why": "No dossier sell trigger hit; 'further CEO turnover' is still the one to watch. Product fix is an event only if solvable in 1-3 years (event checks 3-4).",
    "sources": [
     "https://qz.com/lululemon-under-armour-retailers-cutting-product-lines-profits-101226"
-   ]
-  },
-  {
-   "date": "2026-10-10",
-   "verdict": "WATCH",
-   "headline": "Leadership overhaul draws mixed views (Jefferies: right direction, work remains)",
-   "why": "No dossier trigger hit, but 'further CEO turnover' is on the list, so watch for another exit. The product fix is an event only if solvable in 1-3 years (event checks 3-4).",
-   "sources": [
-    "https://retaildive.com/news/lululemon-ceo-heidi-oneill-overhauls-c-suite-first-move/832434"
    ]
   }
  ],
@@ -1967,6 +2009,13 @@
  ],
  "MTDR": [
   {
+   "date": "2026-12-16",
+   "verdict": "WATCH",
+   "headline": "Down 10% in a day, 14% in 5; insider bought $642K",
+   "why": "Likely oil price (unconfirmed). Insider buying is context only. Debt flag means event check 5 is unclear. Price 42.61 vs MOS 23.47.",
+   "sources": []
+  },
+  {
    "date": "2026-12-15",
    "verdict": "WATCH",
    "headline": "Down 12% in 5 days; insider bought $641K",
@@ -2048,13 +2097,6 @@
    "sources": [
     "https://finance.yahoo.com/energy/articles/matador-resources-co-mtdr-q3-231246835"
    ]
-  },
-  {
-   "date": "2026-11-04",
-   "verdict": "NOISE",
-   "headline": "-11% despite Q3 beat; energy sold off together",
-   "why": "Commodity-wide move (METHOD 7). Debt flag remains (check 5): read net debt. $60.88 vs MOS $23.63.",
-   "sources": []
   }
  ],
  "MU": [
@@ -2499,6 +2541,13 @@
  ],
  "ORCL": [
   {
+   "date": "2026-12-16",
+   "verdict": "WATCH",
+   "headline": "Post-earnings rally continues; 10-Q filed; debt flag stands",
+   "why": "Debt over 3 years of FCF: a fix that needs new debt fails event check 5. Capex/FCF figures from the 10-Q unconfirmed; no December 2026 coverage found.",
+   "sources": []
+  },
+  {
    "date": "2026-12-15",
    "verdict": "WATCH",
    "headline": "+11% after earnings; debt flag stands",
@@ -2818,7 +2867,23 @@
    ]
   }
  ],
+ "PRI": [
+  {
+   "date": "2026-12-16",
+   "verdict": "WATCH",
+   "headline": "8-K 5.02 leadership change",
+   "why": "Read the 8-K: a CEO/CFO exit would matter. Content unconfirmed. Price 262 vs MOS 70.",
+   "sources": []
+  }
+ ],
  "QFIN": [
+  {
+   "date": "2026-12-16",
+   "verdict": "WATCH",
+   "headline": "Up 17% in a day despite a 21% target cut; cause unconfirmed",
+   "why": "Dossier TOO HARD. Check whether a rule or funder change drove the jump against must-stay-true 1-2. A pop is not a reason to act.",
+   "sources": []
+  },
   {
    "date": "2026-12-15",
    "verdict": "WATCH",
@@ -2899,13 +2964,6 @@
    "headline": "-10% in 5 days with Asian ADRs, no news",
    "why": "Dossier TOO HARD, no named trigger hit; below MOS $7.88. Watch regulatory news.",
    "sources": []
-  },
-  {
-   "date": "2026-10-16",
-   "verdict": "NOISE",
-   "headline": "Down 11% in 5 days with Asian ADRs, no news",
-   "why": "Dossier TOO HARD; price below MOS $7.88. Keep watching for regulatory news. Market move (METHOD 7).",
-   "sources": []
   }
  ],
  "REX": [
@@ -2971,6 +3029,13 @@
   }
  ],
  "SCCO": [
+  {
+   "date": "2026-12-16",
+   "verdict": "NOISE",
+   "headline": "Down 6% in a day; Wells Fargo cuts miner ratings",
+   "why": "Analyst downgrade is fear, not business news (InvestED 249). Check copper price and margin if it falls further. Above sticker, so not a buy.",
+   "sources": []
+  },
   {
    "date": "2026-10-24",
    "verdict": "NOISE",
@@ -3077,6 +3142,13 @@
  ],
  "SMCI": [
   {
+   "date": "2026-12-16",
+   "verdict": "PROBLEM",
+   "headline": "Down 14% in 5 days; export probes still unresolved",
+   "why": "Dossier AVOID: must-stay-true 2 (controls fixed, inquiries closed) unmet. No adverse BIS/DOJ finding confirmed (unconfirmed). Price 21.58 vs MOS 10.87; integrity risk, not an event (METHOD 6).",
+   "sources": []
+  },
+  {
    "date": "2026-12-15",
    "verdict": "PROBLEM",
    "headline": "Export probes unresolved; dossier AVOID",
@@ -3163,13 +3235,6 @@
    "verdict": "WATCH",
    "headline": "-11% in a day; ex-exec and Nvidia-customer story",
    "why": "Dossier AVOID. No confirmed finance exit or export finding. $21.65 vs MOS $10.87: no margin of safety.",
-   "sources": []
-  },
-  {
-   "date": "2026-11-11",
-   "verdict": "PROBLEM",
-   "headline": "10-Q trigger stands (OCF negative, debt); -9% in 5 days",
-   "why": "AVOID-dossier trigger (OCF negative four quarters) not cured. Price far above MOS $10.87.",
    "sources": []
   }
  ],
@@ -3280,6 +3345,13 @@
  ],
  "TPL": [
   {
+   "date": "2026-12-16",
+   "verdict": "NOISE",
+   "headline": "Target cut 28% in 30 days",
+   "why": "Analyst cut on valuation, no business news (METHOD 7). On deck.",
+   "sources": []
+  },
+  {
    "date": "2026-11-27",
    "verdict": "WATCH",
    "headline": "-9% in 5 days after $3B all-stock EagleRock deal",
@@ -3370,6 +3442,13 @@
   }
  ],
  "TSSI": [
+  {
+   "date": "2026-12-16",
+   "verdict": "WATCH",
+   "headline": "Down 12% in a day, 15% in 5; cause unconfirmed",
+   "why": "In buy range. Check for news or filing, a customer loss or guidance change, before calling it an event.",
+   "sources": []
+  },
   {
    "date": "2026-12-08",
    "verdict": "WATCH",
@@ -3565,6 +3644,15 @@
    "sources": [
     "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&type=&ticker=VCTR"
    ]
+  }
+ ],
+ "WAL": [
+  {
+   "date": "2026-12-16",
+   "verdict": "NOISE",
+   "headline": "Insider bought $247K; regional banks fall on rate fears",
+   "why": "Context only. Banks fit cash-flow markers poorly.",
+   "sources": []
   }
  ],
  "WMS": [
