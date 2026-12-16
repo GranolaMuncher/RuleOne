@@ -262,6 +262,37 @@ def tranche_flags(text: str, entry: list[float], screen: dict | None) -> list[st
     return flags
 
 
+PRICE_SECTIONS = ("radar", "street", "event", "reduce")
+
+
+def price_flags(text: str, price: float | None) -> list[str]:
+    """METHOD.md proposal 2026-12-13: flag a `$` figure within 15% of the current price that is not the current price
+    (quoted in the Radar, Street, Event or Reduce sections, never the Changelog), and more than one dated Update block
+    in Radar. Scaled figures (M, B, K, %, x) and figures after the word "target" are not prices of the stock."""
+    flags, seen, updates, sec = [], set(), 0, ""
+    for ln in text.splitlines():
+        if ln.startswith("## "):
+            sec = ln[3:].lower()
+            continue
+        if not any(k in sec for k in PRICE_SECTIONS):
+            continue
+        if "radar" in sec and re.match(r"\s*[-*]\s*\**Update \d{4}-\d{2}-\d{2}", ln):
+            updates += 1
+        if not price:
+            continue
+        for m in re.finditer(r"\$\s?(\d[\d,]*(?:\.\d+)?)(?![\d.]*\s?(?:[MBKTmbkt]\b|%|x\b|million|billion))", ln):
+            v = float(m.group(1).replace(",", ""))
+            if abs(v - price) <= 0.005 * price or abs(v - price) > 0.15 * price or v in seen:
+                continue
+            if re.search(r"target[^$]{0,30}$", ln[:m.start()], re.I):
+                continue
+            seen.add(v)
+            flags.append(f"{sec[:12].strip()} section quotes ${v:,.2f}, within 15% of the current price ${price:,.2f}")
+    if updates > 1:
+        flags.append(f"Radar has {updates} dated Update blocks")
+    return flags
+
+
 def record() -> int:
     """Index every dossier's front matter (the site and Holdings read research/rulers/index.json)."""
     rows = []
@@ -279,7 +310,8 @@ def record() -> int:
                      "price_at_update": num(meta.get("price_at_update")), "summary": meta.get("summary", ""),
                      "markers_missing": marker_gaps(p.read_text()),
                      "tranche_flags": tranche_flags(p.read_text(), [x for x in (num(e) for e in meta.get("entry", [])) if x is not None],
-                                                    screen.get(meta["ticker"]))})
+                                                    screen.get(meta["ticker"]))
+                     + price_flags(p.read_text(), num(meta.get("price_at_update")))})
     rows.sort(key=lambda r: (VERDICTS.index(r["verdict"]) if r["verdict"] in VERDICTS else 9, r["ticker"]))
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / "index.json").write_text(json.dumps(rows, indent=1) + "\n")
