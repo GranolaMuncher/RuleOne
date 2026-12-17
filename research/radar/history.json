@@ -1,6 +1,13 @@
 {
  "ABG": [
   {
+   "date": "2026-12-17",
+   "verdict": "WATCH",
+   "headline": "Down 5% in a day; no news in inputs",
+   "why": "Cause unconfirmed. Street EPS growth -12% and debt flag: check the next filing for guidance. Price 210.5.",
+   "sources": []
+  },
+  {
    "date": "2026-10-29",
    "verdict": "WATCH",
    "headline": "Q3 miss, stock +12%; debt >3 years of FCF",
@@ -62,6 +69,13 @@
   }
  ],
  "ADBE": [
+  {
+   "date": "2026-12-17",
+   "verdict": "PROBLEM",
+   "headline": "trigger: FY27 ARR growth guide ~3% stands; fell 9% in 5 days",
+   "why": "Dossier sell trigger (guidance cut within 12 months of new CEO) tripped 9 Dec; must-stay-true 1 under test. Target cut 13% is fear, but story change is unresolved (event check 6). New AI agent news is not a fix. Price 207.89 vs MOS 268.65.",
+   "sources": []
+  },
   {
    "date": "2026-12-16",
    "verdict": "PROBLEM",
@@ -151,13 +165,6 @@
    "verdict": "NOISE",
    "headline": "Black Friday forecasts and an analyst note only",
    "why": "No dossier item touched.",
-   "sources": []
-  },
-  {
-   "date": "2026-11-21",
-   "verdict": "WATCH",
-   "headline": "-9% in 5 days, no company news; $217.71 vs MOS $268.65",
-   "why": "Software AI fears. Dossier: Q4 net new ARR and new CEO on 1 Dec. Downgrade is fear (InvestED 249).",
    "sources": []
   }
  ],
@@ -275,6 +282,13 @@
   }
  ],
  "APO": [
+  {
+   "date": "2026-12-17",
+   "verdict": "NOISE",
+   "headline": "Down 10% in 5 days with alt-manager peers",
+   "why": "Group fall on rate fears (BX -10%) (METHOD 7). Brightspeed credit exposure is context; size unconfirmed.",
+   "sources": []
+  },
   {
    "date": "2026-12-16",
    "verdict": "WATCH",
@@ -454,6 +468,13 @@
  ],
  "BLBD": [
   {
+   "date": "2026-12-17",
+   "verdict": "WATCH",
+   "headline": "Target cut 29% in 30 days; insiders bought ~$115K",
+   "why": "Large revision with street EPS growth -60%: find the reason in guidance or backlog. Could be a story change; do not call EVENT until confirmed.",
+   "sources": []
+  },
+  {
    "date": "2026-12-16",
    "verdict": "WATCH",
    "headline": "Target cut 29% in 30 days; down 12% in 5",
@@ -552,6 +573,13 @@
  ],
  "BX": [
   {
+   "date": "2026-12-17",
+   "verdict": "NOISE",
+   "headline": "Down 10% in 5 days with alt-manager peers",
+   "why": "Market and rate-fear move, no company breach (METHOD 7).",
+   "sources": []
+  },
+  {
    "date": "2026-12-16",
    "verdict": "NOISE",
    "headline": "Down 9% in 5 days with alt-manager peers",
@@ -609,6 +637,13 @@
  ],
  "CB": [
   {
+   "date": "2026-12-17",
+   "verdict": "NOISE",
+   "headline": "Down 8% in 5 days with insurers (TRV -9%)",
+   "why": "Sector move, no company news (METHOD 7).",
+   "sources": []
+  },
+  {
    "date": "2026-10-21",
    "verdict": "NOISE",
    "headline": "Q3 beat; near 52-week high, far above MOS",
@@ -619,6 +654,13 @@
   }
  ],
  "CF": [
+  {
+   "date": "2026-12-17",
+   "verdict": "NOISE",
+   "headline": "Down 10% in 5 days; no company news in inputs",
+   "why": "Fertilizer price move, not value (METHOD 7). Price 107 vs MOS 46.",
+   "sources": []
+  },
   {
    "date": "2026-12-16",
    "verdict": "NOISE",
@@ -1214,6 +1256,13 @@
  ],
  "HCI": [
   {
+   "date": "2026-12-17",
+   "verdict": "WATCH",
+   "headline": "8-K 5.02 officer change; upgraded to Buy",
+   "why": "Read the 8-K; content unconfirmed. Insurer: cash-flow markers fit poorly; peak-earnings flag (EPS 3.7x average).",
+   "sources": []
+  },
+  {
    "date": "2026-11-25",
    "verdict": "WATCH",
    "headline": "8-K: new debt, old agreement ended; looks like refinancing",
@@ -1231,6 +1280,13 @@
   }
  ],
  "HEI": [
+  {
+   "date": "2026-12-17",
+   "verdict": "NOISE",
+   "headline": "Down 8% after a record Q4 beat",
+   "why": "Above sticker (MOS 20.8 vs 364); worry is sentiment. Nothing to buy.",
+   "sources": []
+  },
   {
    "date": "2026-12-16",
    "verdict": "NOISE",
@@ -1350,6 +1406,13 @@
  ],
  "INTU": [
   {
+   "date": "2026-12-17",
+   "verdict": "WATCH",
+   "headline": "Target cut 13%; Chime/TurboTax deal and CFO news",
+   "why": "Sell trigger (growth <6% two years) is close; Q2 guided 6-7%. Check TurboTax units in the 10-Q. A downgrade is fear, not business news (InvestED 249).",
+   "sources": []
+  },
+  {
    "date": "2026-12-16",
    "verdict": "WATCH",
    "headline": "Target cut 13%; dumping Mailchimp for $3.68B",
@@ -1431,15 +1494,6 @@
    "why": "Fear, not news (InvestED 249). Triggers (growth <6% two years, TurboTax units down) untested until Q2 FY27.",
    "sources": [
     "https://www.trefis.com/stock/intu/articles/630491/can-intuit-s-12-cash-yield-lift-it-to-410/2026-12-02"
-   ]
-  },
-  {
-   "date": "2026-12-01",
-   "verdict": "WATCH",
-   "headline": "-13% in 5 days, only commentary; no sell trigger reported",
-   "why": "Needs FY27 growth >=9% and no big stock deals. Target cut 13%: fear, not business news (InvestED 249). Unchanged.",
-   "sources": [
-    "https://finance.yahoo.com/markets/stocks/articles/tax-season-coming-wall-street-080935586.html"
    ]
   }
  ],
@@ -1557,6 +1611,15 @@
    "sources": []
   }
  ],
+ "LAD": [
+  {
+   "date": "2026-12-17",
+   "verdict": "WATCH",
+   "headline": "Down 6% in a day; cause unconfirmed",
+   "why": "On deck. Flags: owner earnings <75% of net income, debt, falling ROIC. Check for news or guidance.",
+   "sources": []
+  }
+ ],
  "LDOS": [
   {
    "date": "2026-11-05",
@@ -1625,6 +1688,15 @@
    "verdict": "WATCH",
    "headline": "Officer change 11-16",
    "why": "Read the 8-K for a CFO exit.",
+   "sources": []
+  }
+ ],
+ "LPLA": [
+  {
+   "date": "2026-12-17",
+   "verdict": "NOISE",
+   "headline": "Down 12% in 5 days; recruiting news is fine",
+   "why": "No adverse company news; group and rate move (METHOD 7).",
    "sources": []
   }
  ],
@@ -1775,6 +1847,13 @@
  ],
  "LULU": [
   {
+   "date": "2026-12-17",
+   "verdict": "WATCH",
+   "headline": "Down 3% on the day after the reset; no new news",
+   "why": "Must-stay-true 3 unmet; footwear exit may be a one-off (event check 3). Check 10-Q for gross margin vs the 50% sell line. Carried forward.",
+   "sources": []
+  },
+  {
    "date": "2026-12-16",
    "verdict": "WATCH",
    "headline": "Down 9% in 5 days after reset; Americas comps -19%",
@@ -1861,15 +1940,6 @@
    "why": "Follows leadership overhaul; no sell trigger hit yet, but watch gross margin (<50%), comps and further CEO turnover. Details unconfirmed.",
    "sources": [
     "https://finance.yahoo.com/markets/stocks/articles/lululemon-reorganizes-fabric-team-product-202148660.html"
-   ]
-  },
-  {
-   "date": "2026-10-13",
-   "verdict": "WATCH",
-   "headline": "Product-line cuts and turnaround coverage; price $94.5 vs MOS $182",
-   "why": "No dossier sell trigger hit; 'further CEO turnover' is still the one to watch. Product fix is an event only if solvable in 1-3 years (event checks 3-4).",
-   "sources": [
-    "https://qz.com/lululemon-under-armour-retailers-cutting-product-lines-profits-101226"
    ]
   }
  ],
@@ -2000,6 +2070,13 @@
  ],
  "MSFT": [
   {
+   "date": "2026-12-17",
+   "verdict": "WATCH",
+   "headline": "Down 11% in 5 days, 23% in six weeks; AI-spend worry",
+   "why": "On deck. Fear about capex, not a confirmed moat breach. Price 439.9 vs MOS 287. Watch capex vs FCF in the next filing (event check 5).",
+   "sources": []
+  },
+  {
    "date": "2026-12-05",
    "verdict": "NOISE",
    "headline": "Down 6% on the OpenAI revenue miss, market-wide AI selloff",
@@ -2008,6 +2085,13 @@
   }
  ],
  "MTDR": [
+  {
+   "date": "2026-12-17",
+   "verdict": "WATCH",
+   "headline": "Down 13% in 5 days; five insider buys 15-16 Dec (~$304K)",
+   "why": "Cause unconfirmed, likely oil price (METHOD 7). Insider buying is context only. Debt flag leaves event check 5 unclear. Price 42.61 vs MOS 23.47.",
+   "sources": []
+  },
   {
    "date": "2026-12-16",
    "verdict": "WATCH",
@@ -2088,18 +2172,16 @@
    "headline": "-8% again though Q3 was a record; insider bought $105k",
    "why": "Energy names moved together (METHOD 7). Insider buy is context only. Check net debt (event check 5).",
    "sources": []
-  },
-  {
-   "date": "2026-11-05",
-   "verdict": "NOISE",
-   "headline": "-10% again though Q3 beat",
-   "why": "Energy names fell together; price not value (METHOD 7). Read net debt (check 5).",
-   "sources": [
-    "https://finance.yahoo.com/energy/articles/matador-resources-co-mtdr-q3-231246835"
-   ]
   }
  ],
  "MU": [
+  {
+   "date": "2026-12-17",
+   "verdict": "WATCH",
+   "headline": "Up 8% before earnings due today after close",
+   "why": "Peak-earnings flag: Sticker uses capped EPS, so 757 vs MOS 75 is not a bargain. Target cut 11% is fear. Judge the print vs the margin must-stay-true; no action on the pop.",
+   "sources": []
+  },
   {
    "date": "2026-12-15",
    "verdict": "WATCH",
@@ -2496,6 +2578,13 @@
  ],
  "OPFI": [
   {
+   "date": "2026-12-17",
+   "verdict": "NOISE",
+   "headline": "Down 7% in a day",
+   "why": "Dossier TOO HARD; no news. Check charge-offs vs the 40% sell line at the next 10-Q.",
+   "sources": []
+  },
+  {
    "date": "2026-11-07",
    "verdict": "NOISE",
    "headline": "Street target cut 21%; 10-Q filed",
@@ -2540,6 +2629,13 @@
   }
  ],
  "ORCL": [
+  {
+   "date": "2026-12-17",
+   "verdict": "WATCH",
+   "headline": "Up 14% in a day after 10-Q; target cut 13%; debt flag stands",
+   "why": "Debt over 3 years of FCF: a fix needing new debt fails event check 5. Capex/FCF from the 10-Q unconfirmed. A pop is not a reason to buy.",
+   "sources": []
+  },
   {
    "date": "2026-12-16",
    "verdict": "WATCH",
@@ -2805,6 +2901,13 @@
  ],
  "POWL": [
   {
+   "date": "2026-12-17",
+   "verdict": "NOISE",
+   "headline": "Target cut 18% in 30 days; up 6% on the day",
+   "why": "Only 4 analysts; no business news. Price and target moves are not value (METHOD 7).",
+   "sources": []
+  },
+  {
    "date": "2026-12-15",
    "verdict": "WATCH",
    "headline": "Target cut 18% on AI-power ramp-down fear",
@@ -2869,6 +2972,13 @@
  ],
  "PRI": [
   {
+   "date": "2026-12-17",
+   "verdict": "WATCH",
+   "headline": "8-K 5.02 leadership change; down 10% in 5 days",
+   "why": "Company calls it positioning board and senior leadership for the future, which sounds like planned succession. Confirm no CEO/CFO exit in the 8-K. Price 262 vs MOS 70.",
+   "sources": []
+  },
+  {
    "date": "2026-12-16",
    "verdict": "WATCH",
    "headline": "8-K 5.02 leadership change",
@@ -2877,6 +2987,13 @@
   }
  ],
  "QFIN": [
+  {
+   "date": "2026-12-17",
+   "verdict": "NOISE",
+   "headline": "Target cut 21% in 30 days; up 2%",
+   "why": "Dossier TOO HARD; analyst cut is not business news.",
+   "sources": []
+  },
   {
    "date": "2026-12-16",
    "verdict": "WATCH",
@@ -2956,13 +3073,6 @@
    "verdict": "NOISE",
    "headline": "-7% in a day with Asian ADRs, no company news",
    "why": "Dossier TOO HARD, no sell trigger hit; $5.26 below MOS $7.90. Market move (METHOD 7). Watch for regulatory news.",
-   "sources": []
-  },
-  {
-   "date": "2026-10-21",
-   "verdict": "NOISE",
-   "headline": "-10% in 5 days with Asian ADRs, no news",
-   "why": "Dossier TOO HARD, no named trigger hit; below MOS $7.88. Watch regulatory news.",
    "sources": []
   }
  ],
@@ -3142,6 +3252,13 @@
  ],
  "SMCI": [
   {
+   "date": "2026-12-17",
+   "verdict": "PROBLEM",
+   "headline": "Up 9%; Alibaba-linked Nvidia chip access report unresolved",
+   "why": "Dossier AVOID: must-stay-true 2 (controls fixed, inquiries closed) is unmet. Export-control chatter is integrity risk, not an event (METHOD 6). A pop is not a reason to act.",
+   "sources": []
+  },
+  {
    "date": "2026-12-16",
    "verdict": "PROBLEM",
    "headline": "Down 14% in 5 days; export probes still unresolved",
@@ -3228,13 +3345,6 @@
    "verdict": "NOISE",
    "headline": "Whipsaw on AI server pricing report",
    "why": "Dossier AVOID; no sell trigger reported. Price moves only.",
-   "sources": []
-  },
-  {
-   "date": "2026-11-21",
-   "verdict": "WATCH",
-   "headline": "-11% in a day; ex-exec and Nvidia-customer story",
-   "why": "Dossier AVOID. No confirmed finance exit or export finding. $21.65 vs MOS $10.87: no margin of safety.",
    "sources": []
   }
  ],
@@ -3344,6 +3454,13 @@
   }
  ],
  "TPL": [
+  {
+   "date": "2026-12-17",
+   "verdict": "NOISE",
+   "headline": "Target cut 28% in 30 days",
+   "why": "Analyst valuation cut, no business news (METHOD 7).",
+   "sources": []
+  },
   {
    "date": "2026-12-16",
    "verdict": "NOISE",
@@ -3648,6 +3765,13 @@
  ],
  "WAL": [
   {
+   "date": "2026-12-17",
+   "verdict": "NOISE",
+   "headline": "Insider bought $247K",
+   "why": "Context only; banks fit cash-flow markers poorly.",
+   "sources": []
+  },
+  {
    "date": "2026-12-16",
    "verdict": "NOISE",
    "headline": "Insider bought $247K; regional banks fall on rate fears",
@@ -3665,6 +3789,13 @@
   }
  ],
  "XPEL": [
+  {
+   "date": "2026-12-17",
+   "verdict": "WATCH",
+   "headline": "Down 5% in a day; cause unconfirmed",
+   "why": "On deck. Check for news or a filing before judging.",
+   "sources": []
+  },
   {
    "date": "2026-11-04",
    "verdict": "WATCH",
