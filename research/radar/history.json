@@ -77,6 +77,15 @@
  ],
  "ADBE": [
   {
+   "date": "2026-12-19",
+   "verdict": "PROBLEM",
+   "headline": "trigger: FY27 ARR guide ~3%; exec chair sold 100k shares",
+   "why": "Dossier sell trigger half met (ARR growth <6% two years). Form 4 cites tax and estate planning. Story change unresolved (event check 6). Price 207.89 vs MOS 268.65.",
+   "sources": [
+    "https://247wallst.com/investing/2026/12/18/adobe-stock-executive-chair-just-sold-41-of-his-shares/"
+   ]
+  },
+  {
    "date": "2026-12-18",
    "verdict": "PROBLEM",
    "headline": "trigger: FY27 ARR growth guide ~3% stands; down 9% in 5 days",
@@ -165,15 +174,6 @@
    "why": "Dossier trigger (guidance cut within 12 months of new CEO) not met. Read the filing for comp or departures. Event check 6.",
    "sources": [
     "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=796343&type=8-K"
-   ]
-  },
-  {
-   "date": "2026-12-01",
-   "verdict": "NOISE",
-   "headline": "AI-kill commentary at 12x earnings",
-   "why": "Commentary only; price 234.79 vs MOS 268.65.",
-   "sources": [
-    "https://finance.yahoo.com/technology/ai/articles/wall-street-says-ai-kill-080949948.html"
    ]
   }
  ],
@@ -493,6 +493,15 @@
  ],
  "BLBD": [
   {
+   "date": "2026-12-19",
+   "verdict": "WATCH",
+   "headline": "Down 15% in 5 days; FY27 EBITDA guide below consensus",
+   "why": "Search shows a ~24% drop on 3 Dec on weak guidance; target cut 29%. Flags: PE<5, owner earnings <75% of net income. Check the 10-K for temporary vs changed story (event checks 3, 6). Unconfirmed.",
+   "sources": [
+    "https://finviz.com/news/429528/why-is-blue-bird-stock-falling-today-despite-record-annual-results"
+   ]
+  },
+  {
    "date": "2026-12-18",
    "verdict": "WATCH",
    "headline": "Target cut 29% in 30 days",
@@ -573,15 +582,6 @@
    "verdict": "WATCH",
    "headline": "Falls 25% on a beat; FY27 called an 'investment year'",
    "why": "Event checks 3-5: is the drop temporary, does the fix need no debt? No FY27 numbers or debt mention found; 78% decline is an analyst worry, unconfirmed. Price $56.98 vs MOS $35.52.",
-   "sources": [
-    "https://www.fool.com/investing/2026/12/03/why-blue-bird-corporation-stock-crashed-today/"
-   ]
-  },
-  {
-   "date": "2026-12-03",
-   "verdict": "WATCH",
-   "headline": "-25% on a beat; FY27 called an 'investment year'",
-   "why": "Event checks 3, 4 and 5: is the earnings drop temporary (\u22643 years) and fixed without new debt? Price $56.98 vs MOS $35.52. FY27 guidance figures unconfirmed.",
    "sources": [
     "https://www.fool.com/investing/2026/12/03/why-blue-bird-corporation-stock-crashed-today/"
    ]
@@ -1029,6 +1029,15 @@
  ],
  "DKS": [
   {
+   "date": "2026-12-19",
+   "verdict": "NOISE",
+   "headline": "Down 8% in 5 days with retail group",
+   "why": "Peer news (Nike miss, Academy buyback). Debt flag: event check 5. METHOD 7.",
+   "sources": [
+    "https://finance.yahoo.com/markets/article/nikes-earnings-disaster-shows-its-turnaround-is-going-nowhere-103407545.html"
+   ]
+  },
+  {
    "date": "2026-12-08",
    "verdict": "WATCH",
    "headline": "Down 16% in 5 days; four 13D/A filings 2026-12-07",
@@ -1356,6 +1365,15 @@
   }
  ],
  "HRB": [
+  {
+   "date": "2026-12-19",
+   "verdict": "NOISE",
+   "headline": "$5M settlement with 32 states over free-filing steering",
+   "why": "Restitution $13.50 per case for 2016-2018; no direct business impact reported. Old conduct, small cost.",
+   "sources": [
+    "https://finance.yahoo.com/economy/policy/articles/h-r-block-charged-taxpayers-113000414.html"
+   ]
+  },
   {
    "date": "2026-11-11",
    "verdict": "WATCH",
@@ -2167,6 +2185,13 @@
  ],
  "MTDR": [
   {
+   "date": "2026-12-19",
+   "verdict": "NOISE",
+   "headline": "Down 11% in 5 days, no company news",
+   "why": "Likely oil or group move (METHOD 7). Debt flag: event check 5.",
+   "sources": []
+  },
+  {
    "date": "2026-12-18",
    "verdict": "WATCH",
    "headline": "Down 13% in 5 days; insiders bought ~$209K",
@@ -2246,16 +2271,18 @@
    "headline": "-18% in 5 days despite record Q3; insiders bought again 11-09",
    "why": "Oil-driven price move. Insider buys are context only. $50 vs MOS $23.",
    "sources": []
-  },
-  {
-   "date": "2026-11-07",
-   "verdict": "NOISE",
-   "headline": "-17% in 5 days with a record Q3; insiders bought ~$105k",
-   "why": "Energy names fell together (METHOD 7). Insider buying is context only. Check net debt (event check 5).",
-   "sources": []
   }
  ],
  "MU": [
+  {
+   "date": "2026-12-19",
+   "verdict": "WATCH",
+   "headline": "Earnings met cycle-peak fears; Bernstein cut, Goldman upgraded",
+   "why": "Peak-earnings flag (EPS 4.4x average); 757 vs MOS 75 is no bargain. Check capex and DRAM pricing in the 10-Q.",
+   "sources": [
+    "https://cryptobriefing.com/micron-bernstein-downgrade-goldman-upgrade/"
+   ]
+  },
   {
    "date": "2026-12-18",
    "verdict": "WATCH",
@@ -2337,13 +2364,6 @@
    "verdict": "NOISE",
    "headline": "-12% in 5 days in memory/AI sell-off",
    "why": "Above MOS $513; no business break shown (METHOD 7).",
-   "sources": []
-  },
-  {
-   "date": "2026-10-20",
-   "verdict": "NOISE",
-   "headline": "-15% in 5 days with the AI-hardware sell-off",
-   "why": "No business break in headlines; price $879 still above MOS $513. Market-wide move (METHOD 7).",
    "sources": []
   }
  ],
@@ -2668,6 +2688,13 @@
  ],
  "OPFI": [
   {
+   "date": "2026-12-19",
+   "verdict": "NOISE",
+   "headline": "Down 6% in a day, no news",
+   "why": "Dossier TOO HARD. Check charge-offs vs the 40% sell line at the next 10-Q.",
+   "sources": []
+  },
+  {
    "date": "2026-12-18",
    "verdict": "NOISE",
    "headline": "Down 7% in a day",
@@ -2726,6 +2753,15 @@
   }
  ],
  "ORCL": [
+  {
+   "date": "2026-12-19",
+   "verdict": "WATCH",
+   "headline": "Target cut 13%; Burry flags new risk",
+   "why": "Debt over 3 years of FCF: a fix needing new debt fails event check 5. A rally is not a reason to buy.",
+   "sources": [
+    "https://www.thestreet.com/investing/stocks/michael-burry-sees-new-risk-for-nvidia-and-oracle-stock"
+   ]
+  },
   {
    "date": "2026-12-18",
    "verdict": "WATCH",
@@ -2814,15 +2850,6 @@
    "headline": "Credit swaps widen again; shares below $116 sale price",
    "why": "Debt/equity funds the AI build-out (event check 5, debt marker). Cause of today's move unconfirmed; check debt and FCF in the next 10-Q.",
    "sources": []
-  },
-  {
-   "date": "2026-10-31",
-   "verdict": "WATCH",
-   "headline": "-10% in a day; debt over 3 years of FCF",
-   "why": "Check 5 fails on the screen, so no EVENT. Cause of drop unconfirmed. $126 vs MOS $27.",
-   "sources": [
-    "https://247wallst.com/investing/2026/10/30/oracle-just-told-investors-what-many-already-knew/"
-   ]
   }
  ],
  "PARR": [
@@ -3110,6 +3137,13 @@
  ],
  "QFIN": [
   {
+   "date": "2026-12-19",
+   "verdict": "NOISE",
+   "headline": "Target cut 18%; up 27% in 5 days",
+   "why": "Dossier TOO HARD; no sell trigger hit.",
+   "sources": []
+  },
+  {
    "date": "2026-12-18",
    "verdict": "NOISE",
    "headline": "Target cut 20%; up 24% in 5 days",
@@ -3188,13 +3222,6 @@
    "verdict": "WATCH",
    "headline": "Q3 results: profit RMB 417M, above the RMB 300M floor",
    "why": "Dossier TOO HARD. Check Q4 volume trend against the 'volume down again' trigger.",
-   "sources": []
-  },
-  {
-   "date": "2026-10-31",
-   "verdict": "NOISE",
-   "headline": "-6% with Asian ADRs, no company news",
-   "why": "Dossier TOO HARD, no named trigger hit. Market move (METHOD 7).",
    "sources": []
   }
  ],
@@ -3543,6 +3570,13 @@
  ],
  "TBBK": [
   {
+   "date": "2026-12-19",
+   "verdict": "WATCH",
+   "headline": "8-K item 5.02 officer change",
+   "why": "Content unconfirmed; read the 8-K.",
+   "sources": []
+  },
+  {
    "date": "2026-11-04",
    "verdict": "WATCH",
    "headline": "-8% in 5 days after Q3; cause unconfirmed",
@@ -3688,6 +3722,13 @@
   }
  ],
  "TSSI": [
+  {
+   "date": "2026-12-19",
+   "verdict": "WATCH",
+   "headline": "Insider bought $288,500",
+   "why": "Context only; micro-cap. Confirm the business first.",
+   "sources": []
+  },
   {
    "date": "2026-12-16",
    "verdict": "WATCH",
