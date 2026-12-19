@@ -1,18 +1,15 @@
-{
- "date": "2026-12-13",
- "summary": "No dossier is a buy: ADBE moved to AVOID after its guide cut, and SMCI and NVDA carry integrity problems on Radar. CARG is the only dossier name under tranche 1 ($33.48 vs $34) and its traffic question is open. The Professor found no majors, but seven dossiers still quote stale prices.",
+{"date": "2026-12-19",
+ "summary": "No dossier is a buy this week: all are WATCH, AVOID or TOO HARD. CARG is under tranche 1 ($32.09 vs $34) but its traffic question is open, and ADBE stays AVOID after the ~3% ARR guide. The Professor found no majors; the AX, FUTU, NTES and QFIN dossiers are stale and already on the watchlist.",
  "decisions": [
-  {"ticker": "ADBE", "question": "Pass on ADBE until ARR growth of ~3% is shown to be a floor?", "why": "9 Dec guide tripped the guidance-cut trigger; screen still says BUY at $207.89 but its Sticker uses old growth.", "link": "/rulers/ADBE/"},
-  {"ticker": "CARG", "question": "Start tranche 1 at $34, or wait for the next 10-Q on traffic?", "why": "Price $33.48 is under tranche 1, but users are down 5% and event checks 1-2 fail.", "link": "/rulers/CARG/"},
-  {"ticker": "NTES", "question": "Act at tranche 1 ($98) after a refresh, or wait for a second quarter?", "why": "Price $99.85 is about at tranche 1 after a soft Q3; dossier is stale (2026-11-21); earnings 23 Dec.", "link": "/rulers/NTES/"},
-  {"ticker": "BLBD", "question": "Have the analyst write a full dossier on BLBD now?", "why": "BUY* after a ~30% drop on the FY27 guide; EBITDA figures conflict and debt funding is unchecked.", "link": "/radar/"},
-  {"ticker": "ORCL", "question": "Drop ORCL and MU from your buy list as screen artefacts?", "why": "Prices ($97 and $757) are far above Sticker ($33 and $151); ORCL's build-out is debt-funded.", "link": "/rulers/ORCL/"}
+  {"ticker": "CARG", "question": "Wait for the next 10-Q (traffic, churn) before starting tranche 1 at $34?", "why": "Price $32.09 is under tranche 1 but users are down 5% and event checks 1-2 still fail.", "link": "/rulers/CARG/"},
+  {"ticker": "ADBE", "question": "Pass until ~3% ARR growth is shown to be a floor?", "why": "The 9 Dec guide tripped the sell trigger; the screen's BUY uses growth that no longer exists.", "link": "/rulers/ADBE/"},
+  {"ticker": "NTES", "question": "Wait for the refreshed dossier and the 23 Dec result before acting near $98?", "why": "Price $107 is above tranche 1; the dossier is from 21 Nov and games growth is the test.", "link": "/rulers/NTES/"},
+  {"ticker": "MU", "question": "Drop MU, CF, MTG and HRB from your buy list?", "why": "Each BUY* rests on a price above Sticker or a peak-cycle Sticker; analysts' targets are not value.", "link": "/street/"}
  ],
  "actions": [
-  {"ticker": "ADBE", "action": "review story", "reason": "FY27 ARR guide ~3% broke the thesis; AVOID, ladder suspended"},
-  {"ticker": "CARG", "action": "review story", "reason": "2% under tranche 1 but traffic down and event checks 1-2 fail"},
-  {"ticker": "INTU", "action": "review story", "reason": "$277 vs tranche 1 $192; Q2 guide near the <6% sell trigger"},
-  {"ticker": "LULU", "action": "hold", "reason": "$95.68 level with cash-flow values; margin below the 54% floor"},
-  {"ticker": "BLBD", "action": "review story", "reason": "~30% drop on FY27 guide; cause and debt funding unconfirmed"}
- ]
-}
+  {"ticker": "CARG", "action": "review story", "reason": "Under tranche 1 but traffic question open; WATCH, not a buy."},
+  {"ticker": "ADBE", "action": "pass", "reason": "AVOID: ~3% ARR guide broke the thesis; ladder suspended."},
+  {"ticker": "NTES", "action": "hold", "reason": "Above tranche 1 ($107 vs $98); dossier stale, reports 23 Dec."},
+  {"ticker": "INTU", "action": "review story", "reason": "Q2 guide 6-7% near the <6% sell trigger; check TurboTax units."},
+  {"ticker": "BLBD", "action": "review story", "reason": "Guide reset and target cut 29%; reason unconfirmed."}
+ ]}
