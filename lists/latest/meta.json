@@ -1,11 +1,11 @@
 {
-  "run_date": "2026-12-13",
-  "generated_utc": "2026-12-13T03:05:45.209011+00:00",
-  "universe": 5742,
-  "with_data": 4549,
-  "stage1": 276,
-  "valued": 269,
-  "price_date": "2026-12-11",
+  "run_date": "2026-12-19",
+  "generated_utc": "2026-12-19T16:01:52.004263+00:00",
+  "universe": 5733,
+  "with_data": 4533,
+  "stage1": 279,
+  "valued": 271,
+  "price_date": "2026-12-18",
   "params": {
     "min_score": 0.6,
     "min_revenue": 50000000.0,
@@ -17,6 +17,6 @@
     "no_universe": false
   },
   "quarantined": 0,
-  "universe_rows": 5742,
-  "universe_priced": 5742
+  "universe_rows": 5733,
+  "universe_priced": 5733
 }
