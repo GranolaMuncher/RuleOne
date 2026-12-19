@@ -32,3 +32,11 @@ date,agent,ticker,verdict,price,spy,tranche1,note
 2026-12-10,radar,NVDA,PROBLEM,127.53,705.29,,"Late 10-Q, control weaknesses, export-control probe, possible fines"
 2026-12-12,radar,SMCI,PROBLEM,21.58,705.29,,Down 17% in 5 days on export probes and AI-server selloff
 2026-12-08,radar,SMCI,PROBLEM,21.58,705.29,,trigger: Taiwan probes AI server shipments to China; stock -11%
+2026-12-19,radar,ADBE,PROBLEM,205.09,727.39,,trigger: FY27 ARR guide ~3%; exec chair sold 100k shares
+2026-12-18,radar,ADBE,PROBLEM,205.09,727.39,,trigger: FY27 ARR growth guide ~3% stands; down 9% in 5 days
+2026-12-17,radar,ADBE,PROBLEM,205.09,727.39,,trigger: FY27 ARR growth guide ~3% stands; fell 9% in 5 days
+2026-12-16,radar,ADBE,PROBLEM,205.09,727.39,,trigger: FY27 ARR growth guided ~3%; guidance-cut trigger stands
+2026-12-15,radar,ADBE,PROBLEM,205.09,727.39,,trigger: FY27 ARR growth guided ~3%; carried forward
+2026-12-17,radar,SMCI,PROBLEM,26.06,727.39,,Up 9%; Alibaba-linked Nvidia chip access report unresolved
+2026-12-16,radar,SMCI,PROBLEM,26.06,727.39,,Down 14% in 5 days; export probes still unresolved
+2026-12-15,radar,SMCI,PROBLEM,26.06,727.39,,Export probes unresolved; dossier AVOID
