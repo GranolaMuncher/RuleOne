@@ -1,20 +1,24 @@
-{"date":"2026-12-19","summary":"Quiet company news after a week of 8-15% drops in many BUY* names with no company news (METHOD 7). ADBE remains the dossier PROBLEM: the FY27 ~3% ARR guide stands and the executive chair sold 100,000 shares. MU fell on cycle-peak worry; BLBD fell on a weak FY27 EBITDA guide and needs research. Not investment advice.",
-"items":[
-{"ticker":"ADBE","verdict":"PROBLEM","headline":"trigger: FY27 ARR guide ~3%; exec chair sold 100k shares","why":"Dossier sell trigger half met (ARR growth <6% two years). Form 4 cites tax and estate planning. Story change unresolved (event check 6). Price 207.89 vs MOS 268.65.","sources":["https://247wallst.com/investing/2026/12/18/adobe-stock-executive-chair-just-sold-41-of-his-shares/"]},
-{"ticker":"BLBD","verdict":"WATCH","headline":"Down 15% in 5 days; FY27 EBITDA guide below consensus","why":"Search shows a ~24% drop on 3 Dec on weak guidance; target cut 29%. Flags: PE<5, owner earnings <75% of net income. Check the 10-K for temporary vs changed story (event checks 3, 6). Unconfirmed.","sources":["https://finviz.com/news/429528/why-is-blue-bird-stock-falling-today-despite-record-annual-results"]},
-{"ticker":"MU","verdict":"WATCH","headline":"Earnings met cycle-peak fears; Bernstein cut, Goldman upgraded","why":"Peak-earnings flag (EPS 4.4x average); 757 vs MOS 75 is no bargain. Check capex and DRAM pricing in the 10-Q.","sources":["https://cryptobriefing.com/micron-bernstein-downgrade-goldman-upgrade/"]},
-{"ticker":"ORCL","verdict":"WATCH","headline":"Target cut 13%; Burry flags new risk","why":"Debt over 3 years of FCF: a fix needing new debt fails event check 5. A rally is not a reason to buy.","sources":["https://www.thestreet.com/investing/stocks/michael-burry-sees-new-risk-for-nvidia-and-oracle-stock"]},
-{"ticker":"HRB","verdict":"NOISE","headline":"$5M settlement with 32 states over free-filing steering","why":"Restitution $13.50 per case for 2016-2018; no direct business impact reported. Old conduct, small cost.","sources":["https://finance.yahoo.com/economy/policy/articles/h-r-block-charged-taxpayers-113000414.html"]},
-{"ticker":"DKS","verdict":"NOISE","headline":"Down 8% in 5 days with retail group","why":"Peer news (Nike miss, Academy buyback). Debt flag: event check 5. METHOD 7.","sources":["https://finance.yahoo.com/markets/article/nikes-earnings-disaster-shows-its-turnaround-is-going-nowhere-103407545.html"]},
-{"ticker":"TBBK","verdict":"WATCH","headline":"8-K item 5.02 officer change","why":"Content unconfirmed; read the 8-K.","sources":[]},
-{"ticker":"TSSI","verdict":"WATCH","headline":"Insider bought $288,500","why":"Context only; micro-cap. Confirm the business first.","sources":[]},
-{"ticker":"OPFI","verdict":"NOISE","headline":"Down 6% in a day, no news","why":"Dossier TOO HARD. Check charge-offs vs the 40% sell line at the next 10-Q.","sources":[]},
-{"ticker":"QFIN","verdict":"NOISE","headline":"Target cut 18%; up 27% in 5 days","why":"Dossier TOO HARD; no sell trigger hit.","sources":[]},
-{"ticker":"MTDR","verdict":"NOISE","headline":"Down 11% in 5 days, no company news","why":"Likely oil or group move (METHOD 7). Debt flag: event check 5.","sources":[]}
-],
-"guru_moves":[
-{"guru":"Dalal Street (Mohnish Pabrai)","ticker":"KSPI","change":"added","weight":0.0544,"report":"2026-09-30"},
-{"guru":"Baupost (Seth Klarman)","ticker":"HONA","change":"new","weight":0.0348,"report":"2026-09-30"},
-{"guru":"Baupost (Seth Klarman)","ticker":"SITE","change":"new","weight":0.0223,"report":"2026-09-30"},
-{"guru":"Himalaya Capital (Li Lu)","ticker":"TME","change":"added","weight":0.0311,"report":"2026-09-30"},
-{"guru":"Akre Capital","ticker":"ABNB","change":"sold","weight":0.0,"report":"2026-09-30"}]}
+{"date": "2026-12-22",
+ "summary": "ADBE is the one standing dossier trigger (FY27 ~3% ARR guide, no fix). PGR agreed to buy Fetch for ~$1.2B cash (check funding). BRBR's chairman died. CARG's move is a read-through from the Cars.com takeover, not a CarGurus deal. MU, DHI and VCTR fell on market and group moves (METHOD 7). Not investment advice.",
+ "items": [
+  {"ticker": "ADBE", "verdict": "PROBLEM", "headline": "trigger: FY27 ARR growth guide ~3% stands; no fix", "why": "Dossier sell trigger (guidance cut within 12 months of new CEO) tripped 9 Dec. Target cut 13% is fear, but story change unresolved (event check 6). Price 205.09 vs MOS 268.65.", "sources": ["https://finance.yahoo.com/markets/stocks/articles/adobe-adbe-trading-discount-expands-010921988.html"]},
+  {"ticker": "PGR", "verdict": "WATCH", "headline": "Agrees to buy Fetch Pet Insurance for ~$1.2B cash", "why": "No dossier trigger hit. Check funding (sell line: debt >30% of capital; event check 5) and Q4 combined ratio.", "sources": ["https://www.insurancebusinessmag.com/us/news/mergers-acquisitions/progressive-bets-1-2-billion-on-pet-insurance-with-fetch-acquisition-601666.aspx"]},
+  {"ticker": "BLBD", "verdict": "WATCH", "headline": "Target cut 29% after weak FY27 EBITDA guide", "why": "Temporary vs changed story unconfirmed (event checks 3 and 6). Check backlog and guide in the 10-K.", "sources": ["https://finance.yahoo.com/markets/stocks/articles/blue-bird-blbd-stock-fair-041550286.html"]},
+  {"ticker": "LULU", "verdict": "WATCH", "headline": "Lowest weekly close since 2018; Street EPS -32%", "why": "Fear is real but the new CEO plan is unproven; event vs story change unsettled (event checks 3, 4, 6).", "sources": ["https://247wallst.com/investing/2026/12/21/lululemon-stock-just-had-its-lowest-weekly-close-since-2018-time-to-buy-the-dip/"]},
+  {"ticker": "BRBR", "verdict": "WATCH", "headline": "Chairman Rob Vitale died 18 Dec", "why": "Not a dossier sell trigger. Check succession and governance. Price is above the 16.00 trim line.", "sources": ["https://finviz.com/news/435335/bellring-brands-announces-the-passing-of-chairman-robert-v-vitale"]},
+  {"ticker": "URBN", "verdict": "WATCH", "headline": "Two Schedule 13D/A filings on 21 Dec", "why": "Content unconfirmed; read who filed and why before it counts.", "sources": []},
+  {"ticker": "NVMI", "verdict": "WATCH", "headline": "Chairman Oppenhaim sets exit date; stock -5%", "why": "Board change, not a moat break (event check 6). Read the 6-K for the successor. Far above MOS.", "sources": ["https://finance.yahoo.com/markets/stocks/articles/nova-stock-falls-chairman-eitan-175057096.html"]},
+  {"ticker": "MU", "verdict": "NOISE", "headline": "Down 7% in a day; target cut 16%", "why": "Cycle-peak worry on a stock far above MOS (METHOD 7). Nothing to buy.", "sources": ["https://www.tikr.com/blog/chips-best-two-days-since-2002-look-like-a-dot-com-bear-market-rally-per-btig-microns-bounce-may-not-hold"]},
+  {"ticker": "DHI", "verdict": "NOISE", "headline": "Down 11% in 5 days, no company news", "why": "Housing group and market move (METHOD 7).", "sources": []},
+  {"ticker": "VCTR", "verdict": "NOISE", "headline": "Down 9% in 5 days, no company news", "why": "Market move; near 52-week high (value-trap check).", "sources": []},
+  {"ticker": "CARG", "verdict": "NOISE", "headline": "Up 5% on Cars.com (CARS) takeover read-through", "why": "Capital One pays $17.00 cash for Cars.com, a different company. No CarGurus deal; no dossier trigger.", "sources": ["https://www.sec.gov/Archives/edgar/data/0000927628/000119312526504393/d193636d8k.htm"]},
+  {"ticker": "KLAC", "verdict": "NOISE", "headline": "Down 3% on chip-export bill talk; new director", "why": "Policy headline moves price; details unconfirmed. Above sticker.", "sources": ["https://finance.yahoo.com/markets/stocks/articles/kla-klac-still-undervalued-board-220627776.html"]}
+ ],
+ "guru_moves": [
+  {"guru": "Dalal Street (Mohnish Pabrai)", "ticker": "KSPI", "change": "added", "weight": 0.0544, "report": "2026-09-30"},
+  {"guru": "Baupost (Seth Klarman)", "ticker": "HONA", "change": "new", "weight": 0.0348, "report": "2026-09-30"},
+  {"guru": "Himalaya Capital (Li Lu)", "ticker": "TME", "change": "added", "weight": 0.0311, "report": "2026-09-30"},
+  {"guru": "Baupost (Seth Klarman)", "ticker": "SITE", "change": "new", "weight": 0.0223, "report": "2026-09-30"},
+  {"guru": "Pershing Square (Bill Ackman)", "ticker": "MSFT", "change": "new", "weight": 0.1526, "report": "2026-03-31"},
+  {"guru": "Akre Capital", "ticker": "ABNB", "change": "sold", "weight": 0.0, "report": "2026-09-30"}
+ ]}
