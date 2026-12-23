@@ -351,3 +351,16 @@ def test_float_financials_are_lenders_and_capped_at_street():
     assert street_cap_float(0.03, 0.039, "Fire, Marine & Casualty Insurance") == (0.03, "")
     assert street_cap_float(0.15, 0.039, "Services-Prepackaged Software") == (0.15, "")
     assert street_cap_float(0.15, None, "Life Insurance") == (0.15, "")
+
+
+def test_insurer_earnings_methods_and_agreement():
+    """InvestED METHOD proposal 2026-11-28: earnings Ten Cap and Payback beside the n/a cash-flow ones."""
+    from ruleone.valuation import earnings_methods, methods_agree
+    em = earnings_methods(500e6, 10e6, 100e6, 0.04)          # NI $500M, 10M shares, $100M debt
+    assert em["ten_cap_earnings"] == (5e9 - 100e6) / 10e6
+    assert em["payback_earnings_flat"] == 8 * 50.0
+    assert em["payback_earnings_rule"] > em["payback_earnings_flat"]
+    assert earnings_methods(-1.0, 10e6, 0, 0.04)["ten_cap_earnings"] is None
+    assert earnings_methods(500e6, 10e6, 0, None)["payback_earnings_rule"] is None
+    assert methods_agree(300, 100, None, None, em["ten_cap_earnings"], em["payback_earnings_rule"]) == 2
+    assert methods_agree(300, 100, None, None) == 0

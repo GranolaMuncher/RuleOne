@@ -96,12 +96,32 @@ def sbc_flag(share: float | None) -> str:
             if share is not None and share > SBC_FLAG_SHARE else "")
 
 
-def methods_agree(price: float | None, mos: float | None, payback: float | None, ten_cap: float | None) -> int:
+def earnings_methods(net_income: float | None, shares: float | None, debt: float | None,
+                     growth: float | None, years: int = 8) -> dict:
+    """Earnings-based Ten Cap and Payback for insurers and banks, whose cash flow carries float or deposits
+    (InvestED METHOD proposal 2026-11-28: NMIH $46 on net income against the screen's $65).
+    Ten Cap = (10 x net income less debt) per share. Payback = `years` of net income per share, shown flat
+    (0% growth) and at `growth`, the rule rate (already capped at the Street), so that a Payback on an
+    optimistic rate is never the one that is counted (LESSONS 2026-11-28, KNSL)."""
+    out = {"ten_cap_earnings": None, "payback_earnings_flat": None, "payback_earnings_rule": None}
+    if not net_income or net_income <= 0 or not shares:
+        return out
+    value = net_income * 10 - max(debt or 0.0, 0.0)
+    out["ten_cap_earnings"] = value / shares if value > 0 else None
+    out["payback_earnings_flat"] = payback_price(net_income, shares, 0.0, years)
+    if growth is not None:
+        out["payback_earnings_rule"] = payback_price(net_income, shares, growth, years)
+    return out
+
+
+def methods_agree(price: float | None, mos: float | None, payback: float | None, ten_cap: float | None,
+                  *extra: float | None) -> int:
     """How many of the three Rule #1 prices the current price is at or below (InvestED 071, 280:
-    triangulate; all three in one ballpark is the strongest signal)."""
+    triangulate; all three in one ballpark is the strongest signal). `extra` carries the earnings-based
+    Ten Cap and rule-rate Payback for insurers and banks, whose cash-flow ones are n/a."""
     if not price:
         return 0
-    return sum(1 for v in (mos, payback, ten_cap) if v and price <= v)
+    return sum(1 for v in (mos, payback, ten_cap, *extra) if v and price <= v)
 
 
 def street_capped_growth(g: float | None, street_eps_growth: float | None) -> tuple[float | None, str]:

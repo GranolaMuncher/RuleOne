@@ -31,6 +31,7 @@ from .normalize import normalize
 from .prices import load_prices, price_near
 from .universe import load_universe
 from .valuation import (LENDER_FLAG, historical_pe, is_lender, methods_agree, payback_price, peak_rebase, street_cap_float,
+                        earnings_methods, is_float_financial,
                         peak_test, sbc_flag, sbc_share, sticker_price, street_capped_growth, ten_cap_price)
 
 
@@ -119,6 +120,8 @@ def analyze(fetcher: Fetcher, listing, s1: dict | None, today: date, with_events
     sbc_pct = sbc_share(ttm.get("sbc"), ttm.get("ocf"))
     pb_sbc = payback_price(fcf_ttm - sbc, shares, g) if g is not None and not lender and fcf_ttm is not None else None
     tc_sbc = ten_cap_price(oe_ttm - sbc, shares, net_debt) if not lender and oe_ttm is not None else None
+    em = (earnings_methods(ttm.get("net_income"), shares, nz["debt"], g)
+          if is_float_financial(ev.get("sic")) else earnings_methods(None, None, None, None))
     sticker = st["sticker"] if st else None
     mos = st["mos_price"] if st else None
     buy_signals = [n for n, v in (("MOS", mos), ("PaybackTime", pb), ("TenCap", tc)) if v and price <= v]
@@ -159,7 +162,8 @@ def analyze(fetcher: Fetcher, listing, s1: dict | None, today: date, with_events
         "eps_ttm": eps, "eps_vs_5y_avg": peak_ratio, "fcf_ttm": fcf_ttm, "ttm_end": ttm.get("_end"),
         "fcf_yield": fcf_ttm / mcap if fcf_ttm and mcap else None,
         "owner_earnings_ttm": oe_ttm, "net_debt": net_debt,
-        "methods_agree": methods_agree(price, mos, pb, tc), "cash_conversion": cash_conv,
+        **em,
+        "methods_agree": methods_agree(price, mos, pb, tc, em["ten_cap_earnings"], em["payback_earnings_rule"]), "cash_conversion": cash_conv,
         "marker_score": marker_score, "markers": marker_str,
         "debt": debt, "debt_payoff_years": b.get("debt_payoff_years"), "debt_years_total": debt_years,
         "big5_score": b["big5_score"], "big5_tests": f"{b['tests_passed']}/{b['tests_total']}",
@@ -193,7 +197,7 @@ def analyze(fetcher: Fetcher, listing, s1: dict | None, today: date, with_events
 
 # ---------------------------------------------------------------- output
 COLUMNS = ["ticker", "name", "exchange", "sector", "industry", "status", "tier", "price", "price_date", "market_cap",
-           "sticker", "mos_price", "payback_price", "ten_cap_price", "payback_price_sbc", "ten_cap_price_sbc", "sbc_pct_ocf", "price_to_sticker", "buy_signals", "methods_agree", "marker_score", "markers",
+           "sticker", "mos_price", "payback_price", "ten_cap_price", "payback_price_sbc", "ten_cap_price_sbc", "sbc_pct_ocf", "ten_cap_earnings", "payback_earnings_flat", "payback_earnings_rule", "price_to_sticker", "buy_signals", "methods_agree", "marker_score", "markers",
            "windage_growth", "future_pe", "hist_pe_median", "pe_ttm", "eps_ttm", "eps_vs_5y_avg", "fcf_ttm", "fcf_yield",
            "ttm_end", "div_ttm", "div_yield", "div_growth_5y", "tr_5y", "tr_10y", "debt", "debt_payoff_years", "debt_years_total", "owner_earnings_ttm", "net_debt", "cash_conversion", "big5_score", "big5_tests", "roic10", "roic5", "roic1",
            "sales_g10", "sales_g5", "sales_g1", "eps_g10", "eps_g5", "eps_g1", "bvps_g10", "bvps_g5",
