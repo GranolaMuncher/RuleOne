@@ -77,6 +77,15 @@
  ],
  "ADBE": [
   {
+   "date": "2026-12-23",
+   "verdict": "PROBLEM",
+   "headline": "trigger: FY27 ARR growth guide ~3% stands; no fix",
+   "why": "Dossier sell trigger (guidance cut within 12 months of new CEO) tripped 9 Dec; only commentary today. Event check 6 (moat intact) unresolved. Price 205 vs MOS 269; dossier AVOID.",
+   "sources": [
+    "https://finance.yahoo.com/markets/stocks/articles/adobe-adbe-trading-discount-expands-010921988.html"
+   ]
+  },
+  {
    "date": "2026-12-22",
    "verdict": "PROBLEM",
    "headline": "trigger: FY27 ARR growth guide ~3% stands; no fix",
@@ -166,15 +175,6 @@
    "headline": "Down 8% in 5 days into earnings; new CEO started 1 Dec",
    "why": "Dossier sell trigger 'guidance cut within 12 months of new CEO' is the test. Price 218.6 vs MOS 268.65 is above entry 190. Q4 net new ARR is the second data point. Check the print; nothing confirmed yet.",
    "sources": []
-  },
-  {
-   "date": "2026-12-03",
-   "verdict": "WATCH",
-   "headline": "Q4 results due; new-CEO 8-K/A unread",
-   "why": "Dossier trigger (guidance cut within 12 months of the new CEO) untested until results. Event check 6.",
-   "sources": [
-    "https://finance.yahoo.com/technology/ai/articles/adobe-q4-results-seen-matching-164237085.html"
-   ]
   }
  ],
  "AGX": [
@@ -493,6 +493,13 @@
  ],
  "BLBD": [
   {
+   "date": "2026-12-23",
+   "verdict": "WATCH",
+   "headline": "Target cut 29% after weak FY27 EBITDA guide",
+   "why": "Temporary vs changed story unconfirmed (event checks 3, 6). Check backlog and guide in the 10-K; owner earnings 64% of net income.",
+   "sources": []
+  },
+  {
    "date": "2026-12-22",
    "verdict": "WATCH",
    "headline": "Target cut 29% after weak FY27 EBITDA guide",
@@ -576,18 +583,18 @@
    "headline": "Down 27% in 5 days; target cut 26%; softer FY27 outlook",
    "why": "Event checks 3-5 still unanswered from 12-05: why the outlook is softer and any new debt. Price 43.01 now below MOS 78.26. Owner-earnings marker flag stands.",
    "sources": []
-  },
-  {
-   "date": "2026-12-05",
-   "verdict": "WATCH",
-   "headline": "Down 26% in a day after FY27 outlook; target cut 20%",
-   "why": "Event checks 3-5 unanswered: reason for the softer FY27 outlook and any new debt unconfirmed. Price 56.98 vs MOS 35.52 (Ten Cap 60.34). Flag: owner earnings <75% of net income (marker).",
-   "sources": [
-    "https://finance.yahoo.com/markets/stocks/articles/blue-bird-blbd-stock-fair-031537726.html"
-   ]
   }
  ],
  "BRBR": [
+  {
+   "date": "2026-12-23",
+   "verdict": "WATCH",
+   "headline": "Chairman Vitale died 18 Dec (carried over)",
+   "why": "Not a dossier trigger; check succession and governance.",
+   "sources": [
+    "https://finviz.com/news/435335/bellring-brands-announces-the-passing-of-chairman-robert-v-vitale"
+   ]
+  },
   {
    "date": "2026-12-22",
    "verdict": "WATCH",
@@ -1024,6 +1031,15 @@
  ],
  "DHI": [
   {
+   "date": "2026-12-23",
+   "verdict": "NOISE",
+   "headline": "Down 11% in 5 days on homebuilder group move",
+   "why": "KB Home miss and Lennar weak week; no DHI news. METHOD 7.",
+   "sources": [
+    "https://finance.yahoo.com/markets/stocks/articles/kb-home-kbh-misses-q4-230002895.html"
+   ]
+  },
+  {
    "date": "2026-12-22",
    "verdict": "NOISE",
    "headline": "Down 11% in 5 days, no company news",
@@ -1335,6 +1351,13 @@
   }
  ],
  "HCI": [
+  {
+   "date": "2026-12-23",
+   "verdict": "WATCH",
+   "headline": "8-K Item 5.02 director/officer change on 22 Dec",
+   "why": "Content unconfirmed; check whether CEO or CFO (METHOD 6 management). Financial and peak-earnings flags.",
+   "sources": []
+  },
   {
    "date": "2026-12-18",
    "verdict": "WATCH",
@@ -1975,6 +1998,13 @@
  ],
  "LULU": [
   {
+   "date": "2026-12-23",
+   "verdict": "WATCH",
+   "headline": "Lowest weekly close since 2018 (carried over)",
+   "why": "New CEO plan unproven; event vs story change unsettled (checks 3, 4, 6).",
+   "sources": []
+  },
+  {
    "date": "2026-12-22",
    "verdict": "WATCH",
    "headline": "Lowest weekly close since 2018; Street EPS -32%",
@@ -2061,13 +2091,6 @@
    "verdict": "NOISE",
    "headline": "New board director; 8-K 5.02",
    "why": "Dossier trigger (further CEO turnover) not met. $97.10 vs MOS $182.25.",
-   "sources": []
-  },
-  {
-   "date": "2026-10-23",
-   "verdict": "NOISE",
-   "headline": "New board director; 8-K 5.02",
-   "why": "Dossier trigger is further CEO turnover, not met. Price $97 vs MOS $182.",
    "sources": []
   }
  ],
@@ -2311,6 +2334,15 @@
  ],
  "MU": [
   {
+   "date": "2026-12-23",
+   "verdict": "NOISE",
+   "headline": "Down 7% in a day; target cut 15%",
+   "why": "Cycle-peak worry, price 806 vs MOS 75. Falling spot prices are a margin risk to watch. METHOD 7.",
+   "sources": [
+    "https://www.tikr.com/blog/talk-went-from-ai-infrastructure-shortages-through-2031-to-falling-spot-prices-per-dan-niles-microns-floors-matter-now"
+   ]
+  },
+  {
    "date": "2026-12-22",
    "verdict": "NOISE",
    "headline": "Down 7% in a day; target cut 16%",
@@ -2395,13 +2427,6 @@
    "verdict": "NOISE",
    "headline": "-13% in 5 days in the AI-chip selloff; peak-earnings flag",
    "why": "Market-wide moves change price, not value (METHOD 7). Price $690 vs MOS $75; the screen flags peak earnings. Not a buy on price.",
-   "sources": []
-  },
-  {
-   "date": "2026-11-07",
-   "verdict": "NOISE",
-   "headline": "AI-chip selloff continues: MU -13%, AMAT, LRCX, KLAC, AVGO, CLS, NVDA",
-   "why": "Market-wide AI-trade move, all far above sticker (METHOD 7). Nothing to buy.",
    "sources": []
   }
  ],
@@ -2707,6 +2732,15 @@
   }
  ],
  "NVMI": [
+  {
+   "date": "2026-12-23",
+   "verdict": "WATCH",
+   "headline": "Chairman Oppenhaim sets exit date; stock -5%",
+   "why": "Board change, not a moat break; check 6-K for successor. Price 327 vs MOS 119, nothing to buy.",
+   "sources": [
+    "https://finance.yahoo.com/markets/stocks/articles/nova-stock-falls-chairman-eitan-175057096.html"
+   ]
+  },
   {
    "date": "2026-12-22",
    "verdict": "WATCH",
@@ -3035,6 +3069,13 @@
   }
  ],
  "PGR": [
+  {
+   "date": "2026-12-23",
+   "verdict": "WATCH",
+   "headline": "Fetch Pet Insurance ~$1.2B cash deal (carried over)",
+   "why": "Check funding vs 30% debt line (event check 5) and Q4 combined ratio.",
+   "sources": []
+  },
   {
    "date": "2026-12-22",
    "verdict": "WATCH",
@@ -3667,6 +3708,15 @@
  ],
  "TPL": [
   {
+   "date": "2026-12-23",
+   "verdict": "NOISE",
+   "headline": "Director Gen. Donald Cook died; target cut 28% on 2 analysts",
+   "why": "Board loss, not a business event; above sticker.",
+   "sources": [
+    "https://finance.yahoo.com/energy/articles/tpl-announces-passing-general-donald-210500861.html"
+   ]
+  },
+  {
    "date": "2026-12-18",
    "verdict": "NOISE",
    "headline": "Target cut 28% in 30 days",
@@ -3912,6 +3962,13 @@
  ],
  "URBN": [
   {
+   "date": "2026-12-23",
+   "verdict": "WATCH",
+   "headline": "Two Schedule 13D/A filings on 21 Dec, unread",
+   "why": "Filer and purpose unconfirmed; read before it counts. Peak-earnings flag; price 69.75 vs MOS 15.06.",
+   "sources": []
+  },
+  {
    "date": "2026-12-22",
    "verdict": "WATCH",
    "headline": "Two Schedule 13D/A filings on 21 Dec",
@@ -3977,6 +4034,13 @@
   }
  ],
  "VCTR": [
+  {
+   "date": "2026-12-23",
+   "verdict": "NOISE",
+   "headline": "Down 9% in 5 days, no company news",
+   "why": "Price at Ten Cap 109; nothing to buy. METHOD 7.",
+   "sources": []
+  },
   {
    "date": "2026-12-22",
    "verdict": "NOISE",
