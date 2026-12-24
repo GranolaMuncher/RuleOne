@@ -77,6 +77,13 @@
  ],
  "ADBE": [
   {
+   "date": "2026-12-24",
+   "verdict": "PROBLEM",
+   "headline": "trigger: FY27 ARR growth guide ~3% stands; no fix",
+   "why": "Dossier sell trigger (guidance cut within 12 months of new CEO) tripped 9 Dec; target cut 13%. Event check 6 (moat intact) unresolved. Price 205 vs MOS 269; dossier AVOID.",
+   "sources": []
+  },
+  {
    "date": "2026-12-23",
    "verdict": "PROBLEM",
    "headline": "trigger: FY27 ARR growth guide ~3% stands; no fix",
@@ -167,13 +174,6 @@
    "verdict": "WATCH",
    "headline": "Q4 print due; new CEO since 1 Dec",
    "why": "Trigger: guidance cut within 12 months of new CEO. No cut reported yet. Price 218.6 vs entry 190.",
-   "sources": []
-  },
-  {
-   "date": "2026-12-08",
-   "verdict": "WATCH",
-   "headline": "Down 8% in 5 days into earnings; new CEO started 1 Dec",
-   "why": "Dossier sell trigger 'guidance cut within 12 months of new CEO' is the test. Price 218.6 vs MOS 268.65 is above entry 190. Q4 net new ARR is the second data point. Check the print; nothing confirmed yet.",
    "sources": []
   }
  ],
@@ -493,6 +493,13 @@
  ],
  "BLBD": [
   {
+   "date": "2026-12-24",
+   "verdict": "WATCH",
+   "headline": "Target cut 28% after weak FY27 EBITDA guide",
+   "why": "Temporary vs changed story unconfirmed (event checks 3, 6). Owner earnings below 75% of net income. Check backlog and guide in the 10-K.",
+   "sources": []
+  },
+  {
    "date": "2026-12-23",
    "verdict": "WATCH",
    "headline": "Target cut 29% after weak FY27 EBITDA guide",
@@ -576,16 +583,27 @@
    "sources": [
     "https://finviz.com/news/429528/why-is-blue-bird-stock-falling-today-despite-record-annual-results"
    ]
-  },
+  }
+ ],
+ "BOOT": [
   {
-   "date": "2026-12-08",
+   "date": "2026-12-24",
    "verdict": "WATCH",
-   "headline": "Down 27% in 5 days; target cut 26%; softer FY27 outlook",
-   "why": "Event checks 3-5 still unanswered from 12-05: why the outlook is softer and any new debt. Price 43.01 now below MOS 78.26. Owner-earnings marker flag stands.",
+   "headline": "Down 7% in a day, no news found",
+   "why": "On deck: price 142 vs MOS 80, Ten Cap 101. Cause unconfirmed; check before 27 Jan report. Insider bought $0.27M.",
    "sources": []
   }
  ],
  "BRBR": [
+  {
+   "date": "2026-12-24",
+   "verdict": "WATCH",
+   "headline": "$50M settlement of investor claims on protein demand",
+   "why": "One-time cost (event check 3). Chairman succession check from before still open. Price 17.04 vs MOS 12.11.",
+   "sources": [
+    "https://www.fooddive.com/news/premier-protein-bellring-brands-class-action-settlement/886635/"
+   ]
+  },
   {
    "date": "2026-12-23",
    "verdict": "WATCH",
@@ -613,6 +631,13 @@
   }
  ],
  "BX": [
+  {
+   "date": "2026-12-24",
+   "verdict": "NOISE",
+   "headline": "Insider bought $6.8M; stock -1.8%",
+   "why": "Insider buying is context, not a reason. Price 113.67 vs MOS 67.35.",
+   "sources": []
+  },
   {
    "date": "2026-12-18",
    "verdict": "NOISE",
@@ -714,6 +739,17 @@
    "why": "Price $360 vs MOS $155: no fear, no event; value-trap check.",
    "sources": [
     "https://finance.yahoo.com/markets/stocks/articles/chubb-nyse-cb-reports-q3-232556121.html"
+   ]
+  }
+ ],
+ "CDNS": [
+  {
+   "date": "2026-12-24",
+   "verdict": "NOISE",
+   "headline": "Worst day since 2008 (-14%) on chip export bill",
+   "why": "Policy fear, not a moat break (METHOD 7). Price 324 vs MOS 75, so nothing to buy. ROIC-falling flag.",
+   "sources": [
+    "https://247wallst.com/investing/2026/12/23/cadence-stock-just-had-its-worst-day-since-december-2008/"
    ]
   }
  ],
@@ -1188,6 +1224,15 @@
    "sources": []
   }
  ],
+ "FIVE": [
+  {
+   "date": "2026-12-24",
+   "verdict": "NOISE",
+   "headline": "Down 10% in a day, no news",
+   "why": "Peak-earnings flag (EPS 2.5x average); price 195 vs MOS 30.",
+   "sources": []
+  }
+ ],
  "FUTU": [
   {
    "date": "2026-11-07",
@@ -1351,6 +1396,13 @@
   }
  ],
  "HCI": [
+  {
+   "date": "2026-12-24",
+   "verdict": "WATCH",
+   "headline": "8-K Item 5.02 director/officer change on 22 Dec, unread",
+   "why": "Unconfirmed whether CEO or CFO (METHOD 6 management). Peak-earnings flag, EPS 3.7x average.",
+   "sources": []
+  },
   {
    "date": "2026-12-23",
    "verdict": "WATCH",
@@ -1656,6 +1708,15 @@
    ]
   }
  ],
+ "JFIN": [
+  {
+   "date": "2026-12-24",
+   "verdict": "NOISE",
+   "headline": "Down 11% in a day, no news found",
+   "why": "P/E 1.2: check one-offs or data. Cause unconfirmed. Price 1.29 vs MOS 3.38; micro-cap.",
+   "sources": []
+  }
+ ],
  "KFY": [
   {
    "date": "2026-12-10",
@@ -1852,6 +1913,15 @@
   }
  ],
  "LRCX": [
+  {
+   "date": "2026-12-24",
+   "verdict": "NOISE",
+   "headline": "Chip group down 5-8% on export bill (LRCX, KEYS, NVMI, MPWR, FN)",
+   "why": "Market and group move; all far above MOS. METHOD 7.",
+   "sources": [
+    "https://finance.yahoo.com/markets/stocks/articles/lam-research-planned-lower-sales-203452582.html"
+   ]
+  },
   {
    "date": "2026-11-26",
    "verdict": "NOISE",
@@ -2334,6 +2404,13 @@
  ],
  "MU": [
   {
+   "date": "2026-12-24",
+   "verdict": "NOISE",
+   "headline": "Down 3.6%; target cut 16% in 30 days",
+   "why": "Cycle-peak worry (EPS 6.5x average). Price 806 vs MOS 75. METHOD 7.",
+   "sources": []
+  },
+  {
    "date": "2026-12-23",
    "verdict": "NOISE",
    "headline": "Down 7% in a day; target cut 15%",
@@ -2421,13 +2498,6 @@
    "headline": "-16% in a day in memory selloff",
    "why": "Market-wide chip selloff moves price, not value (METHOD 7). Peak earnings flag.",
    "sources": []
-  },
-  {
-   "date": "2026-11-11",
-   "verdict": "NOISE",
-   "headline": "-13% in 5 days in the AI-chip selloff; peak-earnings flag",
-   "why": "Market-wide moves change price, not value (METHOD 7). Price $690 vs MOS $75; the screen flags peak earnings. Not a buy on price.",
-   "sources": []
   }
  ],
  "NFLX": [
@@ -2508,6 +2578,13 @@
   }
  ],
  "NRDS": [
+  {
+   "date": "2026-12-24",
+   "verdict": "WATCH",
+   "headline": "8-K Item 4.01 auditor change filed 23 Dec",
+   "why": "Reason unconfirmed. Read the 8-K for a disagreement or reportable event, which would make it a PROBLEM (METHOD 6, integrity). Price 7.89 vs MOS 11.00; micro-cap.",
+   "sources": []
+  },
   {
    "date": "2026-12-04",
    "verdict": "WATCH",
@@ -3617,6 +3694,17 @@
    "sources": []
   }
  ],
+ "SN": [
+  {
+   "date": "2026-12-24",
+   "verdict": "WATCH",
+   "headline": "FDA flags CryoGlow face mask over injury reports; -7%",
+   "why": "Product-safety item. Check for a recall or wider issue (event checks 3, 6). No sticker.",
+   "sources": [
+    "https://finance.yahoo.com/video/fda-flags-sharkninjas-cryoglow-face-mask-over-injury-reports-214937168.html"
+   ]
+  }
+ ],
  "STRL": [
   {
    "date": "2026-11-21",
@@ -3828,6 +3916,13 @@
   }
  ],
  "TSSI": [
+  {
+   "date": "2026-12-24",
+   "verdict": "NOISE",
+   "headline": "Down 6% after +32% in 5 days",
+   "why": "Giving back a spike, no news. Micro-cap, price 5.73 vs MOS 5.10.",
+   "sources": []
+  },
   {
    "date": "2026-12-19",
    "verdict": "WATCH",
