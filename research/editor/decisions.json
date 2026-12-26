@@ -1,15 +1,17 @@
-{"date": "2026-12-19",
- "summary": "No dossier is a buy this week: all are WATCH, AVOID or TOO HARD. CARG is under tranche 1 ($32.09 vs $34) but its traffic question is open, and ADBE stays AVOID after the ~3% ARR guide. The Professor found no majors; the AX, FUTU, NTES and QFIN dossiers are stale and already on the watchlist.",
- "decisions": [
-  {"ticker": "CARG", "question": "Wait for the next 10-Q (traffic, churn) before starting tranche 1 at $34?", "why": "Price $32.09 is under tranche 1 but users are down 5% and event checks 1-2 still fail.", "link": "/rulers/CARG/"},
-  {"ticker": "ADBE", "question": "Pass until ~3% ARR growth is shown to be a floor?", "why": "The 9 Dec guide tripped the sell trigger; the screen's BUY uses growth that no longer exists.", "link": "/rulers/ADBE/"},
-  {"ticker": "NTES", "question": "Wait for the refreshed dossier and the 23 Dec result before acting near $98?", "why": "Price $107 is above tranche 1; the dossier is from 21 Nov and games growth is the test.", "link": "/rulers/NTES/"},
-  {"ticker": "MU", "question": "Drop MU, CF, MTG and HRB from your buy list?", "why": "Each BUY* rests on a price above Sticker or a peak-cycle Sticker; analysts' targets are not value.", "link": "/street/"}
- ],
- "actions": [
-  {"ticker": "CARG", "action": "review story", "reason": "Under tranche 1 but traffic question open; WATCH, not a buy."},
-  {"ticker": "ADBE", "action": "pass", "reason": "AVOID: ~3% ARR guide broke the thesis; ladder suspended."},
-  {"ticker": "NTES", "action": "hold", "reason": "Above tranche 1 ($107 vs $98); dossier stale, reports 23 Dec."},
-  {"ticker": "INTU", "action": "review story", "reason": "Q2 guide 6-7% near the <6% sell trigger; check TurboTax units."},
-  {"ticker": "BLBD", "action": "review story", "reason": "Guide reset and target cut 29%; reason unconfirmed."}
- ]}
+{
+  "date": "2026-12-26",
+  "summary": "No dossier is a buy this week: all are WATCH, AVOID or TOO HARD. CARG is at tranche 1 ($33.19 vs $34) but its traffic question is open, and ADBE stays AVOID with its Radar PROBLEM running. The Professor found no majors; the stale dossiers (AX, FUTU, NTES, QFIN) are already on the watchlist.",
+  "decisions": [
+    {"ticker": "CARG", "question": "Wait for the Q3 10-Q (traffic, churn) before any tranche 1 at $34?", "why": "Price $33.19 is under tranche 1 but users are down 5% and event checks 1-2 still fail.", "link": "/rulers/CARG/"},
+    {"ticker": "ADBE", "question": "Keep passing until ~3% ARR growth is shown to be a floor?", "why": "The 9 Dec guide tripped the sell trigger; the screen's BUY uses growth that no longer exists.", "link": "/rulers/ADBE/"},
+    {"ticker": "NTES", "question": "Hold until the refreshed dossier covers the 23 Dec result?", "why": "Price $99.85 is about at tranche 1 ($98), but the dossier is from 21 Nov and games growth is the test.", "link": "/rulers/NTES/"},
+    {"ticker": "MU", "question": "Drop MU, CF and MTG from your buy list?", "why": "Each BUY* rests on a price above Sticker or a peak-cycle Sticker; analysts' targets are not value.", "link": "/street/"}
+  ],
+  "actions": [
+    {"ticker": "CARG", "action": "review story", "reason": "At tranche 1 but traffic question open; WATCH, not a buy."},
+    {"ticker": "ADBE", "action": "pass", "reason": "AVOID: ~3% ARR guide broke the thesis; ladder suspended."},
+    {"ticker": "NTES", "action": "hold", "reason": "About at tranche 1; dossier stale, 23 Dec result unread."},
+    {"ticker": "BRBR", "action": "review story", "reason": "69% above tranche 1; settlement and chairman succession open."},
+    {"ticker": "NRDS", "action": "review story", "reason": "Auditor change 8-K (23 Dec) unread; check for a disagreement."}
+  ]
+}
