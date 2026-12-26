@@ -1,257 +1,35 @@
 {
- "date": "2026-12-19",
- "calls": 41,
- "graded": 41,
+ "date": "2026-12-26",
+ "calls": 46,
+ "graded": 46,
  "by_verdict": {
   "AVOID": {
    "calls": 1,
-   "avg_excess": -0.166,
+   "avg_excess": -0.1337,
    "beat_spy": 0.0
   },
   "EVENT": {
    "calls": 3,
-   "avg_excess": 0.0322,
+   "avg_excess": 0.0521,
    "beat_spy": 1.0
   },
   "PROBLEM": {
    "calls": 6,
-   "avg_excess": 0.0612,
+   "avg_excess": 0.0813,
    "beat_spy": 0.833
   },
   "TOO HARD": {
    "calls": 2,
-   "avg_excess": 0.0835,
-   "beat_spy": 1.0
+   "avg_excess": 0.0961,
+   "beat_spy": 0.5
   },
   "WATCH": {
    "calls": 14,
-   "avg_excess": 0.0852,
-   "beat_spy": 0.429
+   "avg_excess": 0.094,
+   "beat_spy": 0.5
   }
  },
- "review_candidates": [],
- "recent": [
-  {
-   "date": "2026-12-19",
-   "agent": "radar",
-   "ticker": "ADBE",
-   "verdict": "PROBLEM",
-   "price": "205.09",
-   "spy": "727.39",
-   "tranche1": "",
-   "note": "trigger: FY27 ARR guide ~3%; exec chair sold 100k shares",
-   "age_days": 0,
-   "return": 0.0,
-   "excess": 0.0
-  },
-  {
-   "date": "2026-12-18",
-   "agent": "radar",
-   "ticker": "ADBE",
-   "verdict": "PROBLEM",
-   "price": "205.09",
-   "spy": "727.39",
-   "tranche1": "",
-   "note": "trigger: FY27 ARR growth guide ~3% stands; down 9% in 5 days",
-   "age_days": 1,
-   "return": 0.0,
-   "excess": 0.0
-  },
-  {
-   "date": "2026-12-17",
-   "agent": "radar",
-   "ticker": "ADBE",
-   "verdict": "PROBLEM",
-   "price": "205.09",
-   "spy": "727.39",
-   "tranche1": "",
-   "note": "trigger: FY27 ARR growth guide ~3% stands; fell 9% in 5 days",
-   "age_days": 2,
-   "return": 0.0,
-   "excess": 0.0
-  },
-  {
-   "date": "2026-12-17",
-   "agent": "radar",
-   "ticker": "SMCI",
-   "verdict": "PROBLEM",
-   "price": "26.06",
-   "spy": "727.39",
-   "tranche1": "",
-   "note": "Up 9%; Alibaba-linked Nvidia chip access report unresolved",
-   "age_days": 2,
-   "return": 0.0,
-   "excess": 0.0
-  },
-  {
-   "date": "2026-12-16",
-   "agent": "radar",
-   "ticker": "ADBE",
-   "verdict": "PROBLEM",
-   "price": "205.09",
-   "spy": "727.39",
-   "tranche1": "",
-   "note": "trigger: FY27 ARR growth guided ~3%; guidance-cut trigger stands",
-   "age_days": 3,
-   "return": 0.0,
-   "excess": 0.0
-  },
-  {
-   "date": "2026-12-16",
-   "agent": "radar",
-   "ticker": "SMCI",
-   "verdict": "PROBLEM",
-   "price": "26.06",
-   "spy": "727.39",
-   "tranche1": "",
-   "note": "Down 14% in 5 days; export probes still unresolved",
-   "age_days": 3,
-   "return": 0.0,
-   "excess": 0.0
-  },
-  {
-   "date": "2026-12-15",
-   "agent": "radar",
-   "ticker": "ADBE",
-   "verdict": "PROBLEM",
-   "price": "205.09",
-   "spy": "727.39",
-   "tranche1": "",
-   "note": "trigger: FY27 ARR growth guided ~3%; carried forward",
-   "age_days": 4,
-   "return": 0.0,
-   "excess": 0.0
-  },
-  {
-   "date": "2026-12-15",
-   "agent": "radar",
-   "ticker": "SMCI",
-   "verdict": "PROBLEM",
-   "price": "26.06",
-   "spy": "727.39",
-   "tranche1": "",
-   "note": "Export probes unresolved; dossier AVOID",
-   "age_days": 4,
-   "return": 0.0,
-   "excess": 0.0
-  },
-  {
-   "date": "2026-12-13",
-   "agent": "rulers",
-   "ticker": "ADBE",
-   "verdict": "AVOID",
-   "price": "207.89",
-   "spy": "705.29",
-   "tranche1": "165.0",
-   "note": "Adobe's 9 Dec guide (FY27 ending-ARR growth ~3%, Creative Cloud revenue ~flat) breaks the 'ARR grows 8-10%' leg of the thesis, so the story has changed; the cas",
-   "age_days": 6,
-   "return": -0.0135,
-   "excess": -0.0448
-  },
-  {
-   "date": "2026-12-12",
-   "agent": "radar",
-   "ticker": "ADBE",
-   "verdict": "PROBLEM",
-   "price": "207.89",
-   "spy": "705.29",
-   "tranche1": "",
-   "note": "trigger: FY27 ARR growth guided ~3%; carried from Dec 11",
-   "age_days": 7,
-   "return": -0.0135,
-   "excess": -0.0448
-  },
-  {
-   "date": "2026-12-12",
-   "agent": "radar",
-   "ticker": "SMCI",
-   "verdict": "PROBLEM",
-   "price": "21.58",
-   "spy": "705.29",
-   "tranche1": "",
-   "note": "Down 17% in 5 days on export probes and AI-server selloff",
-   "age_days": 7,
-   "return": 0.2076,
-   "excess": 0.1763
-  },
-  {
-   "date": "2026-12-11",
-   "agent": "radar",
-   "ticker": "ADBE",
-   "verdict": "PROBLEM",
-   "price": "207.89",
-   "spy": "705.29",
-   "tranche1": "",
-   "note": "trigger: FY27 ARR growth guided to ~3% (FY26 9.5%)",
-   "age_days": 8,
-   "return": -0.0135,
-   "excess": -0.0448
-  },
-  {
-   "date": "2026-12-11",
-   "agent": "radar",
-   "ticker": "NVDA",
-   "verdict": "PROBLEM",
-   "price": "127.53",
-   "spy": "705.29",
-   "tranche1": "",
-   "note": "Late 10-Q, control weaknesses, export probe still open",
-   "age_days": 8,
-   "return": 0.1073,
-   "excess": 0.076
-  },
-  {
-   "date": "2026-12-10",
-   "agent": "radar",
-   "ticker": "NVDA",
-   "verdict": "PROBLEM",
-   "price": "127.53",
-   "spy": "705.29",
-   "tranche1": "",
-   "note": "Late 10-Q, control weaknesses, export-control probe, possible fines",
-   "age_days": 9,
-   "return": 0.1073,
-   "excess": 0.076
-  },
-  {
-   "date": "2026-12-08",
-   "agent": "radar",
-   "ticker": "SMCI",
-   "verdict": "PROBLEM",
-   "price": "21.58",
-   "spy": "705.29",
-   "tranche1": "",
-   "note": "trigger: Taiwan probes AI server shipments to China; stock -11%",
-   "age_days": 11,
-   "return": 0.2076,
-   "excess": 0.1763
-  },
-  {
-   "date": "2026-11-21",
-   "agent": "radar",
-   "ticker": "NRDS",
-   "verdict": "PROBLEM",
-   "price": "7.14",
-   "spy": "689.81",
-   "tranche1": "",
-   "note": "Stays PROBLEM until 10-Q read; target cut 17%",
-   "age_days": 28,
-   "return": 0.105,
-   "excess": 0.0506
-  },
-  {
-   "date": "2026-11-11",
-   "agent": "radar",
-   "ticker": "NRDS",
-   "verdict": "PROBLEM",
-   "price": "7.14",
-   "spy": "689.81",
-   "tranche1": "",
-   "note": "-32% on Q3 revenue miss; auto insurance sharply lower; William Blair downgrade",
-   "age_days": 38,
-   "return": 0.105,
-   "excess": 0.0506
-  },
+ "review_candidates": [
   {
    "date": "2026-11-11",
    "agent": "radar",
@@ -261,22 +39,9 @@
    "spy": "689.81",
    "tranche1": "",
    "note": "10-Q trigger stands (OCF negative, debt); -9% in 5 days",
-   "age_days": 38,
-   "return": 0.2037,
-   "excess": 0.1492
-  },
-  {
-   "date": "2026-11-10",
-   "agent": "radar",
-   "ticker": "NRDS",
-   "verdict": "PROBLEM",
-   "price": "7.14",
-   "spy": "689.81",
-   "tranche1": "",
-   "note": "-32% on Q3 revenue miss; auto insurance sharply lower; William Blair downgrade",
-   "age_days": 39,
-   "return": 0.105,
-   "excess": 0.0506
+   "age_days": 45,
+   "return": 0.2785,
+   "excess": 0.2054
   },
   {
    "date": "2026-11-10",
@@ -287,9 +52,336 @@
    "spy": "689.81",
    "tranche1": "",
    "note": "10-Q trigger stands (OCF negative, debt); +6% on CEO outlook talk",
-   "age_days": 39,
-   "return": 0.2037,
-   "excess": 0.1492
+   "age_days": 46,
+   "return": 0.2785,
+   "excess": 0.2054
+  }
+ ],
+ "recent": [
+  {
+   "date": "2026-12-26",
+   "agent": "radar",
+   "ticker": "ADBE",
+   "verdict": "PROBLEM",
+   "price": "209.3",
+   "spy": "740.23",
+   "tranche1": "",
+   "note": "trigger: FY27 ~3% ARR guide stands, no fix",
+   "age_days": 0,
+   "return": 0.0,
+   "excess": 0.0
+  },
+  {
+   "date": "2026-12-25",
+   "agent": "radar",
+   "ticker": "ADBE",
+   "verdict": "PROBLEM",
+   "price": "209.3",
+   "spy": "740.23",
+   "tranche1": "",
+   "note": "trigger: FY27 ARR growth guide ~3% stands; no fix",
+   "age_days": 1,
+   "return": 0.0,
+   "excess": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "agent": "radar",
+   "ticker": "ADBE",
+   "verdict": "PROBLEM",
+   "price": "209.3",
+   "spy": "740.23",
+   "tranche1": "",
+   "note": "trigger: FY27 ARR growth guide ~3% stands; no fix",
+   "age_days": 2,
+   "return": 0.0,
+   "excess": 0.0
+  },
+  {
+   "date": "2026-12-23",
+   "agent": "radar",
+   "ticker": "ADBE",
+   "verdict": "PROBLEM",
+   "price": "209.3",
+   "spy": "740.23",
+   "tranche1": "",
+   "note": "trigger: FY27 ARR growth guide ~3% stands; no fix",
+   "age_days": 3,
+   "return": 0.0,
+   "excess": 0.0
+  },
+  {
+   "date": "2026-12-22",
+   "agent": "radar",
+   "ticker": "ADBE",
+   "verdict": "PROBLEM",
+   "price": "209.3",
+   "spy": "740.23",
+   "tranche1": "",
+   "note": "trigger: FY27 ARR growth guide ~3% stands; no fix",
+   "age_days": 4,
+   "return": 0.0,
+   "excess": 0.0
+  },
+  {
+   "date": "2026-12-19",
+   "agent": "radar",
+   "ticker": "ADBE",
+   "verdict": "PROBLEM",
+   "price": "205.09",
+   "spy": "727.39",
+   "tranche1": "",
+   "note": "trigger: FY27 ARR guide ~3%; exec chair sold 100k shares",
+   "age_days": 7,
+   "return": 0.0205,
+   "excess": 0.0029
+  },
+  {
+   "date": "2026-12-18",
+   "agent": "radar",
+   "ticker": "ADBE",
+   "verdict": "PROBLEM",
+   "price": "205.09",
+   "spy": "727.39",
+   "tranche1": "",
+   "note": "trigger: FY27 ARR growth guide ~3% stands; down 9% in 5 days",
+   "age_days": 8,
+   "return": 0.0205,
+   "excess": 0.0029
+  },
+  {
+   "date": "2026-12-17",
+   "agent": "radar",
+   "ticker": "ADBE",
+   "verdict": "PROBLEM",
+   "price": "205.09",
+   "spy": "727.39",
+   "tranche1": "",
+   "note": "trigger: FY27 ARR growth guide ~3% stands; fell 9% in 5 days",
+   "age_days": 9,
+   "return": 0.0205,
+   "excess": 0.0029
+  },
+  {
+   "date": "2026-12-17",
+   "agent": "radar",
+   "ticker": "SMCI",
+   "verdict": "PROBLEM",
+   "price": "26.06",
+   "spy": "727.39",
+   "tranche1": "",
+   "note": "Up 9%; Alibaba-linked Nvidia chip access report unresolved",
+   "age_days": 9,
+   "return": 0.0622,
+   "excess": 0.0445
+  },
+  {
+   "date": "2026-12-16",
+   "agent": "radar",
+   "ticker": "ADBE",
+   "verdict": "PROBLEM",
+   "price": "205.09",
+   "spy": "727.39",
+   "tranche1": "",
+   "note": "trigger: FY27 ARR growth guided ~3%; guidance-cut trigger stands",
+   "age_days": 10,
+   "return": 0.0205,
+   "excess": 0.0029
+  },
+  {
+   "date": "2026-12-16",
+   "agent": "radar",
+   "ticker": "SMCI",
+   "verdict": "PROBLEM",
+   "price": "26.06",
+   "spy": "727.39",
+   "tranche1": "",
+   "note": "Down 14% in 5 days; export probes still unresolved",
+   "age_days": 10,
+   "return": 0.0622,
+   "excess": 0.0445
+  },
+  {
+   "date": "2026-12-15",
+   "agent": "radar",
+   "ticker": "ADBE",
+   "verdict": "PROBLEM",
+   "price": "205.09",
+   "spy": "727.39",
+   "tranche1": "",
+   "note": "trigger: FY27 ARR growth guided ~3%; carried forward",
+   "age_days": 11,
+   "return": 0.0205,
+   "excess": 0.0029
+  },
+  {
+   "date": "2026-12-15",
+   "agent": "radar",
+   "ticker": "SMCI",
+   "verdict": "PROBLEM",
+   "price": "26.06",
+   "spy": "727.39",
+   "tranche1": "",
+   "note": "Export probes unresolved; dossier AVOID",
+   "age_days": 11,
+   "return": 0.0622,
+   "excess": 0.0445
+  },
+  {
+   "date": "2026-12-13",
+   "agent": "rulers",
+   "ticker": "ADBE",
+   "verdict": "AVOID",
+   "price": "207.89",
+   "spy": "705.29",
+   "tranche1": "165.0",
+   "note": "Adobe's 9 Dec guide (FY27 ending-ARR growth ~3%, Creative Cloud revenue ~flat) breaks the 'ARR grows 8-10%' leg of the thesis, so the story has changed; the cas",
+   "age_days": 13,
+   "return": 0.0068,
+   "excess": -0.0428
+  },
+  {
+   "date": "2026-12-12",
+   "agent": "radar",
+   "ticker": "ADBE",
+   "verdict": "PROBLEM",
+   "price": "207.89",
+   "spy": "705.29",
+   "tranche1": "",
+   "note": "trigger: FY27 ARR growth guided ~3%; carried from Dec 11",
+   "age_days": 14,
+   "return": 0.0068,
+   "excess": -0.0428
+  },
+  {
+   "date": "2026-12-12",
+   "agent": "radar",
+   "ticker": "SMCI",
+   "verdict": "PROBLEM",
+   "price": "21.58",
+   "spy": "705.29",
+   "tranche1": "",
+   "note": "Down 17% in 5 days on export probes and AI-server selloff",
+   "age_days": 14,
+   "return": 0.2827,
+   "excess": 0.2331
+  },
+  {
+   "date": "2026-12-11",
+   "agent": "radar",
+   "ticker": "ADBE",
+   "verdict": "PROBLEM",
+   "price": "207.89",
+   "spy": "705.29",
+   "tranche1": "",
+   "note": "trigger: FY27 ARR growth guided to ~3% (FY26 9.5%)",
+   "age_days": 15,
+   "return": 0.0068,
+   "excess": -0.0428
+  },
+  {
+   "date": "2026-12-11",
+   "agent": "radar",
+   "ticker": "NVDA",
+   "verdict": "PROBLEM",
+   "price": "127.53",
+   "spy": "705.29",
+   "tranche1": "",
+   "note": "Late 10-Q, control weaknesses, export probe still open",
+   "age_days": 15,
+   "return": 0.1121,
+   "excess": 0.0626
+  },
+  {
+   "date": "2026-12-10",
+   "agent": "radar",
+   "ticker": "NVDA",
+   "verdict": "PROBLEM",
+   "price": "127.53",
+   "spy": "705.29",
+   "tranche1": "",
+   "note": "Late 10-Q, control weaknesses, export-control probe, possible fines",
+   "age_days": 16,
+   "return": 0.1121,
+   "excess": 0.0626
+  },
+  {
+   "date": "2026-12-08",
+   "agent": "radar",
+   "ticker": "SMCI",
+   "verdict": "PROBLEM",
+   "price": "21.58",
+   "spy": "705.29",
+   "tranche1": "",
+   "note": "trigger: Taiwan probes AI server shipments to China; stock -11%",
+   "age_days": 18,
+   "return": 0.2827,
+   "excess": 0.2331
+  },
+  {
+   "date": "2026-11-21",
+   "agent": "radar",
+   "ticker": "NRDS",
+   "verdict": "PROBLEM",
+   "price": "7.14",
+   "spy": "689.81",
+   "tranche1": "",
+   "note": "Stays PROBLEM until 10-Q read; target cut 17%",
+   "age_days": 35,
+   "return": 0.1134,
+   "excess": 0.0404
+  },
+  {
+   "date": "2026-11-11",
+   "agent": "radar",
+   "ticker": "NRDS",
+   "verdict": "PROBLEM",
+   "price": "7.14",
+   "spy": "689.81",
+   "tranche1": "",
+   "note": "-32% on Q3 revenue miss; auto insurance sharply lower; William Blair downgrade",
+   "age_days": 45,
+   "return": 0.1134,
+   "excess": 0.0404
+  },
+  {
+   "date": "2026-11-11",
+   "agent": "radar",
+   "ticker": "SMCI",
+   "verdict": "PROBLEM",
+   "price": "21.65",
+   "spy": "689.81",
+   "tranche1": "",
+   "note": "10-Q trigger stands (OCF negative, debt); -9% in 5 days",
+   "age_days": 45,
+   "return": 0.2785,
+   "excess": 0.2054
+  },
+  {
+   "date": "2026-11-10",
+   "agent": "radar",
+   "ticker": "NRDS",
+   "verdict": "PROBLEM",
+   "price": "7.14",
+   "spy": "689.81",
+   "tranche1": "",
+   "note": "-32% on Q3 revenue miss; auto insurance sharply lower; William Blair downgrade",
+   "age_days": 46,
+   "return": 0.1134,
+   "excess": 0.0404
+  },
+  {
+   "date": "2026-11-10",
+   "agent": "radar",
+   "ticker": "SMCI",
+   "verdict": "PROBLEM",
+   "price": "21.65",
+   "spy": "689.81",
+   "tranche1": "",
+   "note": "10-Q trigger stands (OCF negative, debt); +6% on CEO outlook talk",
+   "age_days": 46,
+   "return": 0.2785,
+   "excess": 0.2054
   },
   {
    "date": "2026-11-07",
@@ -300,9 +392,9 @@
    "spy": "735.29",
    "tranche1": "31.0",
    "note": "A profitable, buyback-heavy US private mortgage insurer (ROE ~14%, book value per share up 14%), but at $39 it is 26% above my $31 tranche 1, the Street grows e",
-   "age_days": 42,
-   "return": -0.0556,
-   "excess": -0.0449
+   "age_days": 49,
+   "return": -0.02,
+   "excess": -0.0267
   },
   {
    "date": "2026-11-05",
@@ -313,9 +405,9 @@
    "spy": "735.29",
    "tranche1": "",
    "note": "trigger: Q1 cash burn -$434M, debt $8.6B vs cash $6.9B",
-   "age_days": 44,
-   "return": -0.0939,
-   "excess": -0.0831
+   "age_days": 51,
+   "return": -0.0376,
+   "excess": -0.0443
   },
   {
    "date": "2026-11-03",
@@ -326,9 +418,9 @@
    "spy": "735.29",
    "tranche1": "",
    "note": "-13% in 5 days on AI-capex fears",
-   "age_days": 46,
-   "return": -0.008,
-   "excess": 0.0027
+   "age_days": 53,
+   "return": 0.0285,
+   "excess": 0.0218
   },
   {
    "date": "2026-10-31",
@@ -339,9 +431,9 @@
    "spy": "755.72",
    "tranche1": "70.0",
    "note": "A first-rate specialty insurer and reinsurer, but the screen's $133 Sticker grows peak-cycle EPS at 15%; on about $10.5 of normalised EPS and Street-capped grow",
-   "age_days": 49,
-   "return": -0.058,
-   "excess": -0.0205
+   "age_days": 56,
+   "return": -0.0286,
+   "excess": -0.0081
   },
   {
    "date": "2026-10-31",
@@ -352,9 +444,9 @@
    "spy": "755.72",
    "tranche1": "72.0",
    "note": "A fast-growing, efficient digital bank earning ~15.7% on equity, but at $90 (1.56x book, 10.3x earnings) it sits above the rule Sticker of ~$72, and a Q1 charge",
-   "age_days": 49,
+   "age_days": 56,
    "return": -0.1058,
-   "excess": -0.0683
+   "excess": -0.0853
   },
   {
    "date": "2026-10-31",
@@ -365,9 +457,9 @@
    "spy": "755.72",
    "tranche1": "34.0",
    "note": "A cash-rich, debt-free car-shopping marketplace that has just exited its money-losing wholesale arm; price is already under a 12%-growth Sticker, but earnings a",
-   "age_days": 49,
-   "return": -0.0026,
-   "excess": 0.0348
+   "age_days": 56,
+   "return": 0.0314,
+   "excess": 0.0519
   },
   {
    "date": "2026-10-31",
@@ -378,9 +470,9 @@
    "spy": "755.72",
    "tranche1": "105.0",
    "note": "A cash-rich, debt-free Chinese games company with 70% gross margin and ~$25B of net cash, but the price is above my zero-growth Payback ($104) and the 15% winda",
-   "age_days": 49,
-   "return": -0.0573,
-   "excess": -0.0198
+   "age_days": 56,
+   "return": -0.0097,
+   "excess": 0.0108
   },
   {
    "date": "2026-10-31",
@@ -391,9 +483,9 @@
    "spy": "755.72",
    "tranche1": "",
    "note": "-14% in a day on AI-capex fears; $320 vs MOS $274",
-   "age_days": 49,
-   "return": 0.0095,
-   "excess": 0.047
+   "age_days": 56,
+   "return": 0.0467,
+   "excess": 0.0672
   },
   {
    "date": "2026-10-30",
@@ -404,9 +496,9 @@
    "spy": "755.72",
    "tranche1": "",
    "note": "-11% on AI-capex fears; Cloud +103%, Search growth slowed to 12%",
-   "age_days": 50,
-   "return": 0.0095,
-   "excess": 0.047
+   "age_days": 57,
+   "return": 0.0467,
+   "excess": 0.0672
   },
   {
    "date": "2026-10-24",
@@ -417,9 +509,9 @@
    "spy": "759.97",
    "tranche1": "75.0",
    "note": "Debt-free brand company (HOKA, UGG) with 40% ROIC, but the sales guide was just cut to ~4% growth and tariff refunds flatter EPS; a 6-8% growth Sticker is $37-6",
-   "age_days": 56,
-   "return": -0.0665,
-   "excess": -0.0236
+   "age_days": 63,
+   "return": -0.0582,
+   "excess": -0.0322
   },
   {
    "date": "2026-10-24",
@@ -430,9 +522,9 @@
    "spy": "759.97",
    "tranche1": "85.0",
    "note": "A fast-growing online broker earning ~$13 per ADS on its latest quarter's run-rate, down 51% from its high on a proposed Chinese regulatory penalty; the busines",
-   "age_days": 56,
-   "return": -0.0935,
-   "excess": -0.0506
+   "age_days": 63,
+   "return": -0.0747,
+   "excess": -0.0487
   },
   {
    "date": "2026-10-24",
@@ -443,9 +535,9 @@
    "spy": "759.97",
    "tranche1": "300.0",
    "note": "Cash-rich software franchise down 50% on AI-disruption fear, but the screen's 15% windage is too high and the price is still above a 10%-growth Sticker; the ope",
-   "age_days": 56,
-   "return": -0.1911,
-   "excess": -0.1483
+   "age_days": 63,
+   "return": -0.1718,
+   "excess": -0.1458
   },
   {
    "date": "2026-10-24",
@@ -456,9 +548,9 @@
    "spy": "759.97",
    "tranche1": "190.0",
    "note": "A best-in-class auto insurer, but TTM earnings sit near the top of the cycle (combined ratio ~87.5 against a 96 target), so the screen's 15% windage Sticker of ",
-   "age_days": 56,
-   "return": -0.0087,
-   "excess": 0.0341
+   "age_days": 63,
+   "return": 0.0105,
+   "excess": 0.0365
   },
   {
    "date": "2026-10-24",
@@ -469,9 +561,9 @@
    "spy": "759.97",
    "tranche1": "8.5",
    "note": "A high-margin ad-buying platform with $1.1B+ net cash, but revenue growth has stalled (Q3 guided down ~12%), stock pay of ~$490M a year erases much of the scree",
-   "age_days": 56,
-   "return": 0.1923,
-   "excess": 0.2352
+   "age_days": 63,
+   "return": 0.1792,
+   "excess": 0.2052
   },
   {
    "date": "2026-10-24",
@@ -482,74 +574,9 @@
    "spy": "759.97",
    "tranche1": "32.4",
    "note": "AI-server assembler with thin, swinging margins, deeply negative cash flow funded by about $8.7B of debt, and open integrity questions (ineffective controls, CF",
-   "age_days": 56,
-   "return": -0.2089,
-   "excess": -0.166
-  },
-  {
-   "date": "2026-10-10",
-   "agent": "rulers",
-   "ticker": "BRBR",
-   "verdict": "WATCH",
-   "price": "8.55",
-   "spy": "778.57",
-   "tranche1": "7.0",
-   "note": "A branded protein-shake business with ROIC above 40% that has fallen 76% as margins collapsed and net debt reached ~3.8x guided EBITDA; the screen's prices use ",
-   "age_days": 70,
-   "return": 0.993,
-   "excess": 1.0587
-  },
-  {
-   "date": "2026-10-10",
-   "agent": "rulers",
-   "ticker": "OPFI",
-   "verdict": "TOO HARD",
-   "price": "5.93",
-   "spy": "778.57",
-   "tranche1": "5.0",
-   "note": "A high-yield consumer lender whose screen numbers (FCF, Payback, Ten Cap) are not real owner earnings; guidance was cut, originations fell and credit is tighten",
-   "age_days": 70,
-   "return": -0.0354,
-   "excess": 0.0303
-  },
-  {
-   "date": "2026-10-10",
-   "agent": "rulers",
-   "ticker": "QFIN",
-   "verdict": "TOO HARD",
-   "price": "6.2",
-   "spy": "778.57",
-   "tranche1": "5.0",
-   "note": "A China loan-facilitation platform at ~3x annualised earnings, but volume, revenue and profit are collapsing under regulation and a liquidity shock; the story h",
-   "age_days": 70,
-   "return": 0.071,
-   "excess": 0.1367
-  },
-  {
-   "date": "2026-10-09",
-   "agent": "rulers",
-   "ticker": "ADBE",
-   "verdict": "WATCH",
-   "price": "241.05",
-   "spy": "773.93",
-   "tranche1": "225.0",
-   "note": "A high-ROIC software franchise at ~10x non-GAAP earnings, but generative-AI disruption, a CEO handover (1 Dec) and an interim CFO leave the story unproven; the ",
-   "age_days": 71,
-   "return": -0.1492,
-   "excess": -0.089
-  },
-  {
-   "date": "2026-10-09",
-   "agent": "rulers",
-   "ticker": "KNSL",
-   "verdict": "WATCH",
-   "price": "339.65",
-   "spy": "773.93",
-   "tranche1": "280.0",
-   "note": "An exceptional specialty insurer (combined ratio ~76%, ROIC 23%), but on normalised earnings it is above all three corrected prices because E&S property pricing",
-   "age_days": 71,
-   "return": 0.1958,
-   "excess": 0.256
+   "age_days": 63,
+   "return": -0.1597,
+   "excess": -0.1337
   }
  ]
 }

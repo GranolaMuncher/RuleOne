@@ -40,3 +40,8 @@ date,agent,ticker,verdict,price,spy,tranche1,note
 2026-12-17,radar,SMCI,PROBLEM,26.06,727.39,,Up 9%; Alibaba-linked Nvidia chip access report unresolved
 2026-12-16,radar,SMCI,PROBLEM,26.06,727.39,,Down 14% in 5 days; export probes still unresolved
 2026-12-15,radar,SMCI,PROBLEM,26.06,727.39,,Export probes unresolved; dossier AVOID
+2026-12-26,radar,ADBE,PROBLEM,209.3,740.23,,"trigger: FY27 ~3% ARR guide stands, no fix"
+2026-12-25,radar,ADBE,PROBLEM,209.3,740.23,,trigger: FY27 ARR growth guide ~3% stands; no fix
+2026-12-24,radar,ADBE,PROBLEM,209.3,740.23,,trigger: FY27 ARR growth guide ~3% stands; no fix
+2026-12-23,radar,ADBE,PROBLEM,209.3,740.23,,trigger: FY27 ARR growth guide ~3% stands; no fix
+2026-12-22,radar,ADBE,PROBLEM,209.3,740.23,,trigger: FY27 ARR growth guide ~3% stands; no fix
