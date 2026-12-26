@@ -77,6 +77,13 @@
  ],
  "ADBE": [
   {
+   "date": "2026-12-26",
+   "verdict": "PROBLEM",
+   "headline": "trigger: FY27 ~3% ARR guide stands, no fix",
+   "why": "Dossier sell trigger tripped 9 Dec; mean target cut 13% in 30 days. Event check 6 (moat intact) unresolved. Price 205.09 vs MOS 268.65; dossier says AVOID.",
+   "sources": []
+  },
+  {
    "date": "2026-12-25",
    "verdict": "PROBLEM",
    "headline": "trigger: FY27 ARR growth guide ~3% stands; no fix",
@@ -165,15 +172,6 @@
    "why": "Dossier trigger 'guidance cut within 12 months of new CEO' tripped; must-stay-true 1 broken on the guide. Temporary (event checks 3-4) or AI moat breach (check 6)? Price 218.6 vs entry 190.",
    "sources": [
     "https://www.sec.gov/Archives/edgar/data/0000796343/000079634326000177/adbeex991q426.htm"
-   ]
-  },
-  {
-   "date": "2026-12-10",
-   "verdict": "WATCH",
-   "headline": "2027 revenue outlook disappoints; new CEO since 1 Dec",
-   "why": "Trigger 'guidance cut within 12 months of new CEO' may be tripped; figures unconfirmed. Read 8-K for ending ARR (<6% trigger) and net new ARR. Price 218.6 vs entry 190.",
-   "sources": [
-    "https://finance.yahoo.com/markets/stocks/article/adobe-to-report-quarterly-results-as-software-stock-lags-amid-ai-disruption-worries-211236418.html"
    ]
   }
  ],
@@ -493,6 +491,13 @@
  ],
  "BLBD": [
   {
+   "date": "2026-12-26",
+   "verdict": "WATCH",
+   "headline": "Target cut 28% after weak FY27 EBITDA guide",
+   "why": "Temporary vs changed story unconfirmed (event checks 3, 6). Check backlog and guide in the 10-K.",
+   "sources": []
+  },
+  {
    "date": "2026-12-25",
    "verdict": "WATCH",
    "headline": "Target cut 28% after weak FY27 EBITDA guide",
@@ -574,13 +579,6 @@
    "sources": [
     "https://finviz.com/news/429528/why-is-blue-bird-stock-falling-today-despite-record-annual-results"
    ]
-  },
-  {
-   "date": "2026-12-10",
-   "verdict": "WATCH",
-   "headline": "FY27 'investment year' guide; -26% in 5 days, below MOS",
-   "why": "Event checks 3-4 plausible; check 5 (debt funding) in the 10-K. Price 43.01 vs MOS 78.26. Unchanged from 12-09.",
-   "sources": []
   }
  ],
  "BOOT": [
@@ -600,6 +598,13 @@
   }
  ],
  "BRBR": [
+  {
+   "date": "2026-12-26",
+   "verdict": "WATCH",
+   "headline": "$50M settlement and chairman succession open",
+   "why": "One-time cost (event check 3). Price 17.04 vs MOS 12.11.",
+   "sources": []
+  },
   {
    "date": "2026-12-25",
    "verdict": "WATCH",
@@ -764,6 +769,13 @@
   }
  ],
  "CDNS": [
+  {
+   "date": "2026-12-26",
+   "verdict": "NOISE",
+   "headline": "-9% in 5 days on chip export bill",
+   "why": "Policy fear, not a moat break. Price 324 vs MOS 75: nothing to buy. METHOD 7.",
+   "sources": []
+  },
   {
    "date": "2026-12-25",
    "verdict": "NOISE",
@@ -1209,6 +1221,13 @@
  ],
  "ELMD": [
   {
+   "date": "2026-12-26",
+   "verdict": "NOISE",
+   "headline": "+8% in a day, no news found",
+   "why": "On deck; price 22.83 vs MOS 16.44.",
+   "sources": []
+  },
+  {
    "date": "2026-12-08",
    "verdict": "WATCH",
    "headline": "New CEO named (8-K); stock -8% in a day",
@@ -1255,6 +1274,13 @@
   }
  ],
  "FIVE": [
+  {
+   "date": "2026-12-26",
+   "verdict": "NOISE",
+   "headline": "-11% in 5 days, no news",
+   "why": "Peak-earnings flag; price 195 vs MOS 30.",
+   "sources": []
+  },
   {
    "date": "2026-12-25",
    "verdict": "NOISE",
@@ -1433,6 +1459,15 @@
   }
  ],
  "HCI": [
+  {
+   "date": "2026-12-26",
+   "verdict": "NOISE",
+   "headline": "8-K 5.02: general counsel promotion, not CEO/CFO",
+   "why": "Eoghan McGill named GC, Andrew Graham to assistant GC. No management break (METHOD 6). Secondary source only.",
+   "sources": [
+    "https://www.stocktitan.net/sec-filings/HCI/8-k-hci-group-inc-reports-material-event-9ce213816062.html"
+   ]
+  },
   {
    "date": "2026-12-25",
    "verdict": "WATCH",
@@ -1753,6 +1788,13 @@
   }
  ],
  "JFIN": [
+  {
+   "date": "2026-12-26",
+   "verdict": "WATCH",
+   "headline": "+6% after -11% day, no news",
+   "why": "P/E 1.2: check one-offs or data. Price 1.29 vs MOS 3.38; micro-cap lender.",
+   "sources": []
+  },
   {
    "date": "2026-12-25",
    "verdict": "NOISE",
@@ -2464,6 +2506,13 @@
  ],
  "MU": [
   {
+   "date": "2026-12-26",
+   "verdict": "NOISE",
+   "headline": "Target cut 16% in 30 days",
+   "why": "Cycle-peak worry, price 806 vs MOS 75. METHOD 7.",
+   "sources": []
+  },
+  {
    "date": "2026-12-25",
    "verdict": "NOISE",
    "headline": "Down 3.6%; target cut 16% in 30 days",
@@ -2551,13 +2600,6 @@
    "sources": [
     "https://finance.yahoo.com/markets/stocks/articles/micron-stocks-fall-4-53-172600974.html"
    ]
-  },
-  {
-   "date": "2026-11-26",
-   "verdict": "NOISE",
-   "headline": "-15% in a day, no company news",
-   "why": "Market-wide chip/memory rotation moves price, not value (METHOD 7). Today's cause unconfirmed.",
-   "sources": []
   }
  ],
  "NFLX": [
@@ -2638,6 +2680,13 @@
   }
  ],
  "NRDS": [
+  {
+   "date": "2026-12-26",
+   "verdict": "WATCH",
+   "headline": "8-K Item 4.01 auditor change (23 Dec) still unconfirmed",
+   "why": "Read the 8-K for a disagreement or reportable event; that would make it a PROBLEM (METHOD 6, integrity). Price 7.89 vs MOS 11.00.",
+   "sources": []
+  },
   {
    "date": "2026-12-25",
    "verdict": "WATCH",
@@ -3748,6 +3797,13 @@
   }
  ],
  "SMID": [
+  {
+   "date": "2026-12-26",
+   "verdict": "NOISE",
+   "headline": "+7% in a day, no news found",
+   "why": "On deck; price 29.69 vs MOS 21.82.",
+   "sources": []
+  },
   {
    "date": "2026-11-11",
    "verdict": "WATCH",

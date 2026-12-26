@@ -1,179 +1,24 @@
-{
- "date": "2026-12-25",
- "summary": "Christmas Day, US markets closed, so little is new. ADBE's dossier trigger (FY27 ~3% ARR guide, tripped 9 Dec) still stands with no fix. NRDS's auditor change (8-K Item 4.01, 23 Dec) is still unconfirmed, and my search returned nothing on it. RMD's 23 Dec 8-K is a $2B revolver that refinances its old credit agreement, so it is routine. Chip and EDA names are still digesting the export bill, and all sit far above MOS (METHOD 7). Not investment advice.",
+{"date": "2026-12-26",
+ "summary": "Saturday, thin tape and no new filings. ADBE's dossier sell trigger (FY27 ~3% ARR guide) still stands. HCI's 22 Dec 8-K Item 5.02 is a routine general-counsel promotion, now NOISE. NRDS's auditor change is still unconfirmed. Chip and EDA names are digesting the export bill, all far above MOS (METHOD 7). Not investment advice.",
  "items": [
-  {
-   "ticker": "ADBE",
-   "verdict": "PROBLEM",
-   "headline": "trigger: FY27 ARR growth guide ~3% stands; no fix",
-   "why": "Dossier sell trigger (guidance cut within 12 months of new CEO) tripped 9 Dec; target cut 13%. Event check 6 (moat intact) unresolved. Price 205 vs MOS 269; dossier AVOID.",
-   "sources": []
-  },
-  {
-   "ticker": "NRDS",
-   "verdict": "WATCH",
-   "headline": "8-K Item 4.01 auditor change filed 23 Dec",
-   "why": "Reason unconfirmed. Read the 8-K for a disagreement or reportable event, which would make it a PROBLEM (METHOD 6, integrity). Price 7.89 vs MOS 11.00; micro-cap.",
-   "sources": []
-  },
-  {
-   "ticker": "HCI",
-   "verdict": "WATCH",
-   "headline": "8-K Item 5.02 director/officer change on 22 Dec, unread",
-   "why": "Unconfirmed whether CEO or CFO (METHOD 6 management). Peak-earnings flag, EPS 3.7x average.",
-   "sources": []
-  },
-  {
-   "ticker": "BLBD",
-   "verdict": "WATCH",
-   "headline": "Target cut 28% after weak FY27 EBITDA guide",
-   "why": "Temporary vs changed story unconfirmed (event checks 3, 6). Owner earnings below 75% of net income. Check backlog and guide in the 10-K.",
-   "sources": []
-  },
-  {
-   "ticker": "BRBR",
-   "verdict": "WATCH",
-   "headline": "$50M settlement of investor claims on protein demand",
-   "why": "One-time cost (event check 3). Chairman succession check from before still open. Price 17.04 vs MOS 12.11.",
-   "sources": [
-    "https://www.fooddive.com/news/premier-protein-bellring-brands-class-action-settlement/886635/"
-   ]
-  },
-  {
-   "ticker": "BOOT",
-   "verdict": "WATCH",
-   "headline": "Down 7% in a day, no news found",
-   "why": "On deck: price 142 vs MOS 80, Ten Cap 101. Cause unconfirmed; check before 27 Jan report. Insider bought $0.27M.",
-   "sources": []
-  },
-  {
-   "ticker": "SN",
-   "verdict": "WATCH",
-   "headline": "FDA flags CryoGlow face mask over injury reports; -7%",
-   "why": "Product-safety item. Check for a recall or wider issue (event checks 3, 6). No sticker.",
-   "sources": [
-    "https://finance.yahoo.com/video/fda-flags-sharkninjas-cryoglow-face-mask-over-injury-reports-214937168.html"
-   ]
-  },
-  {
-   "ticker": "CDNS",
-   "verdict": "NOISE",
-   "headline": "Worst day since 2008 (-14%) on chip export bill",
-   "why": "Policy fear, not a moat break (METHOD 7). Price 324 vs MOS 75, so nothing to buy. ROIC-falling flag.",
-   "sources": [
-    "https://247wallst.com/investing/2026/12/23/cadence-stock-just-had-its-worst-day-since-december-2008/"
-   ]
-  },
-  {
-   "ticker": "LRCX",
-   "verdict": "NOISE",
-   "headline": "Chip group down 5-8% on export bill (LRCX, KEYS, NVMI, MPWR, FN)",
-   "why": "Market and group move; all far above MOS. METHOD 7.",
-   "sources": [
-    "https://finance.yahoo.com/markets/stocks/articles/lam-research-planned-lower-sales-203452582.html"
-   ]
-  },
-  {
-   "ticker": "MU",
-   "verdict": "NOISE",
-   "headline": "Down 3.6%; target cut 16% in 30 days",
-   "why": "Cycle-peak worry (EPS 6.5x average). Price 806 vs MOS 75. METHOD 7.",
-   "sources": []
-  },
-  {
-   "ticker": "BX",
-   "verdict": "NOISE",
-   "headline": "Insider bought $6.8M; stock -1.8%",
-   "why": "Insider buying is context, not a reason. Price 113.67 vs MOS 67.35.",
-   "sources": []
-  },
-  {
-   "ticker": "JFIN",
-   "verdict": "NOISE",
-   "headline": "Down 11% in a day, no news found",
-   "why": "P/E 1.2: check one-offs or data. Cause unconfirmed. Price 1.29 vs MOS 3.38; micro-cap.",
-   "sources": []
-  },
-  {
-   "ticker": "TSSI",
-   "verdict": "NOISE",
-   "headline": "Down 6% after +32% in 5 days",
-   "why": "Giving back a spike, no news. Micro-cap, price 5.73 vs MOS 5.10.",
-   "sources": []
-  },
-  {
-   "ticker": "FIVE",
-   "verdict": "NOISE",
-   "headline": "Down 10% in a day, no news",
-   "why": "Peak-earnings flag (EPS 2.5x average); price 195 vs MOS 30.",
-   "sources": []
-  },
-  {
-   "ticker": "RMD",
-   "verdict": "NOISE",
-   "headline": "8-K: new $2B revolver, refinances the old facility",
-   "why": "Item 1.01/2.03 is a 5-year unsecured revolver for refinancing and general use, not new debt as the fix (event check 5). On deck: price 241 vs MOS 165.",
-   "sources": [
-    "https://www.sec.gov/Archives/edgar/data/0000943819/000119312526508519/d201644d8k.htm"
-   ]
-  }
+  {"ticker": "ADBE", "verdict": "PROBLEM", "headline": "trigger: FY27 ~3% ARR guide stands, no fix", "why": "Dossier sell trigger tripped 9 Dec; mean target cut 13% in 30 days. Event check 6 (moat intact) unresolved. Price 205.09 vs MOS 268.65; dossier says AVOID.", "sources": []},
+  {"ticker": "NRDS", "verdict": "WATCH", "headline": "8-K Item 4.01 auditor change (23 Dec) still unconfirmed", "why": "Read the 8-K for a disagreement or reportable event; that would make it a PROBLEM (METHOD 6, integrity). Price 7.89 vs MOS 11.00.", "sources": []},
+  {"ticker": "HCI", "verdict": "NOISE", "headline": "8-K 5.02: general counsel promotion, not CEO/CFO", "why": "Eoghan McGill named GC, Andrew Graham to assistant GC. No management break (METHOD 6). Secondary source only.", "sources": ["https://www.stocktitan.net/sec-filings/HCI/8-k-hci-group-inc-reports-material-event-9ce213816062.html"]},
+  {"ticker": "BLBD", "verdict": "WATCH", "headline": "Target cut 28% after weak FY27 EBITDA guide", "why": "Temporary vs changed story unconfirmed (event checks 3, 6). Check backlog and guide in the 10-K.", "sources": []},
+  {"ticker": "MU", "verdict": "NOISE", "headline": "Target cut 16% in 30 days", "why": "Cycle-peak worry, price 806 vs MOS 75. METHOD 7.", "sources": []},
+  {"ticker": "JFIN", "verdict": "WATCH", "headline": "+6% after -11% day, no news", "why": "P/E 1.2: check one-offs or data. Price 1.29 vs MOS 3.38; micro-cap lender.", "sources": []},
+  {"ticker": "BRBR", "verdict": "WATCH", "headline": "$50M settlement and chairman succession open", "why": "One-time cost (event check 3). Price 17.04 vs MOS 12.11.", "sources": []},
+  {"ticker": "CDNS", "verdict": "NOISE", "headline": "-9% in 5 days on chip export bill", "why": "Policy fear, not a moat break. Price 324 vs MOS 75: nothing to buy. METHOD 7.", "sources": []},
+  {"ticker": "FIVE", "verdict": "NOISE", "headline": "-11% in 5 days, no news", "why": "Peak-earnings flag; price 195 vs MOS 30.", "sources": []},
+  {"ticker": "ELMD", "verdict": "NOISE", "headline": "+8% in a day, no news found", "why": "On deck; price 22.83 vs MOS 16.44.", "sources": []},
+  {"ticker": "SMID", "verdict": "NOISE", "headline": "+7% in a day, no news found", "why": "On deck; price 29.69 vs MOS 21.82.", "sources": []}
  ],
  "guru_moves": [
-  {
-   "guru": "Dalal Street (Mohnish Pabrai)",
-   "ticker": "KSPI",
-   "change": "added",
-   "weight": 0.0544,
-   "report": "2026-09-30"
-  },
-  {
-   "guru": "Baupost (Seth Klarman)",
-   "ticker": "HONA",
-   "change": "new",
-   "weight": 0.0348,
-   "report": "2026-09-30"
-  },
-  {
-   "guru": "Himalaya Capital (Li Lu)",
-   "ticker": "TME",
-   "change": "added",
-   "weight": 0.0311,
-   "report": "2026-09-30"
-  },
-  {
-   "guru": "Baupost (Seth Klarman)",
-   "ticker": "SITE",
-   "change": "new",
-   "weight": 0.0223,
-   "report": "2026-09-30"
-  },
-  {
-   "guru": "Pershing Square (Bill Ackman)",
-   "ticker": "MSFT",
-   "change": "new",
-   "weight": 0.1526,
-   "report": "2026-03-31"
-  },
-  {
-   "guru": "Baupost (Seth Klarman)",
-   "ticker": "TFX",
-   "change": "sold",
-   "weight": 0.0,
-   "report": "2026-09-30"
-  },
-  {
-   "guru": "Baupost (Seth Klarman)",
-   "ticker": "DNOW",
-   "change": "sold",
-   "weight": 0.0,
-   "report": "2026-09-30"
-  },
-  {
-   "guru": "Akre Capital",
-   "ticker": "ABNB",
-   "change": "sold",
-   "weight": 0.0,
-   "report": "2026-09-30"
-  }
- ]
-}
+  {"guru": "Dalal Street (Pabrai)", "ticker": "RIG", "change": "added", "weight": 0.41, "report": "2026-09-30"},
+  {"guru": "Dalal Street (Pabrai)", "ticker": "KSPI", "change": "added", "weight": 0.054, "report": "2026-09-30"},
+  {"guru": "Baupost (Klarman)", "ticker": "HONA", "change": "new", "weight": 0.035, "report": "2026-09-30"},
+  {"guru": "Baupost (Klarman)", "ticker": "SITE", "change": "new", "weight": 0.022, "report": "2026-09-30"},
+  {"guru": "Himalaya (Li Lu)", "ticker": "TME", "change": "added", "weight": 0.031, "report": "2026-09-30"},
+  {"guru": "Pershing Square (Ackman)", "ticker": "MSFT", "change": "new", "weight": 0.153, "report": "2026-03-31"},
+  {"guru": "Akre", "ticker": "ABNB", "change": "sold", "weight": 0, "report": "2026-09-30"}
+ ]}
