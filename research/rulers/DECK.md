@@ -5,18 +5,18 @@ verdict: WATCH
 confidence: 3
 entry: [70, 60, 38]
 trim: 118
-updated: 2026-12-13
-price_at_update: 75.66
+updated: 2026-12-26
+price_at_update: 76.37
 summary: "Debt-free brand company (HOKA, UGG) with 40% ROIC and $1.2B net cash, but the sales guide was cut to ~4% growth and tariff refunds flatter EPS; at 6-8% growth the Sticker is $38-60, so wait for $70 or proof the brands last."
 ---
 # DECK · Deckers Outdoor Corporation
 
-> **Verdict: WATCH** (confidence 3/5) · price $75.66 on 2026-12-11 · tranches $70 / $60 / $38 · trim above $118
-> Deckers has no debt, net cash of about $1.2B (screen) to $1.6B (my earlier figure; see Numbers), a 20% FCF margin, a falling share count and ROIC near 40%. On 2026-10-22 it cut FY27 sales guidance to $5.70-5.725B (from $5.86-5.91B) as HOKA (+6.8%) and UGG (+3.5%) slowed and direct-to-consumer sales fell 1.8%. A $0.52 tariff refund keeps the EPS guide up. The screen's Sticker is now $126 on 14.3% windage; at the 6-8% growth the company and Street support it is $38-60. Price is 15% above my first tranche (it dipped to $77.94 on 11-21 after a 7% fall, rebounded to $86.94 on 11-27, and is $80.31 now; I found no company news for any of these moves). The Item 5.02 8-K is now read: a board refresh, not an officer exit. Not investment advice.
+> **Verdict: WATCH** (confidence 3/5) · price $76.37 on 2026-12-24 · tranches $70 / $60 / $38 · trim above $118
+> Deckers has no debt, net cash of about $1.2B (screen) to $1.6B (my earlier figure; see Numbers), a 20% FCF margin, a falling share count and ROIC near 40%. On 2026-10-22 it cut FY27 sales guidance to $5.70-5.725B (from $5.86-5.91B) as HOKA (+6.8%) and UGG (+3.5%) slowed and direct-to-consumer sales fell 1.8%. A $0.52 tariff refund keeps the EPS guide up. The screen's Sticker is now $126 on 14.3% windage; at the 6-8% growth the company and Street support it is $38-60. Price is 15% above my first tranche (it dipped to $77.94 on 11-21 after a 7% fall, rebounded to $86.94 on 11-27, and is $76.37 now; I found no company news for any of these moves). The Item 5.02 8-K is now read: a board refresh, not an officer exit. Not investment advice.
 
 ## R · Radar
 On the list as BUY*, tier A, rank 4.845, 2 of 3 methods agree (Payback $117, Ten Cap $100). Drawdown -34% from the 52-week high. No screen flags. 8-K on 2026-10-22: earnings release, Reg FD, and Item 5.02. **Read this week [6]: director Rati Sahi Levesque joins the Audit & Risk Committee on 2026-12-01, director Lauri Shanahan retires after more than a decade (no disagreement), and Patrick Grismer changes committee. No executive officer changed.** Stefano Caroti has been CEO since 2024 [4]. Radar 2026-10-24 to 10-29 was WATCH each day; 11-06 to 11-11 NOISE (target cuts are fear, not news; InvestED 249). No guru holders in the data; no InvestED notes on this company.
-**Street:** 23 analysts, rating 2.52/5 (5 strong buy / 8 buy / 12 hold / 3 sell / 1 strong sell), targets $70 / $97 / $137 (2026-12-05; the mean fell from $115.5 on 10-23 and the high from $184, and has been flat near $97 since 10-28; 30-day revision +0.3%; Cantor Fitzgerald initiated at Neutral, $89, on 11-10; Argus kept Buy but cut $128→$102 on 11-05). Latest: Barclays kept Overweight but cut its target $133→$100 (10-26); on 10-23 Telsey $105→$90, UBS $140→$137, BNP Paribas $184→$122, Truist $105→$95. EPS growth +10.1% this year (includes refunds) and +6.1% next. Signal `mixed`. The mean ($97) is 21% above the price ($80.31) but below the screen Sticker ($126); I don't use targets as value. The next-year 6.1% EPS growth (the lower of the two Street years) is the ceiling for my windage (InvestED 093, 122).
+**Street:** 23 analysts, rating 2.55/5 (4 strong buy / 8 buy / 13 hold / 3 sell / 1 strong sell), targets $70 / $95 / $137 (2026-12-26; the mean has slipped from $97 to $95.2 in December, 30-day revision -1.8%; older detail from 2026-12-05: the mean fell from $115.5 on 10-23 and the high from $184, and has been flat near $97 since 10-28; 30-day revision +0.3%; Cantor Fitzgerald initiated at Neutral, $89, on 11-10; Argus kept Buy but cut $128→$102 on 11-05). Latest: Barclays kept Overweight but cut its target $133→$100 (10-26); on 10-23 Telsey $105→$90, UBS $140→$137, BNP Paribas $184→$122, Truist $105→$95. EPS growth +9.9% this year (includes refunds) and +5.9% next. Signal `mixed`. The mean ($95) is 25% above the price ($76.37) but below the screen Sticker ($126); I don't use targets as value. The next-year 6.1% EPS growth (the lower of the two Street years) is the ceiling for my windage (InvestED 093, 122).
 
 ## U · Understand
 - **The business in one sentence:** Deckers designs and sells footwear brands, mainly HOKA running shoes and UGG boots, through wholesale partners and its own stores and websites.
@@ -45,7 +45,7 @@ On the list as BUY*, tier A, rank 4.845, 2 of 3 methods agree (Payback $117, Ten
 ## R · Reduce basis (tranches only, no options)
 | Tranche | Price | Basis | Status |
 |---|---|---|---|
-| 1 | $70 | Zero-growth Payback on TTM FCF: 8 × $1.053B + net cash $1.21B = $9.63B ÷ 136.9M shares ≈ $70. Cross-check: the Ten Cap with net cash (~$109) and the 8% Sticker ($60-62) bracket it, so it sits below the Ten Cap and close to the rule-based range | Not triggered (price $80.31, 15% above) |
+| 1 | $70 | Zero-growth Payback on TTM FCF: 8 × $1.053B + net cash $1.21B = $9.63B ÷ 136.9M shares ≈ $70. Cross-check: the Ten Cap with net cash (~$109) and the 8% Sticker ($60-62) bracket it, so it sits below the Ten Cap and close to the rule-based range | Not triggered (price $76.37, 9% above) |
 | 2 | $60 | 8% growth Sticker (~$60). This is an optimistic case: the rule's lower-of-two growth gives ~$38 | Not triggered |
 | 3 | $38 | 6% growth Sticker on core TTM EPS $7.24, future P/E 12 (~$38); the rule's lower-of-two case. Its MOS would be ~$19 | Not triggered |
 
@@ -107,6 +107,7 @@ Sticker arithmetic (8%): EPS $7.24 × 1.08^10 (2.159) = $15.63; × P/E 16 = $250
 No deep-dive model exists for DECK. EPS history is split-adjusted by the screen.
 
 ## Sources
+9. Search 2026-12-26: DECK quote pages (about $77 on 12-14; 52-week range $74.13-$122.29); no company news found after the October results and the Nike read-across selloff.
 8. [Deckers cuts sales forecast despite quarterly gain (FashionUnited, 2026-10-23)](https://fashionunited.de/nachrichten/business/deckers-brands-senkt-umsatzprognose-trotz-quartalsplus/2026102369138) (via a search summary; analyst target changes from the same result set)
 7. [Deckers Form 10-Q for the quarter ended 2026-09-30 (SEC EDGAR)](https://www.sec.gov/Archives/edgar/data/0000910521/000162828026068116/deck-20260930.htm) (buyback note seen via search excerpt; cash and inventory from the press release as quoted; tariff figures from a secondary summary, unverified)
 1. [Deckers cuts sales outlook as HOKA and UGG growth slows (Fin Channel, Oct 2026)](https://finchannel.com/deckers-cuts-sales-outlook-as-hoka-and-ugg-growth-slows/139155/american-business-trends/2026/10/)
@@ -117,6 +118,7 @@ No deep-dive model exists for DECK. EPS history is split-adjusted by the screen.
 5. [SEC EDGAR filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=910521&type=10-K). The 10-K, 10-Q, and the proxy were **not read** this week; the October 2026 8-K was read.
 
 ## Changelog
+- 2026-12-26: updated. Price $76.37 (was $75.66, +0.9%); drawdown -37.6%; screen Sticker $126.18 unchanged. Street: 23 analysts, rating 2.55/5, targets $70 / $95.2 / $137, mean 25% above the price, 30-day revision -1.8%; EPS +9.9% / +5.9%. Radar: nothing new since 12-09 (WATCH, no company news). Searched for news: nothing after the October guide cut; next report ~2027-01-28 (Q3 FY27, the holiday quarter and the key UGG test). Price is 9% above tranche 1 ($70); ladder ($70 / $60 / $38), trim and verdict unchanged (WATCH). 10-K and proxy still unread.
 - 2026-12-13: updated. Price $75.66 (was $80.31, -5.8%); drawdown -38%; screen Sticker $126.18 unchanged. Street: 23 analysts, rating 2.55/5, targets $70 / $96.3 / $137, mean 27% above the price; EPS +10.0% / +6.0%. Radar 12-08 and 12-09 WATCH: -13% / -9% in 5 days after Nike's warning, no Deckers news (read-across, unconfirmed); HOKA/UGG two-quarter trigger not tripped. Searched for news: nothing new since the October guide cut; next report ~2027-01-28. Price is now 8% above tranche 1 ($70); ladder ($70 / $60 / $38), trim and verdict unchanged (WATCH). 10-K and proxy still unread.
 - 2026-12-05: updated. Price $80.31 (was $86.94, -7.6%); drawdown -34%; screen Sticker $126.18 unchanged. Street mean $97.0 (23 analysts) is 21% above the price. Radar 11-21 WATCH (-7% after the FY27 sales cut; no new trigger). Searched for news: nothing new since the October guide cut. Price is now 15% above tranche 1 ($70). Ladder ($70 / $60 / $38), trim and verdict unchanged (WATCH). 10-K and proxy still unread.
 - 2026-11-28: updated. Price $86.94 (was $86.82; it fell to $77.94 on 11-21 and recovered); screen Sticker $126.18 unchanged. Street: 23 analysts, mean $97, EPS +10.1% / +6.1%; Piper Sandler Underweight $75 noted. Confirmed the FY27 guide detail (gross margin ~58.5%, operating margin ~23%) and that Caroti remains CEO. Ladder ($70 / $60 / $38), trim and verdict unchanged (WATCH). 10-K and proxy still unread.
