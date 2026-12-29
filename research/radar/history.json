@@ -77,6 +77,13 @@
  ],
  "ADBE": [
   {
+   "date": "2026-12-29",
+   "verdict": "PROBLEM",
+   "headline": "trigger: FY27 ~3% ARR guide stands, no fix",
+   "why": "Dossier sell trigger tripped 9 Dec; mean target cut 13% in 30 days. Event check 6 (moat intact) unresolved. Price 209.30 vs MOS 268.65; dossier says AVOID.",
+   "sources": []
+  },
+  {
    "date": "2026-12-26",
    "verdict": "PROBLEM",
    "headline": "trigger: FY27 ~3% ARR guide stands, no fix",
@@ -163,15 +170,6 @@
    "why": "Dossier guidance-cut trigger tripped; must-stay-true 1 broken. Moat (check 6) unresolved. Burry buying is context, not a reason.",
    "sources": [
     "https://www.tikr.com/blog/adobe-is-the-poster-child-of-ai-disruption-as-software-sinks-per-cnbcs-oliver-renick-salesforce-wears-the-same-label"
-   ]
-  },
-  {
-   "date": "2026-12-11",
-   "verdict": "PROBLEM",
-   "headline": "trigger: FY27 ARR growth guided to ~3% (FY26 9.5%)",
-   "why": "Dossier trigger 'guidance cut within 12 months of new CEO' tripped; must-stay-true 1 broken on the guide. Temporary (event checks 3-4) or AI moat breach (check 6)? Price 218.6 vs entry 190.",
-   "sources": [
-    "https://www.sec.gov/Archives/edgar/data/0000796343/000079634326000177/adbeex991q426.htm"
    ]
   }
  ],
@@ -491,6 +489,13 @@
  ],
  "BLBD": [
   {
+   "date": "2026-12-29",
+   "verdict": "WATCH",
+   "headline": "Target cut 28% in 30 days, cause unconfirmed",
+   "why": "Temporary vs changed story unconfirmed (event checks 3, 6). Check backlog and FY27 guide in the 10-K.",
+   "sources": []
+  },
+  {
    "date": "2026-12-26",
    "verdict": "WATCH",
    "headline": "Target cut 28% after weak FY27 EBITDA guide",
@@ -570,15 +575,6 @@
    "headline": "Guidance reset after earnings; target cut 29%",
    "why": "EBITDA guide unconfirmed; check the release and that spending needs no new debt (check 5).",
    "sources": []
-  },
-  {
-   "date": "2026-12-11",
-   "verdict": "WATCH",
-   "headline": "-31% in 5 days after FY27 outlook disappointed",
-   "why": "Fear on an investment year could be an EVENT (checks 1-4), but EBITDA guide figures conflict (unconfirmed). Check the release and that spending needs no new debt (check 5).",
-   "sources": [
-    "https://finviz.com/news/429528/why-is-blue-bird-stock-falling-today-despite-record-annual-results"
-   ]
   }
  ],
  "BOOT": [
@@ -769,6 +765,13 @@
   }
  ],
  "CDNS": [
+  {
+   "date": "2026-12-29",
+   "verdict": "NOISE",
+   "headline": "-14% in 5 days on chip export rules",
+   "why": "Policy fear, not a moat break; raised revenue guidance earlier. Price 280 vs MOS 75.",
+   "sources": []
+  },
   {
    "date": "2026-12-26",
    "verdict": "NOISE",
@@ -1275,6 +1278,13 @@
  ],
  "FIVE": [
   {
+   "date": "2026-12-29",
+   "verdict": "NOISE",
+   "headline": "-13% in 5 days, no news",
+   "why": "Peak-earnings flag; price 171 vs MOS 30.",
+   "sources": []
+  },
+  {
    "date": "2026-12-26",
    "verdict": "NOISE",
    "headline": "-11% in 5 days, no news",
@@ -1654,6 +1664,13 @@
  ],
  "IESC": [
   {
+   "date": "2026-12-29",
+   "verdict": "NOISE",
+   "headline": "Target cut 21% from only 2 analysts",
+   "why": "Thin coverage; insider buying and a 13D noted. Price 178 vs MOS 30.",
+   "sources": []
+  },
+  {
    "date": "2026-11-05",
    "verdict": "WATCH",
    "headline": "-14% in a day, -26% in 5 days",
@@ -1788,6 +1805,13 @@
   }
  ],
  "JFIN": [
+  {
+   "date": "2026-12-29",
+   "verdict": "WATCH",
+   "headline": "-12% in a day, no news found",
+   "why": "P/E 1.2: check one-offs and data (METHOD 1). Price 1.22 vs MOS 3.38; micro-cap lender. Cause unconfirmed.",
+   "sources": []
+  },
   {
    "date": "2026-12-26",
    "verdict": "WATCH",
@@ -2506,6 +2530,15 @@
  ],
  "MU": [
   {
+   "date": "2026-12-29",
+   "verdict": "NOISE",
+   "headline": "-13% in 5 days after earnings, far above MOS",
+   "why": "Profit-taking and chip selloff (secondary sources); target cut 14%. Price 760 vs MOS 75; peak-earnings flag (METHOD 7).",
+   "sources": [
+    "https://www.fool.com/investing/2026/12/18/why-micron-stock-is-down-today/"
+   ]
+  },
+  {
    "date": "2026-12-26",
    "verdict": "NOISE",
    "headline": "Target cut 16% in 30 days",
@@ -2591,15 +2624,6 @@
    "headline": "+3% rebound after -8% in 5 days",
    "why": "Cyclical price, peak-earnings flag; market-wide (METHOD 7).",
    "sources": []
-  },
-  {
-   "date": "2026-11-27",
-   "verdict": "NOISE",
-   "headline": "-15% in a day; TrendForce cuts 2027 memory forecasts",
-   "why": "Cyclical price on a peak-earnings screen flag; $32B customer commitments reported. Market-wide, not a moat change (METHOD 7).",
-   "sources": [
-    "https://finance.yahoo.com/markets/stocks/articles/micron-stocks-fall-4-53-172600974.html"
-   ]
   }
  ],
  "NFLX": [
@@ -2680,6 +2704,13 @@
   }
  ],
  "NRDS": [
+  {
+   "date": "2026-12-29",
+   "verdict": "WATCH",
+   "headline": "8-K Item 4.01 auditor change (23 Dec) still unconfirmed",
+   "why": "Read the 8-K for a disagreement; that would make it a PROBLEM (METHOD 6, integrity). Price 7.95 vs MOS 11.00.",
+   "sources": []
+  },
   {
    "date": "2026-12-26",
    "verdict": "WATCH",
@@ -3313,6 +3344,15 @@
    "sources": [
     "https://finance.yahoo.com/markets/stocks/articles/progressives-q3-earnings-top-estimates-152300635.html"
    ]
+  }
+ ],
+ "PLAB": [
+  {
+   "date": "2026-12-29",
+   "verdict": "NOISE",
+   "headline": "8-K: $50M added to buyback",
+   "why": "Routine capital return; no business break.",
+   "sources": []
   }
  ],
  "PNRG": [
