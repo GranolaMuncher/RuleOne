@@ -293,6 +293,45 @@ def price_flags(text: str, price: float | None) -> list[str]:
     return flags
 
 
+_NUM = r"(\d+(?:\.\d+)?)"
+_T1 = r"(?:my\s+|the\s+)?(?:first\s+tranche|tranche\s*1)"
+
+
+def derived_flags(text: str, price: float | None, entry: list[float], screen: dict | None) -> list[str]:
+    """METHOD.md proposal 2026-12-26: recompute the ratios a dossier states from `price_at_update` and flag any that
+    differ by more than 1 point (0.02x for multiples, 2% for market cap): "N% above/below tranche 1", "x tranche 1",
+    "N% off the high" (high from the screen's price and 52-week drawdown) and "market cap $X B"."""
+    if not price:
+        return []
+    flags, scr = [], screen or {}
+
+    def check(label: str, claimed: float, actual: float, tol: float, unit: str = "%") -> None:
+        if abs(claimed - actual) > tol:
+            flags.append(f'"{label}" says {claimed:g}{unit}, but price_at_update gives {actual:.1f}{unit}')
+
+    t1 = entry[0] if entry else None
+    s_price, dd, cap = _f(scr.get("price")), _f(scr.get("drawdown_52w")), _f(scr.get("market_cap"))
+    high = s_price / (1 + dd) if s_price and dd is not None and dd > -1 else None
+    for ln in text.splitlines():
+        if ln.startswith("- 20") or ln.startswith("## Changelog"):
+            continue  # changelog entries describe an earlier price
+        if t1:
+            for m in re.finditer(_NUM + r"\s*%\s*(above|below)\s+" + _T1, ln, re.I):
+                a = (price / t1 - 1) * 100
+                check(m.group(0), float(m.group(1)) * (1 if m.group(2).lower() == "above" else -1), a, 1.0)
+            for m in re.finditer(_NUM + r"\s*[x×]\s*" + _T1, ln, re.I):
+                check(m.group(0), float(m.group(1)), price / t1, 0.02, "x")
+        if high:
+            for m in re.finditer(_NUM + r"\s*%\s*(?:off|below)\s+(?:the\s+|its\s+)?(?:52-week\s+|\d+-week\s+)?high", ln, re.I):
+                check(m.group(0), float(m.group(1)), (1 - price / high) * 100, 1.0)
+        if cap and s_price:
+            for m in re.finditer(r"market cap[^$\n]{0,25}\$" + _NUM + r"\s?B|\$" + _NUM + r"\s?B\s+market cap", ln, re.I):
+                want = cap * price / s_price / 1e9
+                if abs(float(m.group(1) or m.group(2)) - want) > 0.02 * want:
+                    flags.append(f'"{m.group(0)}" differs from ${want:.1f}B at price_at_update')
+    return list(dict.fromkeys(flags))
+
+
 def record() -> int:
     """Index every dossier's front matter (the site and Holdings read research/rulers/index.json)."""
     rows = []
@@ -311,7 +350,10 @@ def record() -> int:
                      "markers_missing": marker_gaps(p.read_text()),
                      "tranche_flags": tranche_flags(p.read_text(), [x for x in (num(e) for e in meta.get("entry", [])) if x is not None],
                                                     screen.get(meta["ticker"]))
-                     + price_flags(p.read_text(), num(meta.get("price_at_update")))})
+                     + price_flags(p.read_text(), num(meta.get("price_at_update")))
+                     + derived_flags(p.read_text(), num(meta.get("price_at_update")),
+                                     [x for x in (num(e) for e in meta.get("entry", [])) if x is not None],
+                                     screen.get(meta["ticker"]))})
     rows.sort(key=lambda r: (VERDICTS.index(r["verdict"]) if r["verdict"] in VERDICTS else 9, r["ticker"]))
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / "index.json").write_text(json.dumps(rows, indent=1) + "\n")
