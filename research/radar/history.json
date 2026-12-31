@@ -77,6 +77,13 @@
  ],
  "ADBE": [
   {
+   "date": "2026-12-31",
+   "verdict": "PROBLEM",
+   "headline": "trigger: FY27 ~3% ARR guide stands, no fix",
+   "why": "Dossier sell trigger (guidance cut within 12 months of new CEO) tripped 9 Dec; target cut 12% in 30 days; event check 6 (moat) unresolved. Price 209.30 vs MOS 268.65.",
+   "sources": []
+  },
+  {
    "date": "2026-12-30",
    "verdict": "PROBLEM",
    "headline": "trigger: FY27 ~3% ARR guide stands, no fix",
@@ -160,15 +167,6 @@
    "headline": "trigger: FY27 ARR growth guided ~3%; guidance-cut trigger stands",
    "why": "Dossier sell trigger (guidance cut within 12 months of new CEO) tripped 9 Dec; must-stay-true 1 under test. Target cut 13% is fear, but story change unresolved (event check 6: moat). Price 207.89 vs MOS 268.65.",
    "sources": []
-  },
-  {
-   "date": "2026-12-15",
-   "verdict": "PROBLEM",
-   "headline": "trigger: FY27 ARR growth guided ~3%; carried forward",
-   "why": "Dossier guidance-cut trigger tripped 9 Dec; must-stay-true 1 under test. Moat (check 6) unresolved. Burry stake is context only.",
-   "sources": [
-    "https://www.tikr.com/blog/adobe-is-the-poster-child-of-ai-disruption-as-software-sinks-per-cnbcs-oliver-renick-salesforce-wears-the-same-label"
-   ]
   }
  ],
  "AGX": [
@@ -494,6 +492,13 @@
  ],
  "BLBD": [
   {
+   "date": "2026-12-31",
+   "verdict": "WATCH",
+   "headline": "Target cut 16% in 30 days, no company news",
+   "why": "Temporary vs changed story unconfirmed (event checks 3, 6). Check backlog and FY27 guide.",
+   "sources": []
+  },
+  {
    "date": "2026-12-30",
    "verdict": "WATCH",
    "headline": "Target cut 28% in 30 days, no news",
@@ -572,13 +577,6 @@
    "verdict": "WATCH",
    "headline": "Target cut 29% in 30 days; down 12% in 5",
    "why": "Large revision; find the reason (guidance or order backlog). Insiders filed Form 4s; direction unconfirmed.",
-   "sources": []
-  },
-  {
-   "date": "2026-12-15",
-   "verdict": "WATCH",
-   "headline": "Guidance reset, target cut 29%; insiders bought",
-   "why": "Check whether the reset is cyclical (event check 3).",
    "sources": []
   }
  ],
@@ -770,6 +768,13 @@
   }
  ],
  "CDNS": [
+  {
+   "date": "2026-12-31",
+   "verdict": "NOISE",
+   "headline": "-16% in 5 days, no company news",
+   "why": "Export and AI-design worry; price far above MOS 75 (METHOD 7).",
+   "sources": []
+  },
   {
    "date": "2026-12-30",
    "verdict": "NOISE",
@@ -1281,6 +1286,13 @@
  ],
  "FICO": [
   {
+   "date": "2026-12-31",
+   "verdict": "NOISE",
+   "headline": "-6% in a day, cause unconfirmed",
+   "why": "Known FHFA mortgage-score overhang from Sept/Oct; no new filing. Price 635 vs MOS 369.",
+   "sources": []
+  },
+  {
    "date": "2026-12-09",
    "verdict": "NOISE",
    "headline": "-9% in 5 days with no business news",
@@ -1359,6 +1371,13 @@
  ],
  "GOLD": [
   {
+   "date": "2026-12-31",
+   "verdict": "WATCH",
+   "headline": "-9% in a day, cause unconfirmed",
+   "why": "No news found for 30 Dec. Check metal prices and any 8-K before judging (METHOD 7). Price 38.50.",
+   "sources": []
+  },
+  {
    "date": "2026-11-27",
    "verdict": "WATCH",
    "headline": "Insider bought $5.7M and a 13D/A filed",
@@ -1397,6 +1416,15 @@
   }
  ],
  "GOOGL": [
+  {
+   "date": "2026-12-31",
+   "verdict": "WATCH",
+   "headline": "Gemini code copied from test environment (8-K 1.05)",
+   "why": "No customer data or tampering per company; no follow-up filing seen. Event check 6 (moat intact) holds if so. Price 292.91 vs MOS 44.65.",
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000091/goog-20261224.htm"
+   ]
+  },
   {
    "date": "2026-12-30",
    "verdict": "WATCH",
@@ -1701,6 +1729,13 @@
  ],
  "INTU": [
   {
+   "date": "2026-12-31",
+   "verdict": "WATCH",
+   "headline": "Revenue growth trigger close; buyback to $1.5B",
+   "why": "Dossier trigger 'growth <6% two years' is near (Q2 guide 6-7%). No new filing today.",
+   "sources": []
+  },
+  {
    "date": "2026-12-30",
    "verdict": "WATCH",
    "headline": "CFO-sold-97% headline unconfirmed; growth trigger close",
@@ -1785,13 +1820,6 @@
     "https://www.tikr.com/blog/intuit-sinks-13-on-revenue-guidance-cut-as-ceo-calls-ai-tools-new-front-doors-for-discovery",
     "https://stocktwits.com/news-articles/markets/equity/intu-stock-draws-multiple-price-target-cuts-after-lowering-fy-27-revenue-outlook/cNbSiPrR9KH"
    ]
-  },
-  {
-   "date": "2026-12-04",
-   "verdict": "WATCH",
-   "headline": "Target cut 13%; AI hurting Credit Karma, per CFO",
-   "why": "Q2 guide of 6-7% growth is close to the dossier trigger (<6% for two years); not tripped. Fear, not news (InvestED 249).",
-   "sources": []
   }
  ],
  "INVA": [
@@ -2553,6 +2581,13 @@
  ],
  "MU": [
   {
+   "date": "2026-12-31",
+   "verdict": "NOISE",
+   "headline": "-6% day, -13% in 5 days on chip selloff",
+   "why": "No company filing; target cut 14%. Price 760 vs MOS 75 (METHOD 7).",
+   "sources": []
+  },
+  {
    "date": "2026-12-30",
    "verdict": "NOISE",
    "headline": "-12% in 5 days in chip selloff",
@@ -2638,15 +2673,6 @@
    "headline": "Target cut 11% but +14% in 5 days",
    "why": "Peak-earnings flag (TTM EPS 4.4x average). Do not chase.",
    "sources": []
-  },
-  {
-   "date": "2026-12-08",
-   "verdict": "WATCH",
-   "headline": "Down 11% in a day to 727; memory-trade selloff",
-   "why": "Price 727.08 is far above MOS 75.28, so BUY* is a screen artefact, not a buy case. Cyclical memory prices; check 6 (moat) not met by price alone. Cause unconfirmed.",
-   "sources": [
-    "https://www.fxstreet.com/news/the-memory-trade-collapses-as-sandisk-sheds-17-micron-sinks-to-may-levels-202611051550"
-   ]
   }
  ],
  "NFLX": [
@@ -3015,6 +3041,15 @@
   }
  ],
  "OPFI": [
+  {
+   "date": "2026-12-31",
+   "verdict": "WATCH",
+   "headline": "BNCCORP bank deal terminated by mutual consent",
+   "why": "8-K 1.01/1.02: $1.46M paid, no break fee. Bank-partner model must now survive regulation (must-stay-true 2). Check 10-K charge-offs vs 40% line (METHOD 6). Dossier TOO HARD.",
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/0001818502/000181850226000111/opfi-20261229.htm"
+   ]
+  },
   {
    "date": "2026-12-30",
    "verdict": "WATCH",
@@ -3917,6 +3952,13 @@
   }
  ],
  "STRL": [
+  {
+   "date": "2026-12-31",
+   "verdict": "NOISE",
+   "headline": "Insider bought ~$297k on 30 Dec",
+   "why": "Small positive signal; price 293 vs MOS 127, nothing to buy.",
+   "sources": []
+  },
   {
    "date": "2026-11-21",
    "verdict": "NOISE",
