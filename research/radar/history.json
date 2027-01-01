@@ -77,6 +77,13 @@
  ],
  "ADBE": [
   {
+   "date": "2027-01-01",
+   "verdict": "PROBLEM",
+   "headline": "trigger: FY27 ~3% ARR guide stands, no fix",
+   "why": "Dossier sell trigger (guidance cut within 12 months of new CEO) tripped 9 Dec; target cut 12% in 30 days; event check 6 (moat intact) unresolved.",
+   "sources": []
+  },
+  {
    "date": "2026-12-31",
    "verdict": "PROBLEM",
    "headline": "trigger: FY27 ~3% ARR guide stands, no fix",
@@ -159,13 +166,6 @@
    "verdict": "PROBLEM",
    "headline": "trigger: FY27 ARR growth guide ~3% stands; fell 9% in 5 days",
    "why": "Dossier sell trigger (guidance cut within 12 months of new CEO) tripped 9 Dec; must-stay-true 1 under test. Target cut 13% is fear, but story change is unresolved (event check 6). New AI agent news is not a fix. Price 207.89 vs MOS 268.65.",
-   "sources": []
-  },
-  {
-   "date": "2026-12-16",
-   "verdict": "PROBLEM",
-   "headline": "trigger: FY27 ARR growth guided ~3%; guidance-cut trigger stands",
-   "why": "Dossier sell trigger (guidance cut within 12 months of new CEO) tripped 9 Dec; must-stay-true 1 under test. Target cut 13% is fear, but story change unresolved (event check 6: moat). Price 207.89 vs MOS 268.65.",
    "sources": []
   }
  ],
@@ -290,6 +290,13 @@
   }
  ],
  "APO": [
+  {
+   "date": "2027-01-01",
+   "verdict": "WATCH",
+   "headline": "Batch of 13D/A filings and an 8-K 1.01 on 30 Dec",
+   "why": "Headline says co-founders waive board rights; unconfirmed in search. Read the 8-K for a governance change (METHOD 9).",
+   "sources": []
+  },
   {
    "date": "2026-12-18",
    "verdict": "NOISE",
@@ -492,6 +499,13 @@
  ],
  "BLBD": [
   {
+   "date": "2027-01-01",
+   "verdict": "WATCH",
+   "headline": "Target cut 12% in 30 days, no company news",
+   "why": "Temporary vs changed story unconfirmed (event checks 3, 6). Check backlog and the FY27 guide.",
+   "sources": []
+  },
+  {
    "date": "2026-12-31",
    "verdict": "WATCH",
    "headline": "Target cut 16% in 30 days, no company news",
@@ -570,13 +584,6 @@
    "verdict": "WATCH",
    "headline": "Target cut 29% in 30 days; insiders bought ~$115K",
    "why": "Large revision with street EPS growth -60%: find the reason in guidance or backlog. Could be a story change; do not call EVENT until confirmed.",
-   "sources": []
-  },
-  {
-   "date": "2026-12-16",
-   "verdict": "WATCH",
-   "headline": "Target cut 29% in 30 days; down 12% in 5",
-   "why": "Large revision; find the reason (guidance or order backlog). Insiders filed Form 4s; direction unconfirmed.",
    "sources": []
   }
  ],
@@ -1371,6 +1378,15 @@
  ],
  "GOLD": [
   {
+   "date": "2027-01-01",
+   "verdict": "WATCH",
+   "headline": "-6% in a day; Reko Diq attack and weaker gold overhang",
+   "why": "Cause for 31 Dec unconfirmed. Event checks 3 and 4 unclear: check the restart timeline and any 8-K.",
+   "sources": [
+    "https://kalkine.ca/news/mining/why-did-barrick-mining-tsxabx-fall-4046-on-december-14-2026"
+   ]
+  },
+  {
    "date": "2026-12-31",
    "verdict": "WATCH",
    "headline": "-9% in a day, cause unconfirmed",
@@ -1416,6 +1432,13 @@
   }
  ],
  "GOOGL": [
+  {
+   "date": "2027-01-01",
+   "verdict": "WATCH",
+   "headline": "No follow-up to 24 Dec cyber 8-K 1.05",
+   "why": "Company said no customer data was hit. Price far above MOS.",
+   "sources": []
+  },
   {
    "date": "2026-12-31",
    "verdict": "WATCH",
@@ -1682,6 +1705,13 @@
   }
  ],
  "IBKR": [
+  {
+   "date": "2027-01-01",
+   "verdict": "NOISE",
+   "headline": "-5% in a day, no company news",
+   "why": "Price move only (METHOD 7). Price 82.87 vs MOS 28.85.",
+   "sources": []
+  },
   {
    "date": "2026-11-06",
    "verdict": "NOISE",
@@ -2581,6 +2611,13 @@
  ],
  "MU": [
   {
+   "date": "2027-01-01",
+   "verdict": "NOISE",
+   "headline": "-12% in 5 days, target cut 17%, no company filing",
+   "why": "Chip selloff moves price, not value (METHOD 7). Price 760 vs MOS 75.",
+   "sources": []
+  },
+  {
    "date": "2026-12-31",
    "verdict": "NOISE",
    "headline": "-6% day, -13% in 5 days on chip selloff",
@@ -2665,13 +2702,6 @@
    "verdict": "WATCH",
    "headline": "Up 8% before earnings due today after close",
    "why": "Peak-earnings flag: Sticker uses capped EPS, so 757 vs MOS 75 is not a bargain. Target cut 11% is fear. Judge the print vs the margin must-stay-true; no action on the pop.",
-   "sources": []
-  },
-  {
-   "date": "2026-12-15",
-   "verdict": "WATCH",
-   "headline": "Target cut 11% but +14% in 5 days",
-   "why": "Peak-earnings flag (TTM EPS 4.4x average). Do not chase.",
    "sources": []
   }
  ],
@@ -3041,6 +3071,15 @@
   }
  ],
  "OPFI": [
+  {
+   "date": "2027-01-01",
+   "verdict": "WATCH",
+   "headline": "BNCCORP deal terminated; bank-partner model is the only route",
+   "why": "Must-stay-true 2. Check the next 10-K for charge-offs vs the 40% line (METHOD 6). No new debt or dilution disclosed.",
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/0001818502/000181850226000111/opfi-20261229.htm"
+   ]
+  },
   {
    "date": "2026-12-31",
    "verdict": "WATCH",
