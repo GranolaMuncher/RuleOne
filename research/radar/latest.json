@@ -1,20 +1,110 @@
-{"date": "2027-01-01",
- "summary": "Holiday; prices are 31 Dec closes. ADBE stays PROBLEM (guidance-cut trigger tripped 9 Dec, no fix). OPFI stays WATCH after the BNCCORP termination. GOLD fell 6% with a known Reko Diq overhang. APO filed several 13D/A filings that I could not confirm. Chip names kept sliding on no company news and all sit far above MOS. Not investment advice.",
+{
+ "date": "2027-01-02",
+ "summary": "Saturday 2 Jan: markets are closed, so prices are still the 31 Dec closes and the news flow is thin. No new sell trigger was tripped and no new company filing changed a verdict. ADBE stays a PROBLEM (dossier trigger of a guidance cut within 12 months of the new CEO, tripped 9 Dec; mean target cut 12% in 30 days). OppFi's BNCCORP termination stays on WATCH. GOLD, APO and the chip selloff are unchanged from the last digest; the only new filings are a COLB 8-K (Reg FD, not negative) and an NTES 6-K, both unread and routine. Not investment advice.",
  "items": [
-  {"ticker": "ADBE", "verdict": "PROBLEM", "headline": "trigger: FY27 ~3% ARR guide stands, no fix", "why": "Dossier sell trigger (guidance cut within 12 months of new CEO) tripped 9 Dec; target cut 12% in 30 days; event check 6 (moat intact) unresolved.", "sources": []},
-  {"ticker": "OPFI", "verdict": "WATCH", "headline": "BNCCORP deal terminated; bank-partner model is the only route", "why": "Must-stay-true 2. Check the next 10-K for charge-offs vs the 40% line (METHOD 6). No new debt or dilution disclosed.", "sources": ["https://www.sec.gov/Archives/edgar/data/0001818502/000181850226000111/opfi-20261229.htm"]},
-  {"ticker": "GOLD", "verdict": "WATCH", "headline": "-6% in a day; Reko Diq attack and weaker gold overhang", "why": "Cause for 31 Dec unconfirmed. Event checks 3 and 4 unclear: check the restart timeline and any 8-K.", "sources": ["https://kalkine.ca/news/mining/why-did-barrick-mining-tsxabx-fall-4046-on-december-14-2026"]},
-  {"ticker": "APO", "verdict": "WATCH", "headline": "Batch of 13D/A filings and an 8-K 1.01 on 30 Dec", "why": "Headline says co-founders waive board rights; unconfirmed in search. Read the 8-K for a governance change (METHOD 9).", "sources": []},
-  {"ticker": "BLBD", "verdict": "WATCH", "headline": "Target cut 12% in 30 days, no company news", "why": "Temporary vs changed story unconfirmed (event checks 3, 6). Check backlog and the FY27 guide.", "sources": []},
-  {"ticker": "GOOGL", "verdict": "WATCH", "headline": "No follow-up to 24 Dec cyber 8-K 1.05", "why": "Company said no customer data was hit. Price far above MOS.", "sources": []},
-  {"ticker": "MU", "verdict": "NOISE", "headline": "-12% in 5 days, target cut 17%, no company filing", "why": "Chip selloff moves price, not value (METHOD 7). Price 760 vs MOS 75.", "sources": []},
-  {"ticker": "IBKR", "verdict": "NOISE", "headline": "-5% in a day, no company news", "why": "Price move only (METHOD 7). Price 82.87 vs MOS 28.85.", "sources": []}
+  {
+   "ticker": "ADBE",
+   "verdict": "PROBLEM",
+   "headline": "trigger: FY27 ~3% ARR guide stands, no fix",
+   "why": "Dossier sell trigger (guidance cut within 12 months of new CEO) tripped 9 Dec; target cut 12% in 30 days; event check 6 (moat intact) unresolved.",
+   "sources": []
+  },
+  {
+   "ticker": "OPFI",
+   "verdict": "WATCH",
+   "headline": "BNCCORP deal terminated; bank-partner model is the only route",
+   "why": "Must-stay-true 2. Check the next 10-K for charge-offs vs the 40% line (METHOD 6). No new debt or dilution disclosed.",
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/0001818502/000181850226000111/opfi-20261229.htm"
+   ]
+  },
+  {
+   "ticker": "GOLD",
+   "verdict": "WATCH",
+   "headline": "-6% in a day; Reko Diq attack and weaker gold overhang",
+   "why": "Cause for 31 Dec unconfirmed. Event checks 3 and 4 unclear: check the restart timeline and any 8-K.",
+   "sources": [
+    "https://kalkine.ca/news/mining/why-did-barrick-mining-tsxabx-fall-4046-on-december-14-2026"
+   ]
+  },
+  {
+   "ticker": "APO",
+   "verdict": "WATCH",
+   "headline": "Batch of 13D/A filings and an 8-K 1.01 on 30 Dec",
+   "why": "Headline says co-founders waive board rights; unconfirmed in search. Read the 8-K for a governance change (METHOD 9).",
+   "sources": []
+  },
+  {
+   "ticker": "BLBD",
+   "verdict": "WATCH",
+   "headline": "Target cut 12% in 30 days, no company news",
+   "why": "Temporary vs changed story unconfirmed (event checks 3, 6). Check backlog and the FY27 guide.",
+   "sources": []
+  },
+  {
+   "ticker": "GOOGL",
+   "verdict": "WATCH",
+   "headline": "No follow-up to 24 Dec cyber 8-K 1.05",
+   "why": "Company said no customer data was hit. Price far above MOS.",
+   "sources": []
+  },
+  {
+   "ticker": "MU",
+   "verdict": "NOISE",
+   "headline": "-12% in 5 days, target cut 17%, no company filing",
+   "why": "Chip selloff moves price, not value (METHOD 7). Price 760 vs MOS 75.",
+   "sources": []
+  },
+  {
+   "ticker": "IBKR",
+   "verdict": "NOISE",
+   "headline": "-5% in a day, no company news",
+   "why": "Price move only (METHOD 7). Price 82.87 vs MOS 28.85.",
+   "sources": []
+  }
  ],
  "guru_moves": [
-  {"guru": "Dalal Street (Pabrai)", "ticker": "KSPI", "change": "added", "weight": 0.0544, "report": "2026-09-30"},
-  {"guru": "Baupost (Klarman)", "ticker": "HONA", "change": "new", "weight": 0.0348, "report": "2026-09-30"},
-  {"guru": "Himalaya (Li Lu)", "ticker": "TME", "change": "added", "weight": 0.0311, "report": "2026-09-30"},
-  {"guru": "Baupost (Klarman)", "ticker": "SITE", "change": "new", "weight": 0.0223, "report": "2026-09-30"},
-  {"guru": "Pershing Square (Ackman)", "ticker": "MSFT", "change": "new", "weight": 0.1526, "report": "2026-03-31"},
-  {"guru": "Akre", "ticker": "ABNB", "change": "sold", "weight": 0.0, "report": "2026-09-30"}
- ]}
+  {
+   "guru": "Dalal Street (Pabrai)",
+   "ticker": "KSPI",
+   "change": "added",
+   "weight": 0.0544,
+   "report": "2026-09-30"
+  },
+  {
+   "guru": "Baupost (Klarman)",
+   "ticker": "HONA",
+   "change": "new",
+   "weight": 0.0348,
+   "report": "2026-09-30"
+  },
+  {
+   "guru": "Himalaya (Li Lu)",
+   "ticker": "TME",
+   "change": "added",
+   "weight": 0.0311,
+   "report": "2026-09-30"
+  },
+  {
+   "guru": "Baupost (Klarman)",
+   "ticker": "SITE",
+   "change": "new",
+   "weight": 0.0223,
+   "report": "2026-09-30"
+  },
+  {
+   "guru": "Pershing Square (Ackman)",
+   "ticker": "MSFT",
+   "change": "new",
+   "weight": 0.1526,
+   "report": "2026-03-31"
+  },
+  {
+   "guru": "Akre",
+   "ticker": "ABNB",
+   "change": "sold",
+   "weight": 0.0,
+   "report": "2026-09-30"
+  }
+ ]
+}
